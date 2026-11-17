@@ -1,0 +1,5 @@
+POST_V7_ROOT_AUDIT_OK|CollatzShadowing.PostV7.weighted_depth_certificate|[propext, Quot.sound, Classical.choice]
+POST_V7_ROOT_AUDIT_OK|CollatzShadowing.PostV7.discounted_band_sum|[propext, Quot.sound, Classical.choice]
+POST_V7_ROOT_AUDIT_OK|CollatzShadowing.PostV7.finite_orbit_discounted_reciprocal_sum_lt|[propext,
+ Quot.sound,
+ Classical.choice]

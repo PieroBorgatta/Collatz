@@ -1,0 +1,46 @@
+{
+  "start_utc": "2026-11-17T13:22:53Z",
+  "deadline_utc": "2026-11-17T16:22:53Z",
+  "timezone": "Europe/Rome",
+  "requested_wall_minutes": 180,
+  "baseline_commit": "3964420b32db9318e7271343f7bed39e26a3a8b8",
+  "branch": "codex/post-v7-research-2026-11-17",
+  "initial_worktree_clean": true,
+  "actual_agents": [
+    "/root",
+    "/root/paired_constructions",
+    "/root/adversarial_review",
+    "/root/literature_audit"
+  ],
+  "frozen_files": {
+    "paper/A_Spectral_Reduction_of_the_Collatz_Conjecture_via_Phantom_Orbit_Shadowing.pdf": "b79da4998d94c67d422405b357dc6c9d97f662b8b8d3364856d14a70dd4aae5d",
+    "paper/A_Spectral_Reduction_of_the_Collatz_Conjecture_via_Phantom_Orbit_Shadowing_v2.pdf": "2d9e67b8f61c1983274e0a70d380c3d4a63b79fddbae3418cd7a962e8a4ef990",
+    "paper/A_Spectral_Reduction_of_the_Collatz_Conjecture_via_Phantom_Orbit_Shadowing_v3.pdf": "46ed5e66e5ee8b10ca980566ed5a057a890a88ce863d99ef74d067eba3616b8d",
+    "paper/collatz_spectral_reduction.pdf": "f4813f4f838f97364c16a6aeab5ae515a8daede396efbb0d9ff144e7e9825ea7",
+    "paper/collatz_spectral_reduction_v5.pdf": "d600ba384dec1e7db2a8677766c2f995ae7a44792fa81952be9d465262d66a82",
+    "paper/collatz_spectral_reduction_v6.pdf": "a959282145d5042550c3938b445a4964305299b4eca71bcc62539804c5b585f9",
+    "paper/collatz_spectral_reduction_v6.tex": "d2f9b4f83e60e0736b807ff897050167ca528345dc52d75c95e3c7c1f63b6278",
+    "paper/collatz_spectral_reduction_v7.pdf": "5baf5fe0ca6663e9ce47d1d00ecefc5405e694d40a43d1348e01991dd464ed93",
+    "paper/collatz_spectral_reduction_v7.tex": "ddfa6b63350492e2207060b79100233c4b0454c681724221b3bfa5e5a8e5f055",
+    "paper/v7_sections/bibliography.tex": "adec8122f57a229b68ab30f13fa1ebebdc5fb4e7e48738d62946ec7df7bb655e",
+    "paper/v7_sections/finite_core.tex": "c6c517431cccfe9e8e3c04f07f67787f0a5402ce0d793e04f77ac8ed3e260302",
+    "paper/v7_sections/paired_paths.tex": "ab96f955f8721832c094d86d8416e6098c4f9047448a1c4911c90ce65bafaa13",
+    "paper/zenodo_v6_bundle_README.md": "17f258f605920075408d42c5d22fa3d9ca7534652287c1f590d2024817f9713d",
+    "paper/zenodo_v6_description.html": "3044018510e024a1a6112dfc33d680eebf96a03c8331717fcc471077a4846e24",
+    "paper/zenodo_v6_manifest.json": "faa37118080514fce90574e58641cc5c4d36d3843a82c61bf1fb9a9e76f42e8c",
+    "paper/zenodo_v6_title.md": "769c609b550500e47575f5106c3914b7ae2ab806d70d4dede34af668635b1062",
+    "paper/zenodo_v7_bundle_README.md": "3f4fe71e3bed417f58f147306f73d5c10db20dd362ca02f16b31f431e1ca0450",
+    "paper/zenodo_v7_description.html": "0b15b3d73da3b72737618dbddb192c9bd2f9e03332f39bf64d474333182c5a73",
+    "paper/zenodo_v7_manifest.json": "9d2e55b9db9bb212a1339a153d980b2ae2532280b5fd222932bf430472e44c86",
+    "paper/zenodo_v7_references.json": "7c5da72b61c81f7fbd93bc75dbc085cc17475abb263ce04139fc210e7841a255",
+    "paper/zenodo_v7_title.md": "82957c6e82e920c2eb5dce15786159a80203b8bed4da4975cad455b2c1c1f60a",
+    "scripts/published_pdf_checksums.json": "2f3a4fa03295017907f8e721ac522ecf628df945a94199d6c69012007ad542e4"
+  },
+  "constraints": [
+    "Local work only; no push, publication, messages to others, or visibility changes",
+    "Published v1-v7 and standalone source snapshot remain frozen",
+    "No GPU or paid services",
+    "English technical notes; Italian final chat report",
+    "Proofs, exact finite checks, Lean declarations, and external assumptions labelled separately"
+  ]
+}

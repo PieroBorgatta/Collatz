@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-11-17T13:52:13.970079+00:00",
+  "compiler_exit_code": 0,
+  "command": "lake env lean ../notes/post_v7_research_2026-11-17/verification/DiscountedOrbitBudget.lean",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "mathlib_revision": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "source_sha256": "a513c933971a629d26528112023626cb222b1c67696a35ba66422fae31368672",
+  "log_sha256": "ad14c9213f2bede5c56f8fe3cabef4a8e730bd348f967e8f63411a5f2fc32800",
+  "audit_roots": [
+    "CollatzShadowing.PostV7.weighted_depth_certificate",
+    "CollatzShadowing.PostV7.discounted_band_sum",
+    "CollatzShadowing.PostV7.finite_orbit_discounted_reciprocal_sum_lt"
+  ],
+  "permitted_transitive_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Finite discounted shortcut occupation and exact depth certificate; no formal inverse-tree or moving-target theorem",
+  "limitations": [
+    "Cached pinned Mathlib reused; no cold or current-checker replay",
+    "Paper inverse arithmetic and Syracuse catalogue bridges not formalized here"
+  ]
+}
