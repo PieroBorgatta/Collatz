@@ -143,3 +143,18 @@ cancellation; it explicitly leaves unbounded rational-anchor distances
 and variable-depth common-future descent uncovered. Thus the present
 recharge mechanism and inherited-line quantifiers remain distinct, while
 the broader negative-cycle-shadow obstruction method is already prior.
+## Additional primary scope control: paradoxical sequences
+
+Olivier Rozier and Claude Terracol, *Paradoxical behavior in Collatz
+sequences*, [arXiv:2502.00948v5](https://arxiv.org/html/2502.00948v5),
+17 May 2026, published in Discrete Mathematics 349(10), 115167 (October
+2026), use “paradoxical” for a finite shortcut segment whose homogeneous
+coefficient is below one although its endpoint is at least its source.
+I read complete Sections 1--4, including the remainder-order proof,
+Theorem 3.2, its finiteness corollary and the harmonic-mean bounds. The
+present recharge and critical low-exit families have every prefix gain
+above one, so they do not instantiate that definition. These are different
+questions about coefficient and current height. No equivalent inherited
+companion affine-menu or moving-target mass statement appears in those
+read sections. The paper's computational classification and heuristic
+finiteness analysis were not replayed here.

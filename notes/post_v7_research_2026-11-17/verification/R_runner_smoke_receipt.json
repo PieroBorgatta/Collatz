@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "purpose": "End-to-end test of the new replay runner fresh-overlay import path; not a new proof or independent kernel",
+  "selected_source_count": 4,
+  "selected_audited_root_count": 18,
+  "full_session_source_count": 10,
+  "full_session_original_audited_roots": 42,
+  "started_at_utc": "2026-11-17T15:37:55.126391+00:00",
+  "completed_at_utc": "2026-11-17T15:43:06.263853+00:00",
+  "manifest_sha256": "cd543a2e47880f25c4a4e070d025ad7fb09b0060c1dff0fecb836373c8b47ef5",
+  "replay_result_sha256": "43fa723c62aac29457751f0305a86c9300a9544a04f23af93119ba2341fef5c8",
+  "cached_imports_rebuilt": false,
+  "independent_kernel_replay": false
+}

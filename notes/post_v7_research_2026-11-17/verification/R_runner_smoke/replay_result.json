@@ -1,0 +1,187 @@
+{
+  "cached_imports_rebuilt": false,
+  "canonical_source_mutations": false,
+  "compiler_memory_limit_MiB": 4096,
+  "compiler_threads": 1,
+  "completed_at_utc": "2026-11-17T15:43:06.263853+00:00",
+  "independent_kernel_replay": false,
+  "manifest_sha256": "cd543a2e47880f25c4a4e070d025ad7fb09b0060c1dff0fecb836373c8b47ef5",
+  "mathlib_revision": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "passed": true,
+  "requested_modules": [
+    "A_BinaryCodeHarmonicBudget",
+    "B_ExactCylinderBand",
+    "A_ActualCodedCylinderBudget",
+    "A_CodedDeepGammaBudget"
+  ],
+  "sources": [
+    {
+      "audited_roots": {
+        "PostV7.BinaryCodeHarmonicBudget.binary_code_band_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.BinaryCodeHarmonicBudget.envelope_finite_tail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.BinaryCodeHarmonicBudget.envelope_range_tail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "command": [
+        "/Volumes/AFUOCO/MAC/Applicazioni/elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "--memory=4096",
+        "--threads=1",
+        "--root=/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/notes/post_v7_research_2026-11-17/verification",
+        "-o",
+        "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/R_runner_smoke_20261117T1537/overlay/A_BinaryCodeHarmonicBudget.olean",
+        "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/notes/post_v7_research_2026-11-17/verification/A_BinaryCodeHarmonicBudget.lean"
+      ],
+      "compiler_exit_code": 0,
+      "log_sha256": "d44decaa58e61aba3611ca31c4e79ae8b8b718c5b1621d65c8e58bdff08d9dd4",
+      "module": "A_BinaryCodeHarmonicBudget",
+      "olean_sha256": "28c50b2fc8cf556628b595ee3185568dce5248163364509e623756e5beb25b0b",
+      "passed": true,
+      "source_sha256": "f080cfa1bd9df323006a2211e1ab27bbc2f7472f118b7fe1aa948b0fe58c0720"
+    },
+    {
+      "audited_roots": {
+        "PostV7.ExactCylinderBand.actual_deep_word_precision": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.ExactCylinderBand.actual_word_band_envelope": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.ExactCylinderBand.actual_word_band_reciprocal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.ExactCylinderBand.card_le_div_add_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.ExactCylinderBand.matches_modEq_exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.ExactCylinderBand.source_precision_of_deep_match": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "command": [
+        "/Volumes/AFUOCO/MAC/Applicazioni/elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "--memory=4096",
+        "--threads=1",
+        "--root=/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/notes/post_v7_research_2026-11-17/verification",
+        "-o",
+        "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/R_runner_smoke_20261117T1537/overlay/B_ExactCylinderBand.olean",
+        "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/notes/post_v7_research_2026-11-17/verification/B_ExactCylinderBand.lean"
+      ],
+      "compiler_exit_code": 0,
+      "log_sha256": "48052d4e00fbc99bb579cadef59339214df799da80b14cc885826e36f096308e",
+      "module": "B_ExactCylinderBand",
+      "olean_sha256": "389b4dd10e973671e0ef820b4d396e7d0588bfd8b4c4fb8c6d00f81dbfcb9c33",
+      "passed": true,
+      "source_sha256": "629e6a7ce644947e68b2e063af3c0b5b839ed93ad17c0feb383104a6c7922346"
+    },
+    {
+      "audited_roots": {
+        "PostV7.ActualCodedCylinderBudget.actual_coded_incidence_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.ActualCodedCylinderBudget.actual_coded_word_source_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.ActualCodedCylinderBudget.actual_deep_coded_incidence_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.ActualCodedCylinderBudget.actual_word_coded_reciprocal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "command": [
+        "/Volumes/AFUOCO/MAC/Applicazioni/elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "--memory=4096",
+        "--threads=1",
+        "--root=/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/notes/post_v7_research_2026-11-17/verification",
+        "-o",
+        "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/R_runner_smoke_20261117T1537/overlay/A_ActualCodedCylinderBudget.olean",
+        "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/notes/post_v7_research_2026-11-17/verification/A_ActualCodedCylinderBudget.lean"
+      ],
+      "compiler_exit_code": 0,
+      "log_sha256": "2607885192ad9f62424c80f9c6c559e587b609e5d9d548943924e28b71e8fd70",
+      "module": "A_ActualCodedCylinderBudget",
+      "olean_sha256": "955d2fe6a38f2bca948ed22c69c1902b615644235eb3e33bbbb9a0db00d1201e",
+      "passed": true,
+      "source_sha256": "e7bfc959ea2f10b2f7a6592a6e3e4945fe5f9002b4ed3a20a1cefb0e61059828"
+    },
+    {
+      "audited_roots": {
+        "PostV7.CodedDeepGammaBudget.actual_deep_coded_gamma_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.CodedDeepGammaBudget.first_arrival_at_each_index": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.CodedDeepGammaBudget.observed_endpoint_le_exp27": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.CodedDeepGammaBudget.relative_gain_le_source_reciprocal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PostV7.CodedDeepGammaBudget.target_index_unique": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "command": [
+        "/Volumes/AFUOCO/MAC/Applicazioni/elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "--memory=4096",
+        "--threads=1",
+        "--root=/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/notes/post_v7_research_2026-11-17/verification",
+        "-o",
+        "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/R_runner_smoke_20261117T1537/overlay/A_CodedDeepGammaBudget.olean",
+        "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/notes/post_v7_research_2026-11-17/verification/A_CodedDeepGammaBudget.lean"
+      ],
+      "compiler_exit_code": 0,
+      "log_sha256": "93662b3cc710ee3f369328c097753a6599e03ade02f8de53e53e4d23180c59a2",
+      "module": "A_CodedDeepGammaBudget",
+      "olean_sha256": "a9e8e681df7a555c495f85c7e5618b5e11e9a8cbab17d9969ad8603e9feee9b6",
+      "passed": true,
+      "source_sha256": "4309df455824915e3117bb9cd33b683486e9994ff1528249a4e1e1261f373269"
+    }
+  ],
+  "started_at_utc": "2026-11-17T15:37:55.126391+00:00",
+  "toolchain": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)"
+}

@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "completed_at_utc": "2026-11-17T15:13:13.673311+00:00",
+  "working_directory": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/lean",
+  "command": "lake env lean --threads=1 --tstack=65536 -M3072 --root=../notes/post_v7_research_2026-11-17/verification -o ../work/post_v7_research_2026-11-17/code_overlay/B_ExactCylinderBand.olean ../notes/post_v7_research_2026-11-17/verification/B_ExactCylinderBand.lean",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "scope": "Actual exact-word cylinder to finite source-band reciprocal envelope, plus actual affine endpoint/depth to the precise dyadic-bit requirement. No full moving-target Gamma, occupation, code encoder, or lower mass theorem is asserted.",
+  "audited_roots": {
+    "PostV7.ExactCylinderBand.card_le_div_add_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.ExactCylinderBand.matches_modEq_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.ExactCylinderBand.actual_word_band_reciprocal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.ExactCylinderBand.actual_word_band_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.ExactCylinderBand.source_precision_of_deep_match": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.ExactCylinderBand.actual_deep_word_precision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sha256": {
+    "B_ExactCylinderBand.lean": "629e6a7ce644947e68b2e063af3c0b5b839ed93ad17c0feb383104a6c7922346",
+    "B_ExactCylinderBand.log": "b7eb6c023b6e1b24d9c05dd015c39c22c1c46299b9e7a8c8e1958ee79783bdda",
+    "B_ExactCylinderBand.olean": "389b4dd10e973671e0ef820b4d396e7d0588bfd8b4c4fb8c6d00f81dbfcb9c33"
+  },
+  "canonical_imports": {
+    "CollatzShadowing.ExactCylinders": {
+      "source_sha256": "a638c39aad52bfb02cc6c100424d4caf9a190c97d3767ad9c76efefd1e26b2f3",
+      "cached_olean_sha256": "f1a4ddcdda5d1a15b51ecc739cf02876e5d298f11842d9919f19d2355897b521"
+    }
+  },
+  "trust_boundary": "Pinned Lean4.29.1 using cached Mathlib and canonical project imports. The new standalone source was elaborated and checked with six transitive axiom reports; the complete canonical import closure was not rebuilt and there was no independent kernel replay.",
+  "attempt_notes": [
+    "First check had one cast-field inference error in Nat.cast_div_le; fixed by giving its real inequality an explicit type.",
+    "Added actual logarithmic-band precision wrapper before the successful second check."
+  ],
+  "warnings": "Two unused/unreachable trailing tactic sites; no proof errors."
+}

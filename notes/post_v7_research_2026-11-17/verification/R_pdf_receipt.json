@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-17T15:48:57.070474+00:00",
+  "source_path": "notes/post_v7_research_2026-11-17/paper/POST_V7_RESEARCH_NOTE_EN.tex",
+  "source_sha256": "2c65c84bae85e28d6e61b13977dfd45d83800ae8e5367b8800e156ec75d9ffd6",
+  "pdf_work_path": "work/post_v7_research_2026-11-17/pdf_build/POST_V7_RESEARCH_NOTE_EN.pdf",
+  "pdf_sha256": "da0d3991fe159bd2db6cd56d01fe8f103b7aa06bd03263c4844bcd7ec3f04703",
+  "compiler": "Bundled Tectonic0.17.0, untrusted mode",
+  "compiler_exit_code": 0,
+  "page_count": 3,
+  "build_receipt_sha256": "54fb8863923756dc4273bb70ee5ffcb901bb83d8fb9b5dc9081e93fe5905297c",
+  "render_scale_to_pixels": 1800,
+  "rendered_pages": [
+    {
+      "page": 1,
+      "png_sha256": "9676fdc2b805877d509d3f05b2b7b9e3b459a5426958bb479d96f0dacd2f62bd"
+    },
+    {
+      "page": 2,
+      "png_sha256": "f27c3814f67afe16f442f1a84e6ae50463600becdf4ccf8454841538fae287f3"
+    },
+    {
+      "page": 3,
+      "png_sha256": "10fef07eec7876f5e034b95e0267c7ad54240c0ed68aeb01620912c6a5bffe8f"
+    }
+  ],
+  "visual_review": "Coordinator inspected all three final page images; pages2and3 pixel-identical after the final page1 premise fix. No clipping, overlaps or unreadable glyphs found.",
+  "mathematical_review": "Construction agent checked formal mapping; adversarial agent checked mathematics/guards; literature agent checked attribution/status. Recommended premise and scope fixes applied.",
+  "limitations": [
+    "Whole one-ball operator theorem is paper; only actual-word legality has a new standalone Lean check.",
+    "The deep coded Gamma theorem is checked; full shallow addition and encoder parsing remain paper."
+  ],
+  "build_receipt_path": "verification/R_pdf_build_receipt.json"
+}

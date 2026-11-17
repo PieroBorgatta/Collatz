@@ -81,7 +81,7 @@ closure. The imported mixing implementation, all proof bodies, all
 transitive imports, and kernel behavior were not independently audited.
 The repository's own audit and successful-build descriptions are author
 reports. At the time of this initial pass no build or axiom audit had
-been executed. The later check described below is in progress.
+been executed. The later check described below stopped incomplete.
 
 ## Targeted formal acceptance check: incomplete, resource limited
 
@@ -209,4 +209,18 @@ universal L1 bound. The normalization is the all-residue mean times
 `2/3`, as in the paper. No atom floor remains as a visible theorem
 argument of that wrapper. This is an independent narrow AI source review,
 not a full Fourier-proof audit, human refereeing, or a replacement for
-the pending actual build/axiom check.
+the uncompleted target-root build/axiom check.
+
+
+## Weaker premises and an alternate source route
+
+The subsequent audit `C_D_CESARO_DEPENDENCIES_EN.md` identifies a sufficient
+common lower Cesàro average in place of an every-level atom floor, and a
+uniform inverse-linear lower natural count that implies v7 directly.
+It also traces the already published alternate weighted-path/coalescence
+route in Weaver12 and the pinned Valbuena manuscript. The Mazur and Said
+Duran source signatures and wrapper normalizations are coherent in the
+precise portions read. Their primitive analytic proofs and full formal
+closures were not accepted by a new local check here. This is a dependency
+alternative, not a conversion of v7's premise into a local unconditional
+result, and it does not change the 57/323 stopped atom-check status.

@@ -18,6 +18,26 @@ working draft while the session is active. `SESSION_LOG_EN.md` and
 
 ## Principal proof package
 
+- `agents/B_CODE_LENGTH_MASS_BARRIER_EN.md`: the general unconditional
+  binary-code obstruction; its full finite deep relative-mass core is now
+  checked in `verification/A_CodedDeepGammaBudget.lean`. It counts actual
+  word/source incidences and needs no alternative first-arrival or
+  different-parent premise. The observed segment is a true first arrival.
+- `agents/C_RATIONAL_BALL_PROFILE_BARRIER_EN.md`: one two-sided bounded
+  ternary unit ball forces `q>=3/2` for an arbitrary positive inverse
+  majorant. A fixed-affine height extension excludes inverse-superharmonic
+  weights for every real index. This is a paper theorem with classical
+  pressure/negative-anchor precedents identified.
+- `FINITE_TERNARY_ANCHOR_BARRIER_EN.md`: explicit finite-anchor case and
+  an anchor-dependent uniform gap; any full unit basin is permitted.
+- `MONOTONE_VALUATION_ROW_SUPREMA_EN.md`: exact analytical row reduction
+  for bounded monotone profiles and an independent complete54-row upper
+  certificate below1.564982.
+- `HITTING_DEPTH_POSITIVE_CONTROLS_EN.md`: arbitrary positive functions
+  escape the restricted classes, with an exact explanation of the lost
+  floor and cancellation when converting weighted bounds back to mass.
+
+
 - `agents/B_STRUCTURED_CORRIDORS_EN.md`: arbitrary-depth relative-mass
   summability for actual moving-target first arrivals described by a fixed
   finite periodic dictionary and a bounded piece count. Finite simple
@@ -62,7 +82,7 @@ individual finite certificate against an unrelated numerical threshold.
 
 ## Verification boundary
 
-The five completed new standalone project files use pinned Lean 4.29.1
+The ten completed new standalone project files use pinned Lean 4.29.1
 and cached Mathlib, with strict selected-root transitive-axiom receipts:
 
 - `verification/DiscountedOrbitBudget.lean`: finite discounted shortcut
@@ -77,9 +97,23 @@ and cached Mathlib, with strict selected-root transitive-axiom receipts:
   arrival and the natural binary-logarithm bound.
 - `verification/A_ValuationWeightRefinedCore.lean`: three strengthened
   real-sequence roots for the exact quadratic and strict rational bound.
+- `verification/A_BinaryCodeHarmonicBudget.lean`: finite floor tails and
+  actual Mathlib binary Kraft, including the rounding contribution.
+- `verification/B_ExactCylinderBand.lean`: actual matched-word cylinders,
+  full final odd bit, progression cardinality/reciprocal bound, and true
+  endpoint depth implying source precision.
+- `verification/A_ActualCodedCylinderBudget.lean`: the complete finite
+  actual deep coded word/source harmonic theorem, including literal pairs.
+- `verification/A_CodedDeepGammaBudget.lean`: the complete deep relative
+  mass theorem, including the actual observed exp27 and Gamma bridge.
+- `verification/B_OneBallConnector.lean`: actual valuations and endpoint
+  from the integer odd affine certificate for the one-ball return word.
+  This checks legality; the full local operator theorem remains paper.
 
-The integer/CRT inverse rows, word decomposition and mass applications
-remain paper proofs. None is
+The shallow inverse-tree application, explicit encoder parsing and the
+new local operator/anchor arguments remain paper proofs. The actual deep
+coded mass theorem is fully checked under its stated code-image and
+observed-first-arrival hypotheses. None is
 a cold dependency rebuild, independent kernel implementation, or current
 checker replay. The permitted standard axioms are `propext`,
 `Classical.choice`, `Quot.sound`.
@@ -100,3 +134,24 @@ isolated pinned closure of the external atom-floor target is resource-limited
 and incomplete. Source hashes and the modules actually accepted are recorded;
 this is neither completed target acceptance nor full analytic endorsement.
 `INTERVAL_INPUT_READING_EN.md` records the separate adaptive-word input review.
+
+## Replaying the standalone verification
+
+`agents/A_FORMAL_REPLAY_EN.md` and
+`verification/A_formal_replay_manifest.json` describe the isolated source
+order, exact cache/pin fingerprints and selected axiom roots. The Python
+runner `verification/A_replay_post_v7_formal.py` validates read-only by
+default; only explicit `--run` compiles sequentially into a new task-owned
+work overlay. The ten source checks have 42 selected audited roots. The new runner's four-module deep-mass closure also passed one
+end-to-end fresh-overlay replay (18 selected roots), recorded separately
+from the ten original acceptances. Cached canonical imports were reused.
+This replay facility does not rebuild or independently authenticate the
+cached canonical imports.
+
+## Short technical note
+
+`paper/POST_V7_RESEARCH_NOTE_EN.tex` gives a three-page English note with
+the two headline statements, the proof mechanisms, verification boundaries
+and primary comparisons. The rendered PDF was checked visually on every
+page; `verification/R_pdf_receipt.json` binds its source and output hashes.
+It is a local post-v7 note, not a new published release.

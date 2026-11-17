@@ -1,0 +1,12 @@
+'PostV7.ActualCodedCylinderBudget.actual_word_coded_reciprocal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PostV7.ActualCodedCylinderBudget.actual_coded_word_source_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PostV7.ActualCodedCylinderBudget.actual_coded_incidence_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PostV7.ActualCodedCylinderBudget.actual_deep_coded_incidence_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

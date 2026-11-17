@@ -105,3 +105,64 @@ ternary digits by this short word can require enormous exponents. It is
 a classical qualitative modular construction used only to verify domain
 scope. Restricting a proposed bounded valuation-only majorant to one
 hypothetical divergent basin does not by itself evade these obstructions.
+
+## Density in any unit basin does not require nonperiodicity
+
+The same table and modular construction work for **every** positive odd
+unit root `b`, including a periodic root such as one. The nonperiodicity
+assumption above was needed only to label all witnesses nonperiodic.
+It was not used to construct `R`, to prove `S(n_m)=R`, or to solve the
+finite ternary congruences. Thus the full unit predecessor basin `B(b)`
+is inverse closed and has arbitrarily large representatives of every
+finite ternary unit class, with no cycle-status assumption.
+
+This is sufficient for pointwise inverse-weight arguments whose only
+domain requirements are inverse closure and those unbounded ternary
+representatives. It does not remove first-arrival or nonperiodicity
+hypotheses from local periodic-piece clocks, hitting-depth identities,
+or off-spine source-allocation lemmas. Those are different uses of the
+domain.
+
+One must also avoid silently upgrading ternary density to joint binary
+and ternary density inside this basin. If a proof needs a source near
+`-1` of exact exponent `e>=2`, choose its **target** `y` inside the basin
+instead. Put `a_e=-2^(1-e)` and prescribe
+
+`nu3(y-a_e)=k+1`.
+
+This is one finite ternary unit annulus. Its actual parent
+
+`x=(2^e*y-1)/3`
+
+is automatically positive, odd, a unit for `k>=1`, and in the same basin.
+Since `y` is odd its exponent is exactly `e`, while
+
+`x+1=(2^e/3)*(y-a_e)`
+
+gives `nu3(x+1)=k`. No unproved simultaneous binary-class density is
+needed. Rational ternary anchors are interpreted by denominator inversion
+modulo powers of three; their denominators here are powers of two.
+
+## Hitting-depth gauges have zero infimum in every ternary class
+
+Fix a nonperiodic unit root `b`, and write `tau_b` for first Syracuse
+hitting depth inside its basin. Repeatedly applying the six-case table
+constructs an actual ancestor `R_L=1 mod3` of every desired depth `L>=1`.
+Nonperiodicity gives `tau_b(R_L)=L`: a shorter hit would repeat the root
+on the displayed forward path. For each desired finite unit ternary class,
+the construction `n_m=(R_L*4^m-1)/3` then supplies arbitrarily large sources
+in that class with `tau_b(n_m)=L+1`.
+
+Consequently, for each fixed `0<t<1`, the positive hitting-depth weight
+`h_t(n)=t^(tau_b(n))` has infimum zero in **every** ternary unit class
+within this basin. It admits no positive ternary local lower bound at any
+unit point. This gives an explicit reason why the unrestricted positive
+majorants in `HITTING_DEPTH_POSITIVE_CONTROLS_EN.md` escape hypotheses
+requiring local upper and positive lower bounds away from finitely many
+ternary singularities.
+
+The same assertion holds for the known basin of one: first use the
+nonperiodic ancestor `13 -> 5 -> 1`, then take arbitrarily deep ancestors
+of13 by the preceding argument. Their first depths to one differ from
+their depths to13 by the fixed constant two. No unknown termination or
+basin-density estimate is used.

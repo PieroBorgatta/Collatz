@@ -1,0 +1,3 @@
+'PostV7.BinaryCodeHarmonicBudget.envelope_range_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.BinaryCodeHarmonicBudget.envelope_finite_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.BinaryCodeHarmonicBudget.binary_code_band_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

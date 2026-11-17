@@ -43,7 +43,11 @@ If `alpha<1` and `K H<=q H` pointwise, then
 If `alpha>=1`, no finite uniform `q` is possible.
 
 Consequently no such positive profile makes `H` inverse-superharmonic
-(`K H<=H`) for any real `alpha`.
+(`K H<=H`) for any real `alpha`. The uniform-margin refinement below
+strengthens this: every possible finite majorant satisfies
+`q>=q_*`, where `q_*=1.158093414...>8/7` is independent of the height
+index and the positive phase profile. This constant optimizes two
+specified necessary inequalities, not the full ansatz.
 
 The statement is valid on all positive odd units, on the nonperiodic
 unit domain, or inside any one inverse-closed nonperiodic unit basin.
@@ -142,6 +146,59 @@ For `W=1`, the separate exact-row theorem strengthens the elementary
 lower bound `q>=3/2` to `q>=131/84`; its positive-profile bootstrap has
 a checked real-sequence core. That quantitative refinement is not
 required for the present impossibility of `q=1`.
+
+## A uniform gap even when the height index varies
+
+The preceding bound approaches one as `alpha` approaches one from below.
+That does not mean this ansatz can make the true majorant arbitrarily
+close to one. A second family of same-phase parents gives a uniform gap.
+
+Put `t=1-alpha>0`. At arbitrarily large targets `n=1 mod9`, all genuine
+parents with exponents `e=2+6r`, `r>=0`, have phase zero, the same phase
+as the target. In particular the positive factor `F_0` cancels. Fix a
+finite integer `J`, take the height limits at its first `J` parents, and
+only then let `J` grow. The finite-subsum premise gives
+
+`q>=B(t)=sum_(r>=0) (3/2^(2+6r))^t`
+`       =(3/4)^t/(1-2^(-6t))`.
+
+There is no exchange of an infinite parent sum with a moving root. Each
+finite `J` inequality is obtained first; their nonnegative geometric
+limits then remain bounded by the same `q`. The chain/return proof
+already gives `q>=A(t)=(3/2)^t`.
+
+The function `A` strictly increases with `t`, whereas `B` strictly
+decreases: each positive term in its series has a base below one. Their
+unique crossing is obtained by putting `z=2^t>1` and solving
+
+`z^6-z^5-1=0`.
+
+There is exactly one such root `z_*`: `z^5*(z-1)` is continuous and
+strictly increasing from zero to infinity on `z>1`. Define
+
+`q_*=(3/2)^(log2(z_*))=1.15809341436170...`.
+
+For `t` on either side of the crossing, one of the two necessary bounds
+is at least `q_*`. Hence every admissible height factor and positive
+profile has `q>=q_*`, independently of `alpha`. The decimal is illustrative;
+the polynomial root and displayed expression define the exact constant.
+No assertion is made that this bound is attainable for the full operator.
+
+A simpler exact lower comparison needs no polynomial root. If `t>=1/3`,
+`A(t)>=(3/2)^(1/3)`. If `0<t<=1/3`,
+
+`B(t)>=B(1/3)=(4/3)^(2/3)>(3/2)^(1/3)`.
+
+The last comparison is equivalent to `16/9>3/2`. Moreover
+`(3/2)^(1/3)>8/7`, since `3*343=1029>1024=2*512`.
+Thus in particular `q>8/7` uniformly. The `alpha>=1` case still admits
+no finite `q` at all. The same argument covers all logarithmic powers
+and the restricted basin domains already specified.
+
+This refinement uses the same fixed-affine scaling premise and the
+phase-zero exponent class already present in the exact inverse-row table.
+Its proof was checked by the adversarial agent. No new Lean declaration
+for these limit and real-power steps is asserted.
 
 ## What remains outside the theorem
 

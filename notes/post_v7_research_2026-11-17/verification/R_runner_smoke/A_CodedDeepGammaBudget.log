@@ -1,0 +1,7 @@
+'PostV7.CodedDeepGammaBudget.observed_endpoint_le_exp27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.CodedDeepGammaBudget.relative_gain_le_source_reciprocal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PostV7.CodedDeepGammaBudget.first_arrival_at_each_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.CodedDeepGammaBudget.target_index_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.CodedDeepGammaBudget.actual_deep_coded_gamma_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

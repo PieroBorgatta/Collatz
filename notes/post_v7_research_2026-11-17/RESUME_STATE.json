@@ -1,5 +1,5 @@
 {
-  "recorded_at_utc": "2026-11-17T14:43:18.490016+00:00",
+  "recorded_at_utc": "2026-11-17T15:50:48.463792+00:00",
   "start_utc": "2026-11-17T13:22:53Z",
   "deadline_utc": "2026-11-17T16:22:53Z",
   "requested_wall_minutes": 180,
@@ -7,9 +7,9 @@
   "first_checkpoint_commit": "1cddd70",
   "goal_status": "active; research ongoing, do not claim180minutesbeforedeadline",
   "agents": {
-    "paired_constructions": "Actual repeated-word clock and global first-arrival window Lean proof in progress; one compiler",
-    "adversarial_review": "Quantifying source allowances for many-small exits, then auditing stronger radial-profile quadratic",
-    "literature_audit": "Stopping infeasible external closure at clean boundary, recording exact partial scope; primary operator/complexity comparison"
+    "paired_constructions": "All10Lean sources/42roots and replaymanifest accepted; final PDF/formal-map review.",
+    "adversarial_review": "Allmainproofs and oneballactualconnector passed; finalPDFmathreview.",
+    "literature_audit": "37source records with explicitly scoped readings; selectedDuranmanual chain, external57/323incomplete, finalnovelty/PDFreview."
   },
   "external_driver_pid": null,
   "external_checkout": "work/post_v7_research_2026-11-17/C_external_atoms",
@@ -20,13 +20,19 @@
     "verification/A_ValuationWeightCore.lean",
     "verification/B_FirstArrivalMultiplicity.lean",
     "verification/A_PeriodicPieceClock.lean",
-    "verification/A_ValuationWeightRefinedCore.lean"
+    "verification/A_ValuationWeightRefinedCore.lean",
+    "verification/A_BinaryCodeHarmonicBudget.lean",
+    "verification/B_ExactCylinderBand.lean",
+    "verification/A_ActualCodedCylinderBudget.lean",
+    "verification/A_CodedDeepGammaBudget.lean",
+    "verification/B_OneBallConnector.lean"
   ],
   "core_findings": [
-    "Arepayment/no-net-height/finite inherited affine menu theorem",
-    "Cfixed and slowly growing periodic-piece complexity cannot give nonsummable offspineGamma; finiteprefix firstarrival version multiplicity2",
-    "simple productive SCC DFA corollary; branching recurrent automata remain outside",
-    "Every positive valuation-only profile q>=131/84 after automatic uniform bootstrap; auxiliary exact q<313/200 certificate. Stronger full-row quadratic under investigation, not yet accepted."
+    "Complete finite deep codedGamma bound fullycheckedinLean, includingactualwords, observedfirstarrival, fullsourceprecision, binaryUDKraft and exp27; totalshallowaddition/encoderpaper.",
+    "One-ball localoperatorobstruction: anypositiveh withq<1.5 hasinf0orsupinfinityineveryternaryunitball ofonefixedbasin. Paperproof; wordlegalitychecked.",
+    "Heightregularity/finiteanchorextension; positivecontrolunrestrictedhittingdepthweightsescapebyzero localfloor.",
+    "Allpositivevaluationprofiles requireq>=1.56498055274852; sequencesformal, arithmeticrowbridgepaper; completecap3upperq<1.564982.",
+    "Arbitrarysourcef3/f4renewalguardtables andsource-dependentcostqualifications; no globallowerallocation."
   ],
   "limitations": [
     "Main inverse/mass/word arithmetic applications on paper, not fully formalized",
@@ -50,5 +56,13 @@
   ],
   "external_cache_optimization": "C authorized byte-identical dependency-cache relocation to internal /tmp SSD, source hashes/pins/compiler unchanged, single existing driver only; record receipt and avoid duplicates.",
   "external_accepted_modules": 57,
-  "external_total_modules": 323
+  "external_total_modules": 323,
+  "second_checkpoint_commit": "da4d190",
+  "audited_roots": 42,
+  "remaining_work": [
+    "Root final semantic read of coded finite-fiber composition/source precision, with all accepted proof inputs frozen.",
+    "Save user-facing PDF/synthesis/archive, verify archive hashes and no frozen/export changes.",
+    "At or after16:22:53UTC recordactualelapsed180minutes, finalize Englishmetadata/localcommit and Italianchatreport<=300words."
+  ],
+  "runner_smoke_result": "PASS four-module fresh work-overlay closure,18 selected roots; cached canonical imports reused; no cold or independent checker replay."
 }

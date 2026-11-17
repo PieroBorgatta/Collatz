@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "completed_at_utc": "2026-11-17T15:32:02.571119+00:00",
+  "command": "lake env lean --threads=1 --tstack=65536 -M3072 --root=../notes/post_v7_research_2026-11-17/verification -o ../work/post_v7_research_2026-11-17/code_overlay/B_OneBallConnector.olean ../notes/post_v7_research_2026-11-17/verification/B_OneBallConnector.lean",
+  "working_directory": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/lean",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "scope": "Actual word legality and exact endpoint for replicate L 1 ++ [e] from a subtraction-free integer affine balance and an odd endpoint. No topological ball selection, unit-domain closure, inverse-majorant or pressure theorem is asserted.",
+  "audited_roots": {
+    "PostV7.OneBallConnector.connectorWord_const_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.OneBallConnector.connector_matches_of_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.OneBallConnector.connector_actual_endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sha256": {
+    "B_OneBallConnector.lean": "a5bec403e72cb84820bdb5e66b84d4c526fd4b78d6bf3bb5f65a840ea0e970cd",
+    "B_OneBallConnector.log": "9b26a102d5173ee7a5df194000bd6453e7fb857f3403fa743624423993393d78",
+    "B_OneBallConnector.olean": "c263d0946441732759ea7d6269c4e2478746a4220e2de09b82bf52e907370c96"
+  },
+  "canonical_imports": {
+    "CollatzShadowing.ExactCylinders": {
+      "source_sha256": "a638c39aad52bfb02cc6c100424d4caf9a190c97d3767ad9c76efefd1e26b2f3",
+      "cached_olean_sha256": "f1a4ddcdda5d1a15b51ecc739cf02876e5d298f11842d9919f19d2355897b521"
+    }
+  },
+  "trust_boundary": "The new standalone source passed the pinned Lean4.29.1 compiler with cached Mathlib and canonical imports. No cold rebuild of that closure or independent checker replay.",
+  "attempt_notes": [
+    "Passed first compiler check."
+  ],
+  "warnings": "None."
+}

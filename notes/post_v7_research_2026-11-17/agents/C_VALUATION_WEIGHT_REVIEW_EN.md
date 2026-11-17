@@ -79,3 +79,35 @@ The modular access mechanism is classical and gives no useful lower mass.
 
 The further height-times-phase theorem has a separate review in
 `C_HEIGHT_WEIGHT_SOURCE_REVIEW_EN.md`; its profile need not be bounded.
+
+
+## Refined six-edge quadratic and formal core
+
+I read the complete `VALUATION_WEIGHT_SHARPENING_EN.md` proof. The three
+strengthened rows pass an independent arithmetic and scalar check: the
+exponents7/13 have phase1 at target depth at least3, and the return rows
+use exponents8/14 and9/15, whose parent-plus-one expressions coincide.
+The exact combined gain `c=195/16384`, tail-index suprema, positive
+elimination factor and final quadratic all agree. This refines the lower
+bound to the positive root of
+`q^2-(1069057/688128)q-585/32768`, about1.5649805527, without asserting
+optimality. The small rational upper certificate is a separate complete
+periodic-row computation, not an assumption that the lower bound is sharp.
+
+I also read all of `A_ValuationWeightRefinedCore.lean`, its three-root log,
+receipt and formal-boundary note. The source/log hashes independently match
+`f4afc493588ab956f63ca2a282382b57a579e9d990b9d135d7fafe50bcc3331c` and
+`a58f3c0d8e713a4e663a53281561469f8ec3ce71dae35417ac16595474e51ed9`.
+Its premises are normalized positive bounded sequence consequences, with
+the three rows stated explicitly. Its conclusion is the exact quadratic
+and strict rational `q>78249/50000`; no decimal/square-root approximation
+is formalized. The axiom logs contain only the three standard principles.
+I did not recompile or independently kernel-replay it. Actual inverse rows,
+normalization, CRT witnesses and basin scope remain paper bridges.
+
+The sharpened constant does not change the primary comparison: Béhani's
+weighted preimage-ratio norm formula and Krasikov–Lagarias positive weights
+are established mechanisms for different operators/inequalities. Targeted
+radial/valuation-profile searches found no equivalent restricted-profile
+bound in the primary portions read. This remains a narrowly stated project
+candidate, without an exhaustive priority or spectral-optimality claim.

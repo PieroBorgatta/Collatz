@@ -1,0 +1,144 @@
+{
+  "checked_at_utc": "2026-11-17T15:08:16.935759+00:00",
+  "scope": "Read/source-signature audit only; not formal acceptance; no supplied scripts or compilers run",
+  "files": [
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/valbuena_a7275.tex",
+      "bytes": 125523,
+      "sha256": "fa4e6c790002bdbb32c1679eb0b833574e110f0462f16a0e2303594137822850"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/mazur_predecessors_v1.1.zip",
+      "bytes": 55103,
+      "sha256": "55ceb4df0cca17ae728dc65b30bf5077000e1b47f2dc322454eea9f637ac75b3"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/mazur_baseline_v2.1.zip",
+      "bytes": 914975,
+      "sha256": "23f5cac4d66e696401144658752cf180a13ce70373a122f00693e1e1fe969c1f"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/duran_gao_v1.pdf",
+      "bytes": 181353,
+      "sha256": "ceb7d9ae27fdb037a0139cd25300b1680f741576e1e0a91f5b135d43771f7f7a"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/duran_lean_v1.zip",
+      "bytes": 122906,
+      "sha256": "a3c20737f2da4fc57a1dfcc9adbe7645d652a1668050b1f5fc6c37a905ebf9da"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/mazur_predecessors_v1.1/collatz-predecessor-density/CollatzPredecessorDensity.lean",
+      "bytes": 2105,
+      "sha256": "eb5aef151a767622d1a28ee0dce1473e8b85aafa30f434809462193fa1d383f9"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/mazur_predecessors_v1.1/collatz-predecessor-density/Erdos1135/ND/PositiveDensity/GeneralTargetTerminalCensus.lean",
+      "bytes": 14836,
+      "sha256": "a21009e65f764d848755404965f5fb287bcdc67fd61d9aed259cee1966c16db6"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/mazur_predecessors_v1.1/collatz-predecessor-density/Erdos1135/ND/PositiveDensity/GeneralTargetFrozenSeed.lean",
+      "bytes": 5587,
+      "sha256": "c7728eeae7c5fcf00ac22766f21c9363cb56919ad53143472066c926d0f3ee80"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/mazur_predecessors_v1.1/collatz-predecessor-density/Erdos1135/ND/PositiveDensity/PredecessorAnalyticSupport.lean",
+      "bytes": 8413,
+      "sha256": "147fcdcae87da02a70bc7363f01cd58583e9aa32ea2fd4bb4d6330307eb4391e"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/mazur_predecessors_v1.1/collatz-predecessor-density/Erdos1135/ND/PositiveDensity/GeneralTargetPositiveDensity.lean",
+      "bytes": 3245,
+      "sha256": "5e23daa11fc9bd22ce0bc6d303ce8f56057aa8a194e8a201f8404521ed31b667"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/mazur_baseline_selected/positive-density-log-time-collatz/Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricReferenceDensityTransport.lean",
+      "bytes": 32113,
+      "sha256": "06f592a31d7d18e704b8d693a482ef88044de4b7f1e9d3dd95fa20d22d1c896f"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/mazur_baseline_selected/positive-density-log-time-collatz/Erdos1135/ND/PositiveDensity/ExplicitNumericalSyracuseMixing.lean",
+      "bytes": 1274,
+      "sha256": "e78d3ce2a6e74f1ae85a64b93824e18ea823a85759164fbf754a17de6872afaf"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/mazur_baseline_selected/positive-density-log-time-collatz/Erdos1135/ND/PositiveDensity/ExplicitUnitSupportedFrozenSeed.lean",
+      "bytes": 8828,
+      "sha256": "6cc53b5a4076606b037f1b23951bf28f768b96a530a21cfa6cab65a0ca296aab"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/duran_lean_v1/said-duran-collatz-lean-1.0.0/depuracion/gao20260920/formal/Tejonas.lean",
+      "bytes": 29120,
+      "sha256": "95541d9d2258e4e9d7afe71125cbe259d0cee1addaef14f77e96ba1ce3cc934b"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/duran_lean_v1/said-duran-collatz-lean-1.0.0/depuracion/gao20260920/formal/Martas.lean",
+      "bytes": 14143,
+      "sha256": "a738ad4f5df52b281aa7a7186748fbb4cdf4179f4b2c3c07b01dde7f39bb152a"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/valbuena_formal_a7275/ActualBasinPolynomialFloor.lean",
+      "bytes": 3053,
+      "sha256": "756e9002202b7f6bf9f921953b6531d1b1dd27396c64c7db7d12e7315eba523c",
+      "git_blob_sha1": "c03036c9f23188a550e7df03c410b22638a3789e",
+      "pinned_commit": "a7275d5a73814d3d9a400c6fe6577de9542b03a3",
+      "upstream_path": "formal-periodic-census/source/ActualBasinPolynomialFloor.lean",
+      "read_scope": "Complete source file read; static signatures and immediate proof wrappers only, not compiler/axiom acceptance"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/valbuena_formal_a7275/CanonicalTracePolynomialFloor.lean",
+      "bytes": 2657,
+      "sha256": "0fc02abbfd683e676102e241543e28746103c52866090c71308565b5b5934e29",
+      "git_blob_sha1": "d84099c5f738a28c6887656c4e7ad9f6ccedfa0f",
+      "pinned_commit": "a7275d5a73814d3d9a400c6fe6577de9542b03a3",
+      "upstream_path": "formal-periodic-census/source/CanonicalTracePolynomialFloor.lean",
+      "read_scope": "Complete source file read; static signatures and immediate proof wrappers only, not compiler/axiom acceptance"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/valbuena_formal_a7275/GaoShortcutBridge.lean",
+      "bytes": 5214,
+      "sha256": "9beaa614e4e3ba6a17d852b6fbc93d31fa2f3f452b11f564f4067c3958b17ba2",
+      "git_blob_sha1": "a2aa84bb6f1e9ad92080bbb28ecc5c9920d4787e",
+      "pinned_commit": "a7275d5a73814d3d9a400c6fe6577de9542b03a3",
+      "upstream_path": "formal-periodic-census/source/GaoShortcutBridge.lean",
+      "read_scope": "Complete source file read; static signatures and immediate proof wrappers only, not compiler/axiom acceptance"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/valbuena_formal_a7275/BoundedFrozenSeed.lean",
+      "bytes": 6515,
+      "sha256": "8fc979610d0805abaa6b3fc190bb732b26ba5514caa9d5968c064c31aadc4478",
+      "git_blob_sha1": "3a4516530aaddb6ca63755bdcd6722e9395ea6be",
+      "pinned_commit": "a7275d5a73814d3d9a400c6fe6577de9542b03a3",
+      "upstream_path": "formal-periodic-census/source/BoundedFrozenSeed.lean",
+      "read_scope": "Complete source file read; static signatures and immediate proof wrappers only, not compiler/axiom acceptance"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/valbuena_formal_a7275/ActualBasinPeriodicMean.lean",
+      "bytes": 2320,
+      "sha256": "d1dee620448251b69e95504b86fde746726a1f8d753687f5c557f2778f6f7b56",
+      "git_blob_sha1": "b4bb86b0b7568064d619c11152bc0883a9919e84",
+      "pinned_commit": "a7275d5a73814d3d9a400c6fe6577de9542b03a3",
+      "upstream_path": "formal-periodic-census/source/ActualBasinPeriodicMean.lean",
+      "read_scope": "Complete source file read; static signatures and immediate proof wrappers only, not compiler/axiom acceptance"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/valbuena_formal_a7275/FrozenSeedPeriodicPrefix.lean",
+      "bytes": 6446,
+      "sha256": "d23c9bd35b571d4b64a872f27dec9a4b3c70058b30351a82cb704612ce33030b",
+      "git_blob_sha1": "e69442c2b6eb0d299b3cc414910a4938c25e2fe4",
+      "pinned_commit": "a7275d5a73814d3d9a400c6fe6577de9542b03a3",
+      "upstream_path": "formal-periodic-census/source/FrozenSeedPeriodicPrefix.lean",
+      "read_scope": "Complete source file read; static signatures and immediate proof wrappers only, not compiler/axiom acceptance"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-17/C_sources/valbuena_formal_a7275/BoundedInverseResidueSeed.lean",
+      "bytes": 4507,
+      "sha256": "9abc42ddfb1fe12e62d940af97aeac15598906b7c5fecf7b06d1783fdf77016d",
+      "git_blob_sha1": "ec485707b54f1242cb8c368759e4056bb7660491",
+      "pinned_commit": "a7275d5a73814d3d9a400c6fe6577de9542b03a3",
+      "upstream_path": "formal-periodic-census/source/BoundedInverseResidueSeed.lean",
+      "read_scope": "Complete source file read; static signatures and immediate proof wrappers only, not compiler/axiom acceptance"
+    }
+  ]
+}

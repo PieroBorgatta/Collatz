@@ -41,6 +41,10 @@ def main() -> int:
     expected_commit = "17e43a340f22ccc0cbd7063a0862a93f72373979"
     if commit != expected_commit:
         raise SystemExit(f"Unexpected checkout commit: {commit}")
+    if subprocess.check_output(
+        ["git", "status", "--porcelain", "--untracked-files=no"], cwd=checkout, text=True
+    ).strip():
+        raise SystemExit("External tracked sources differ from the pinned checkout")
     if (checkout / "lean-toolchain").read_text().strip() != "leanprover/lean4:v4.30.0-rc2":
         raise SystemExit("Unexpected external toolchain")
     manifest = json.loads((checkout / "lake-manifest.json").read_text())
@@ -90,6 +94,7 @@ def main() -> int:
         "commit": commit,
         "mathlib_commit": actual_mathlib,
         "lean": version,
+        "checker_binary_sha256": digest(Path(lean)),
         "local_module_count": len(order),
         "concurrency": 1,
         "memory_limit_mb_per_module": 3072,
@@ -106,6 +111,9 @@ def main() -> int:
             commit, actual_mathlib, version
         ):
             raise SystemExit("Resume pins/checker version do not match previous receipt")
+        checker_hash = digest(Path(lean))
+        if previous.get("checker_binary_sha256") != checker_hash:
+            raise SystemExit("Resume checker binary hash does not match stopped receipt")
         accepted = previous.get("modules", [])
         if len(accepted) > len(order):
             raise SystemExit("Resume receipt is longer than target closure")
@@ -128,7 +136,7 @@ def main() -> int:
             "previous_receipt_sha256": digest(snapshot),
             "verified_successful_prefix_length": len(accepted),
             "total_seconds_for_new_segment": args.total_seconds,
-            "checker_binary_sha256": digest(Path(lean)),
+            "checker_binary_sha256": checker_hash,
         })
         receipt["complete"] = False
         receipt.pop("stop_reason", None)

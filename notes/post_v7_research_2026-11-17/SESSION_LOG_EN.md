@@ -49,3 +49,21 @@ All three agents checked the stronger valuation-row quadratic. Its positive root
 The complete rational upper profile, combined with tighter exact entropy witnesses in the already-attributed packing argument, yields shallowdepth13. The growing periodic-piece coefficient therefore improves to3/8, with exact entropy margin1/896. This is a new application/quantitative threshold, not a new packing exponent.
 
 A further candidate uses unconditional prefix-free binary descriptions to bound deep word-source incidences by Kraft's inequality, potentially without first-arrival or off-parent guards on coded bands. It is still being developed and reviewed. The external atom-floor target remains incomplete at57/323 accepted modules; no formal target acceptance is claimed.
+
+## 15:38 UTC: complete coded mass verification and the local operator lemma
+
+The complete finite deep coded relative-mass theorem is accepted, with actual alternative words, actual observed first arrival through the final index, internal source precision, progression rounding, binary Kraft and the v7 exp27 bound. The ten isolated source files now have42 selected audited roots. The one-ball operator theorem remains paper; its integer affine certificate-to-actual-word guard is checked separately. No canonical v7 source was modified.
+
+The strongest paper regularity result needs just one ternary unit ball with a positive lower and finite upper profile bound; it applies inside one fixed supplied basin even if all constants depend on that basin. It does not construct the missing lower allocation on supplied moving targets. The return words have bounded piece complexity and are compatible with the coded upper obstruction. Related positive-vector pressure, finite-centre escape and canonical inverse oscillation are attributed individually.
+
+The primary-source index has37 records, with actual read scopes; this is not37 full-paper or primitive-proof audits. The coordinator independently read the complete external Martas final parameter-closure source and the Lagartijas final CF_F assembly. Their final finite parameter algebra is coherent conditional on upstream estimates; no additional compiler or external theorem acceptance is claimed. The archive SHA transcription in the alternate-D prose was corrected against the independently rehashed bytes and already-correct receipt.
+
+A separate bounded replay of the NEW runner's four-module deep-mass closure is now running once into a fresh work overlay, to test its previously unexecuted --run path. This is not a second kernel implementation or cold dependency rebuild. A three-page English TeX note compiled with bundled Tectonic; final rendering and mathematical review are ongoing.
+
+## 15:48 UTC: reproducible runner and reviewed English note
+
+The new replay runner's end-to-end four-module closure passed in a fresh work overlay from15:37:55 to15:43:06UTC, with18 selected roots and standard permitted axioms. The ten original accepted files have42 selected roots. This extra execution tests the new runner, not a second kernel or cold dependency rebuild. All canonical source/cache fingerprints remain part of the pinned manifest.
+
+The coordinator read the complete arbitrary-source f3/f4 renewal note and checked its source residues, full synchronized run, exhaustive next-gap tables, unit repair and intermediate-clock ratio. It does not force a future or supply incoming Gamma mass. The ten proof sources and their original receipts remain unchanged.
+
+The three-page English technical PDF was mathematically reviewed across all agents and visually checked on every page. It explicitly distinguishes checked deep coded mass from the paper one-ball theorem and the checked integer word-legality guard. Its final text keeps periodic-clock/off-path guards, conditional external inputs and finite-certificate limitations. The frozen release hashes were rechecked before the next local checkpoint.

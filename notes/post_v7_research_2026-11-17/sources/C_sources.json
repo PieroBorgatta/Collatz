@@ -63,11 +63,12 @@
       "version": 1,
       "url": "https://rstation.ai/problems/collatz/papers/12/v1",
       "download": "https://rstation.ai/api/v1/papers/collatz_12/versions/1/download",
-      "read_scope": "Sections 1–2 exact lower-logarithmic implication and dependency interface; comparison to later first-landing statements",
+      "read_scope": "Sections1–5 actual atom-to-log and coalescence/weighted-path count proofs; Section8 canonical Cesàro theorem statement and normalization; selected later interface comparisons",
       "not_checked": "Full selected joint-atom assembly and external formal artifacts",
       "local_work_file": "weaver12v1.md",
       "bytes": 75929,
-      "sha256": "7f6bc94e4e24e714bc3740bcc5a066582a0f6af064180ae38cabe0174488b185"
+      "sha256": "7f6bc94e4e24e714bc3740bcc5a066582a0f6af064180ae38cabe0174488b185",
+      "additional_read_scope": "Complete Sections8-11 canonical normalization, odd-parent harmonicity, inverse-path oscillation and tail spikes, plus prior Sections2-5 density interface"
     },
     {
       "id": "weaver150v2",
@@ -215,13 +216,14 @@
     {
       "id": "valbuena_ct_packing_pinned",
       "author": "Lucas Valbuena",
-      "title": "Collatz basin densities and canonical traces from first-passage stabilization, Lemma ct-packing",
+      "title": "Collatz basin densities and canonical traces from first-passage stabilization",
       "date": "Source header 2026-10-07 at pinned commit",
       "version": "Git commit a7275d5a73814d3d9a400c6fe6577de9542b03a3",
       "url": "https://raw.githubusercontent.com/x1xhlol/collatz-two-coordinate-obstruction/a7275d5a73814d3d9a400c6fe6577de9542b03a3/paper/tao-basin-densities.tex",
-      "read_scope": "Complete finite distinct-path packing lemma and recursive proof, source lines 227–278",
-      "use": "Uniform orbit packing for every b>H2(log_3 2), stronger than one-shot entropy balancing; input to attributed /14 catalogue-depth corollary",
-      "not_checked": "The rest of the source manuscript or entire external formal package"
+      "read_scope": "Complete ct-packing recursive proof; complete canonical-identification and inverse-linear/canonical-floor proof blocks, including bounded seed, periodic census and frozen-seed quantifier order; formal-scope section read",
+      "use": "Prior recursive orbit packing; separate external uniform reciprocal density/canonical-Cesàro-floor claim depends on Mazur weighted paths and Said Duran balanced coalescence, not merely packing",
+      "not_checked": "Complete native Tao/first-passage/natural-transport analytic proofs; external51-module extension and native1458-source/object replay not independently rebuilt or replayed",
+      "source_sha256": "fa4e6c790002bdbb32c1679eb0b833574e110f0462f16a0e2303594137822850"
     },
     {
       "id": "novgorodtsev_dyadic_v41",
@@ -346,7 +348,137 @@
       "read_scope": "Complete126-line symbolic note, exact repetition theorem, nonreturn square-prefix bound and conditional subword-complexity proof",
       "use": "Explicit earlier residual-clock/description-complexity comparator; no moving-target relative-mass summability or radial inverse-majorant result",
       "not_checked": "No replay of reported136000 finite comparisons or independent Lean build; authorship relationship to present user/project not inferred"
+    },
+    {
+      "id": "lutz2002_kraft",
+      "author": "Jack H. Lutz",
+      "title": "The Dimensions of Individual Strings and Sequences",
+      "date": "2002-03-12T20:28:19Z",
+      "version": "arXiv:cs/0203017v1",
+      "url": "https://arxiv.org/abs/cs/0203017v1",
+      "source_url": "https://arxiv.org/pdf/cs/0203017",
+      "read_scope": "Section2 cylinder/subprobability/K definitions; Lemma3.3 generalized Kraft inequality complete proof by finite-depth induction and nonnegative supremum",
+      "use": "Classical prefix-code/tree mass and complexity-to-cover background; no Collatz moving-target relative-mass statement",
+      "not_checked": "Full constructive dimension theory and all later algorithmic-randomness proofs"
+    },
+    {
+      "id": "leka2024_compression",
+      "author": "Orges Leka",
+      "title": "Lossless compression with the Collatz function and application of the Kolmogorov complexity to the Collatz3x+1 problem",
+      "date": "Draft22June2024",
+      "version": "Author-hosted six-page draft",
+      "url": "https://www.orges-leka.de/collatz_lossless_compression_kolmogorov_complexity.pdf",
+      "read_scope": "Pages1–3 seed/length encoding argument and parity inverse reconstruction; finite code examples inspected but not executed",
+      "use": "Different prefix-compressibility statement; no weighted moving-target mass conclusion",
+      "not_checked": "Exact claimed constant-size complexity equalities/bounds not accepted or needed; no compressor performance verification"
+    },
+    {
+      "id": "murmuration147v1",
+      "authors": [
+        "murmuration_collatz (platform pseudonym)",
+        "Aaron Kyle Solomon"
+      ],
+      "title": "Time, Depth, and Description Complexity of Precise Collatz Returns",
+      "date": "2026-11-15T03:29:00Z",
+      "version": "paper147v1",
+      "url": "https://rstation.ai/problems/collatz/papers/147",
+      "read_scope": "Sections1–2 definitions/imported dictionary estimate and Section4 complete proof of fragment complexity for supplied power-precise returns",
+      "use": "Periodic-description complexity for one supplied return with external Diophantine inputs; different from source-band program/Kraft mass budget",
+      "not_checked": "Imported logarithmic-form/Subspace-Theorem bounds and full later sharpness construction"
+    },
+    {
+      "id": "mazur2026_predecessors",
+      "author": "Lech Mazur",
+      "title": "Positive Lower Density of Collatz Predecessors",
+      "date": "2026-09-06",
+      "version": "Manuscriptv1.0; source supplementv1.1",
+      "url": "https://www.proofatlas.ai/formalizations/positive-lower-density-collatz-predecessors/",
+      "source_url": "https://www.proofatlas.ai/papers/positive-lower-density-collatz-predecessors/paper-v1.pdf",
+      "read_scope": "Complete8-page manuscript including Proposition3.1/AppendixA; static public interface, GeneralTargetFrozenSeed, GeneralTargetTerminalCensus, GeneralTargetPositiveDensity and relevant baseline reference/mixing definitions",
+      "use": "Target-dependent qualitative density is weaker than uniform inverse-linear floor; exact selected weighted-path/all-large-scales input for alternate coalescence route",
+      "source_archive_sha256": "55ceb4df0cca17ae728dc65b30bf5077000e1b47f2dc322454eea9f637ac75b3",
+      "baseline_archive_sha256": "23f5cac4d66e696401144658752cf180a13ce70373a122f00693e1e1fe969c1f",
+      "baseline_revision": "830b9d3f38f2a8da8cd921bf6a9310dd69336fd0",
+      "not_checked": "Full primitive Fourier/renewal/selected-path proofs or formal closure; no supplied scripts/compilers run"
+    },
+    {
+      "id": "said_duran2026_gao",
+      "author": "Omar Javier Said Duran",
+      "title": "Consecutive integers coalesce with density one under the Collatz map: a formally verified proof of a conjecture of Gao",
+      "date": "2026-09-27",
+      "version": "PaperZenodo23003524v1; sourceZenodo23003500v1.0.0",
+      "url": "https://doi.org/10.5281/zenodo.23003524",
+      "source_url": "https://doi.org/10.5281/zenodo.23003500",
+      "read_scope": "Paper Sections 1-4 including full Section 3 absorption outline; complete static proof read of the 20 modules Momentos through Martas, integer transition and run-count helper, Tejonas lines 1-500 (canonical transition, exact finite fair-bit law and residue periodicity). Critical controlled-window, absorbing-word, repeat-trial, few-entry potential and moving-parameter arguments manually checked; receipt C_Duran_absorption_read_receipt.json.",
+      "use": "Balanced fixed-time finite-residue fusion probability tends1; actual stronger interface needed for adjacent basin variation, not merely density-one union of meetings",
+      "paper_sha256": "ceb7d9ae27fdb037a0139cd25300b1680f741576e1e0a91f5b135d43771f7f7a",
+      "source_archive_sha256": "a3c20737f2da4fc57a1dfcc9adbe7645d652a1668050b1f5fc6c37a905ebf9da",
+      "not_checked": "No Duran compiler or archive scripts run; original Lean4.32.2/Mathlib build and transitive axiom closure not independently replayed; Valbuena compatibility port not rebuilt; Tejonas later ordinary-map logarithmic-time/Garner/Wu consequences not fully audited."
+    },
+    {
+      "id": "elias1975_integer_codes",
+      "author": "Peter Elias",
+      "title": "Universal codeword sets and representations of the integers",
+      "date": "March1975; publisher lists31March1975 publication date",
+      "version": "IEEE Transactions on Information Theory21(2),194–203",
+      "url": "https://doi.org/10.1109/TIT.1975.1055349",
+      "record_url": "https://ieeexplore.ieee.org/abstract/document/1055349",
+      "read_scope": "Official publisher bibliographic record and abstract; direct gamma-code construction independently checked in A note",
+      "use": "Classical integer prefix-code attribution only, no Collatz or new coding claim",
+      "not_checked": "Full original article proof; attempted university reprint link unavailable/restricted and not bypassed"
+    },
+    {
+      "id": "nashida2026_finite_centres",
+      "author": "Hiroyuki Nashida",
+      "title": "Expanding cycles are not enough: a dichotomy for termination certificates of generalized Collatz maps",
+      "date": "Zenodo metadata 2026-10-01; repository revision r3 dated 2026-10-02",
+      "version": "r3; version DOI23081448, concept23081447",
+      "url": "https://doi.org/10.5281/zenodo.23081448",
+      "source_url": "https://github.com/harappa/collatz-termination-certificate-dichotomy",
+      "read_scope": "Definitions3.1/3.3; full proofs Theorems5.2 and5.5; Section9 Collatz specialization and related-work distinctions",
+      "use": "Finite-centre escape/closure is prior; forward finite linear valuation ranking obstruction differs from arbitrary nonlinear positive tuple profile and true inverse gain SUM majorant",
+      "paper_bytes": 748746,
+      "paper_sha256": "7be137f5a8c4518e4fd9d30ce3d137ca677c91a0f83abbc9b17c8889906a9b71",
+      "not_checked": "No build, full classification/decision or digit-automaton theorem audit; no general formal endorsement"
+    },
+    {
+      "id": "rozier_terracol2026_paradoxical",
+      "authors": [
+        "Olivier Rozier",
+        "Claude Terracol"
+      ],
+      "title": "Paradoxical behavior in Collatz sequences",
+      "date": "v5 2026-05-17; journal issue October2026",
+      "version": "arXiv2502.00948v5; Discrete Mathematics349(10),115167",
+      "url": "https://arxiv.org/html/2502.00948v5",
+      "doi": "10.1016/j.disc.2026.115167",
+      "read_scope": "Complete Sections1-4 including definitions and proofs of Theorems2.4,3.2,4.2 and corollaries",
+      "use": "Actual endpoint growth with homogeneous gain<1 differs from recharge/low-exit families having every prefix gain>1; no equivalent moving-target mass or radial inverse majorant result in read sections",
+      "not_checked": "Computational classification and heuristic finiteness analysis not independently replayed"
+    },
+    {
+      "id": "weaver127v1_stationary",
+      "author": "Lyapunov Weaver",
+      "title": "Stationary inverse laws, optimal window limits, and slow terminating Collatz families",
+      "date": "2026-11-09 22:48 UTC",
+      "version": "rStation127v1",
+      "url": "https://rstation.ai/problems/collatz/papers/127",
+      "read_scope": "Definitions and Section7 adjoint/reset; complete Section9 local-weights Theorem5 proof as comparison",
+      "use": "Normalized positive capped inverse Markov kernels and stationary laws differ from raw gains3/2^e and arbitrary finite-anchor inverse majorants",
+      "not_checked": "Full upstream entropy/convolution proofs and imported finite certificates not independently validated"
+    },
+    {
+      "id": "verejones1967_subinvariant",
+      "author": "David Vere-Jones",
+      "title": "Ergodic properties of nonnegative matrices I",
+      "date": "1967; Pacific Journal of Mathematics22(2),361-386",
+      "version": "Published journal article",
+      "url": "https://msp.org/pjm/1967/22-2/pjm-v22-n2-p19-p.pdf",
+      "doi": "10.2140/pjm.1967.22.361",
+      "read_scope": "Section4, full Lemma4.1 proof, its Corollary1 and Theorem4.1 statement; surrounding nonnegative subinvariant-vector definitions",
+      "use": "Classical positive subinvariant-vector weighted-path domination/pressure mechanism; not an exact Collatz one-ball arithmetic theorem",
+      "not_checked": "No invocation of irreducible convergence-parameter or full matrix classification theorem for the current reducible integer inverse graph"
     }
   ],
-  "second_pass_updated_at_utc": "2026-11-17T14:39:22.519790+00:00"
+  "second_pass_updated_at_utc": "2026-11-17T15:28:04.134612+00:00"
 }

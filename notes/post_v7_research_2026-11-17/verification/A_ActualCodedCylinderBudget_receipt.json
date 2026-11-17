@@ -1,0 +1,69 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "audit_roots": {
+    "PostV7.ActualCodedCylinderBudget.actual_coded_incidence_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.ActualCodedCylinderBudget.actual_coded_word_source_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.ActualCodedCylinderBudget.actual_deep_coded_incidence_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.ActualCodedCylinderBudget.actual_word_coded_reciprocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "canonical_imports": {
+    "CollatzShadowing.ExactCylinders": {
+      "cached_olean_sha256": "f1a4ddcdda5d1a15b51ecc739cf02876e5d298f11842d9919f19d2355897b521",
+      "source_sha256": "a638c39aad52bfb02cc6c100424d4caf9a190c97d3767ad9c76efefd1e26b2f3"
+    }
+  },
+  "checked_at_utc": "2026-11-17T15:15:10.218136+00:00",
+  "command": "lake env python3 ../notes/post_v7_research_2026-11-17/verification/A_compile_code_overlay.py --root=../notes/post_v7_research_2026-11-17/verification -o ../work/post_v7_research_2026-11-17/code_overlay/A_ActualCodedCylinderBudget.olean ../notes/post_v7_research_2026-11-17/verification/A_ActualCodedCylinderBudget.lean",
+  "compiler_exit_code": 0,
+  "compiler_memory_limit_MiB": 4096,
+  "compiler_threads": 1,
+  "limitations": [
+    "Pinned Lean 4.29.1 with reused cached Mathlib/canonical imports; no cold build or independent current-kernel replay.",
+    "Session imports are explicitly hashed work-overlay oleans built from accepted standalone sources.",
+    "No Gamma/P0 identity, shallow occupation bound, universal-machine construction, or global Collatz claim is formalized.",
+    "Prefix-free parser to unique-decodability bridge remains paper; the final root assumes Mathlib actual unique decodability of the binary code image."
+  ],
+  "log_sha256": "2607885192ad9f62424c80f9c6c559e587b609e5d9d548943924e28b71e8fd70",
+  "mathlib_revision": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "overlay_olean_sha256": "955d2fe6a38f2bca948ed22c69c1902b615644235eb3e33bbbb9a0db00d1201e",
+  "overlay_runner_sha256": "ddb6670ef185c01cadf8ce83e0c419de0363750b570980877a4f75da350b4979",
+  "scope": "Complete finite actual coded-cylinder harmonic theorem. Actual matches, positive sources, literal binary codes with injective uniquely-decodable image, source precision derived internally from true endpoint deepness, and literal finite word-source incidence sum. No scalar Kraft, AP or harmonic bound is assumed by the final root.",
+  "session_imports": {
+    "A_BinaryCodeHarmonicBudget": {
+      "lean_sha256": "f080cfa1bd9df323006a2211e1ab27bbc2f7472f118b7fe1aa948b0fe58c0720",
+      "log_sha256": "d44decaa58e61aba3611ca31c4e79ae8b8b718c5b1621d65c8e58bdff08d9dd4",
+      "olean_sha256": "28c50b2fc8cf556628b595ee3185568dce5248163364509e623756e5beb25b0b",
+      "receipt_sha256": "9aa0f0147f0861a672afdd87fc315a6143dacb8fa5b182996a76c067affffeda"
+    },
+    "B_ExactCylinderBand": {
+      "lean_sha256": "629e6a7ce644947e68b2e063af3c0b5b839ed93ad17c0feb383104a6c7922346",
+      "log_sha256": "b7eb6c023b6e1b24d9c05dd015c39c22c1c46299b9e7a8c8e1958ee79783bdda",
+      "olean_sha256": "389b4dd10e973671e0ef820b4d396e7d0588bfd8b4c4fb8c6d00f81dbfcb9c33",
+      "receipt_sha256": "0fa3545855dd8155041bbdd6a5ad1888f0a004d526687234fe6f3102b993b1cf"
+    }
+  },
+  "source_sha256": "e7bfc959ea2f10b2f7a6592a6e3e4945fe5f9002b4ed3a20a1cefb0e61059828",
+  "status": "passed",
+  "toolchain": "Lean 4.29.1 arm64-apple-darwin24.6.0; f72c35b3f637c8c6571d353742168ab66cc22c00",
+  "working_directory": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/lean"
+}

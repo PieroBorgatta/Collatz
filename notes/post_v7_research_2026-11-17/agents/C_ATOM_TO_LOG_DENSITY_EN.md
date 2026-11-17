@@ -54,3 +54,14 @@ coefficient uses the same `alpha` for every target. The order of
 quantifiers is sufficient for v7's finite disjoint-basin argument. This
 proof does not establish the atom hypothesis or replace its pending
 formal/analytic audit.
+
+
+The every-level floor is stronger than this implication needs. Replacing
+its depth contribution by `a_n(v)/v`, with
+`a_n(v)=3^n Pr(Y_n=v mod3^n)`, shows that a common positive lower Cesàro
+average of these level masses suffices. A uniform inverse-linear lower
+natural count also implies the required odd logarithmic bound directly,
+without a canonical limit. Exact quantifiers, prior statements and the
+alternate Mazur/Said Duran dependency chain are recorded in
+`C_D_CESARO_DEPENDENCIES_EN.md`. Neither weakening proves its own external
+analytic premise; the count/periodic-census route is already in Weaver12.

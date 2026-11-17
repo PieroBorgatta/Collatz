@@ -1,0 +1,42 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "audit_roots": {
+    "PostV7.BinaryCodeHarmonicBudget.binary_code_band_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.BinaryCodeHarmonicBudget.envelope_finite_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.BinaryCodeHarmonicBudget.envelope_range_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "checked_at_utc": "2026-11-17T15:09:13.375612+00:00",
+  "command": "lake env lean --memory=4096 --threads=1 --root=../notes/post_v7_research_2026-11-17/verification -o ../work/post_v7_research_2026-11-17/code_overlay/A_BinaryCodeHarmonicBudget.olean ../notes/post_v7_research_2026-11-17/verification/A_BinaryCodeHarmonicBudget.lean",
+  "compiler_exit_code": 0,
+  "compiler_memory_limit_MiB": 4096,
+  "compiler_threads": 1,
+  "limitations": [
+    "Reused pinned cached Mathlib; no cold build or independent current-kernel replay.",
+    "Outside canonical library; no aggregate build claimed.",
+    "This source does not formalize prefix-free parsing to unique decodability or the Collatz cylinder/Gamma/shallow composition."
+  ],
+  "log_sha256": "d44decaa58e61aba3611ca31c4e79ae8b8b718c5b1621d65c8e58bdff08d9dd4",
+  "mathlib_revision": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "overlay_olean_sha256": "28c50b2fc8cf556628b595ee3185568dce5248163364509e623756e5beb25b0b",
+  "scope": "Finite floor-geometric tail, arbitrary finite band tail, and actual Mathlib binary uniquely-decodable Kraft envelope budget. No scalar Kraft bound assumed.",
+  "source_sha256": "f080cfa1bd9df323006a2211e1ab27bbc2f7472f118b7fe1aa948b0fe58c0720",
+  "status": "passed",
+  "toolchain": "Lean 4.29.1 arm64-apple-darwin24.6.0; f72c35b3f637c8c6571d353742168ab66cc22c00",
+  "working_directory": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/lean"
+}

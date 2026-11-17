@@ -1,0 +1,18 @@
+../notes/post_v7_research_2026-11-17/verification/B_ExactCylinderBand.lean:67:51: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../notes/post_v7_research_2026-11-17/verification/B_ExactCylinderBand.lean:67:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../notes/post_v7_research_2026-11-17/verification/B_ExactCylinderBand.lean:162:58: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../notes/post_v7_research_2026-11-17/verification/B_ExactCylinderBand.lean:162:58: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'PostV7.ExactCylinderBand.card_le_div_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.ExactCylinderBand.matches_modEq_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.ExactCylinderBand.actual_word_band_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.ExactCylinderBand.actual_word_band_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.ExactCylinderBand.source_precision_of_deep_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.ExactCylinderBand.actual_deep_word_precision' depends on axioms: [propext, Classical.choice, Quot.sound]

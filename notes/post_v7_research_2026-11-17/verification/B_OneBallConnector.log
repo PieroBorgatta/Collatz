@@ -1,0 +1,3 @@
+'PostV7.OneBallConnector.connectorWord_const_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.OneBallConnector.connector_matches_of_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.OneBallConnector.connector_actual_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

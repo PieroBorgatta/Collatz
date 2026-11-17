@@ -1,0 +1,91 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "attempt_notes": [
+    "First check found only missing normalization of the literal real exponent 81/3=27; explicit norm_num fixed it before the accepted second check."
+  ],
+  "audit_roots": {
+    "PostV7.CodedDeepGammaBudget.actual_deep_coded_gamma_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.CodedDeepGammaBudget.first_arrival_at_each_index": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.CodedDeepGammaBudget.observed_endpoint_le_exp27": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.CodedDeepGammaBudget.relative_gain_le_source_reciprocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.CodedDeepGammaBudget.target_index_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "canonical_imports": {
+    "CollatzShadowing.FirstArrivalBudget": {
+      "cached_olean_sha256": "7fc6d70874eef539fb390a5613098cebb04a8a501266528bb91f2741898dcfda",
+      "source_sha256": "cb9230c960720263a30f910e4acb51101bd3639b7736bbf122a23343db1789c7"
+    },
+    "CollatzShadowing.OrbitReciprocal": {
+      "cached_olean_sha256": "086559caecf60b3877d0c7183bcd0ee7c6a746f0ce2e7cb47074f4713dc97f99",
+      "source_sha256": "750ee15525eea3dd9f7ea7cb1a90a9d07425680555949e322251a073c24875e0"
+    },
+    "CollatzShadowing.WordProductEnvelope": {
+      "cached_olean_sha256": "a6a7ff83e78c16cd209beb4db078e0d5355358248635e9ead3df225d96a4374e",
+      "source_sha256": "85b5ad253999ac5f6786f203b114511a9418cf6757c02fae69c509d3de4a355b"
+    }
+  },
+  "checked_at_utc": "2026-11-17T15:21:41.703060+00:00",
+  "command": "lake env python3 ../notes/post_v7_research_2026-11-17/verification/A_compile_code_overlay.py --root=../notes/post_v7_research_2026-11-17/verification -o ../work/post_v7_research_2026-11-17/code_overlay/A_CodedDeepGammaBudget.olean ../notes/post_v7_research_2026-11-17/verification/A_CodedDeepGammaBudget.lean",
+  "compiler_exit_code": 0,
+  "compiler_memory_limit_MiB": 4096,
+  "compiler_threads": 1,
+  "limitations": [
+    "Pinned Lean 4.29.1 with reused cached canonical/Mathlib imports; no cold build or independent current-kernel replay.",
+    "Shallow catalogue composition and prefix-machine/gamma encoder construction remain separate paper bridges.",
+    "No actual off-path source or positive/nonsummable lower mass is constructed.",
+    "Mathlib uniquely-decodable binary codes exclude the empty code string; the explicit gamma encoder has nonempty headers."
+  ],
+  "log_sha256": "93662b3cc710ee3f369328c097753a6599e03ade02f8de53e53e4d23180c59a2",
+  "mathlib_revision": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "overlay_olean_sha256": "a9e8e681df7a555c495f85c7e5618b5e11e9a8cbab17d9969ad8603e9feee9b6",
+  "overlay_runner_sha256": "ddb6670ef185c01cadf8ce83e0c419de0363750b570980877a4f75da350b4979",
+  "scope": "Complete finite DEEP Gamma mass bound for actual word/source pairs mapped to one observed full first-arrival segment. Actual endpoint deepness, binary code injectivity and uniquely-decodable image; observed inflation exp27 and Gamma/source reciprocal bridge derived internally. Alternative first arrival, different last parent, and source injectivity are not premises.",
+  "session_imports": {
+    "A_ActualCodedCylinderBudget": {
+      "lean_sha256": "e7bfc959ea2f10b2f7a6592a6e3e4945fe5f9002b4ed3a20a1cefb0e61059828",
+      "log_sha256": "2607885192ad9f62424c80f9c6c559e587b609e5d9d548943924e28b71e8fd70",
+      "olean_sha256": "955d2fe6a38f2bca948ed22c69c1902b615644235eb3e33bbbb9a0db00d1201e",
+      "receipt_sha256": "0027f9532a4f44a2859933435b405afe995a0cfa8b91af816b8751cbca5b2268"
+    },
+    "A_BinaryCodeHarmonicBudget": {
+      "lean_sha256": "f080cfa1bd9df323006a2211e1ab27bbc2f7472f118b7fe1aa948b0fe58c0720",
+      "log_sha256": "d44decaa58e61aba3611ca31c4e79ae8b8b718c5b1621d65c8e58bdff08d9dd4",
+      "olean_sha256": "28c50b2fc8cf556628b595ee3185568dce5248163364509e623756e5beb25b0b",
+      "receipt_sha256": "9aa0f0147f0861a672afdd87fc315a6143dacb8fa5b182996a76c067affffeda"
+    },
+    "B_ExactCylinderBand": {
+      "lean_sha256": "629e6a7ce644947e68b2e063af3c0b5b839ed93ad17c0feb383104a6c7922346",
+      "log_sha256": "b7eb6c023b6e1b24d9c05dd015c39c22c1c46299b9e7a8c8e1958ee79783bdda",
+      "olean_sha256": "389b4dd10e973671e0ef820b4d396e7d0588bfd8b4c4fb8c6d00f81dbfcb9c33",
+      "receipt_sha256": "0fa3545855dd8155041bbdd6a5ad1888f0a004d526687234fe6f3102b993b1cf"
+    }
+  },
+  "source_sha256": "4309df455824915e3117bb9cd33b683486e9994ff1528249a4e1e1261f373269",
+  "status": "passed",
+  "toolchain": "Lean 4.29.1 arm64-apple-darwin24.6.0; f72c35b3f637c8c6571d353742168ab66cc22c00",
+  "working_directory": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/lean"
+}
