@@ -4,9 +4,9 @@
     "Quot.sound",
     "propext"
   ],
-  "audit_root_count": 42,
+  "audit_root_count": 45,
   "canonical_source_count": 90,
-  "created_at_utc": "2026-11-17T15:33:35.338679+00:00",
+  "created_at_utc": "2026-11-17T16:11:53.537148+00:00",
   "direct_mathlib_module_count": 52,
   "lean_toolchain": "leanprover/lean4:v4.29.1",
   "lean_version_fragment": "version 4.29.1",
@@ -303,7 +303,7 @@
   "snapshot_missing_cache_paths": [
     "lean/.lake/build/lib/lean/CollatzShadowing/Inventory.olean"
   ],
-  "source_count": 10,
+  "source_count": 11,
   "sources": [
     {
       "audit_roots": [
@@ -471,7 +471,24 @@
       "receipt_sha256": "f6bc4a39a64d42f22b48c543315d2665ff1ef4b7cd91bc53e6213bc14a57c540",
       "session_imports": [],
       "source_sha256": "a5bec403e72cb84820bdb5e66b84d4c526fd4b78d6bf3bb5f65a840ea0e970cd"
+    },
+    {
+      "audit_roots": [
+        "PostV7.RefinedCodedDeepGamma.actual_depth_precision",
+        "PostV7.RefinedCodedDeepGamma.refined_actual_coded_incidence_budget",
+        "PostV7.RefinedCodedDeepGamma.refined_actual_deep_coded_gamma_budget"
+      ],
+      "historical_log_path": "notes/post_v7_research_2026-11-17/verification/A_RefinedCodedDeepGamma.log",
+      "historical_log_sha256": "9020d130ab1e2bf043043eeca458e694df3d167f1c26424e85bf4c466e9f59b1",
+      "module": "A_RefinedCodedDeepGamma",
+      "path": "notes/post_v7_research_2026-11-17/verification/A_RefinedCodedDeepGamma.lean",
+      "receipt_path": "notes/post_v7_research_2026-11-17/verification/A_RefinedCodedDeepGamma_receipt.json",
+      "receipt_sha256": "7e85dd75c1361e97881e75193245333f25b803c65447784c848126ff218319f6",
+      "session_imports": [
+        "A_CodedDeepGammaBudget"
+      ],
+      "source_sha256": "62d6ee33ee5d0c8b341e646541051fad6d50b6eed14c2682d53f8a7873177cda"
     }
   ],
-  "trust_boundary": "Read-only fingerprint validation plus optional sequential recompilation of ten original research sources into a new work-only overlay. Present cached canonical and direct Mathlib imports are identified, not rebuilt; absent unused cache paths are listed, not fabricated. No cold aggregate build or independent kernel replay."
+  "trust_boundary": "Read-only fingerprint validation plus optional sequential recompilation of eleven original research sources into a new work-only overlay. Present cached canonical and direct Mathlib imports are identified, not rebuilt; absent unused cache paths are listed, not fabricated. No cold aggregate build or independent kernel replay."
 }

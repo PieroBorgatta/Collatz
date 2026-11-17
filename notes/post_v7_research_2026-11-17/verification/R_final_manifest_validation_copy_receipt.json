@@ -1,0 +1,7 @@
+{
+  "copied_at_utc": "2026-11-17T16:17:15.736210+00:00",
+  "original_path": "work/post_v7_research_2026-11-17/A_formal_replay_validation.log",
+  "archive_copy": "notes/post_v7_research_2026-11-17/verification/R_final_manifest_validation.log",
+  "sha256": "835d84f7dfa53c37f4ec7b0858e74d56779212a70c226898ba80be5c9992b5ce",
+  "scope": "Byte-identical copy of the successful read-only11-source/45-root validation transcript. No validation or compiler was rerun."
+}

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks": {
+    "log2_3_lt_5_over_3": true,
+    "four_piece_clock_lt_eight": true,
+    "growing_budget_margin": true,
+    "depth23_total": true,
+    "depth23_total_lt19858": true,
+    "width_identity_complete_residues": true
+  },
+  "scope": "Exact constants plus finite width-identity examples only; the all-s identity follows from the four-residue algebra in the paper proof."
+}

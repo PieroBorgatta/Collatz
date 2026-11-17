@@ -1,0 +1,4 @@
+Validated 11 isolated sources, source/log/receipt hashes, and 287 pinned source/cache files.
+Cached imports are fingerprinted, not rebuilt or independently replayed.
+Selected order: DiscountedOrbitBudget, A_ValuationWeightCore, A_ValuationWeightRefinedCore, A_PeriodicPieceClock, B_FirstArrivalMultiplicity, A_BinaryCodeHarmonicBudget, B_ExactCylinderBand, A_ActualCodedCylinderBudget, A_CodedDeepGammaBudget, B_OneBallConnector, A_RefinedCodedDeepGamma
+Validation only; no Lean compiler check was launched.

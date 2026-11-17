@@ -247,3 +247,22 @@ complexity interpretation remain paper arguments. Alternative words need
 no first-arrival or different-parent premise in the checked deep theorem;
 the observed finite segment is a genuine first arrival through its final
 state. This later verification does not construct any lower mass.
+
+## Why the observed first-arrival guard matters
+
+This guard cannot be dropped from the Gamma theorem. Take the actual
+repeated observed path at the fixed point b=1 through indexJ=128. Select
+one pair: word(2) from source1 to target1, assign it binary code0, and put
+d=1,c=1. The positive/unit/actual/deep/code conditions hold, but the
+observed path is not injective. Its relative gain is (4/3)^127, exceeding
+the would-be bound6*exp(27): the exact integer comparison is
+4^127>6*3^154, and exp(27)<3^27. Only the observed first-arrival condition
+has failed. This is an actual positive Collatz example, not an abstract
+graph or a conjectured nontrivial cycle.
+
+The theorem legitimately allows returning alternative words under their
+code cap; it does not allow a repeating observed segment. The abstract
+UD-code theorem itself imposes a global injective code image, not a
+computability requirement on its decoder. The later universal-machine
+interpretation additionally fixes the decoder and charges all side
+information; those are separate levels of the statement.

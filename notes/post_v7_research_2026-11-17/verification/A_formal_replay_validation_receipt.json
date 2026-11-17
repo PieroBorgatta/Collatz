@@ -1,27 +1,27 @@
 {
   "canonical_source_count": 90,
-  "checked_at_utc": "2026-11-17T15:33:35.637922+00:00",
+  "checked_at_utc": "2026-11-17T16:12:15.041387+00:00",
   "command": "python3 notes/post_v7_research_2026-11-17/verification/A_replay_post_v7_formal.py",
   "direct_mathlib_module_count": 52,
   "exit_code": 0,
-  "extension_note": "The tenth source is the independently accepted B_OneBallConnector. The nine earlier Lean sources and proof receipts were not modified.",
-  "historical_audit_root_count": 42,
+  "extension_note": "The eleventh source is the independently accepted A_RefinedCodedDeepGamma. The ten earlier Lean proof sources and receipts were not modified.",
+  "historical_audit_root_count": 45,
   "lean_compiler_jobs_launched": 0,
   "limitations": [
     "Not a cold build, canonical aggregate rebuild or independent kernel replay.",
     "One unused Inventory cache artifact is absent and accurately listed; no cache file was fabricated."
   ],
-  "manifest_sha256": "cd543a2e47880f25c4a4e070d025ad7fb09b0060c1dff0fecb836373c8b47ef5",
+  "manifest_sha256": "03f73e3fb59674787154cea7bd87b7a89139d2cb637b1666fadd70b85e7d2dff",
   "new_olean_files_written": 0,
   "pinned_file_count": 287,
   "runner_sha256": "cbd42220644d2ead097016bf2a3a75c51b958d0065ad823f962209652db4f608",
-  "scope": "Read-only pins, source/log/receipt hashes, historical exact root sets and standard-axiom validation. Ten-file fresh-overlay replay is supplied but was not rerun after successful individual checks.",
+  "scope": "Read-only pins, source/log/receipt hashes, historical exact root sets and standard-axiom validation. Eleven-source fresh-overlay replay is supplied; the complete eleven-source compiler sequence was not rerun after the individual accepted checks.",
   "snapshot_missing_cache_paths": [
     "lean/.lake/build/lib/lean/CollatzShadowing/Inventory.olean"
   ],
-  "source_count": 10,
+  "source_count": 11,
   "status": "passed",
   "validation_log_path": "work/post_v7_research_2026-11-17/A_formal_replay_validation.log",
-  "validation_log_sha256": "94b3d05d4c6d896b48bd993236ce0a9d6f102f5374ec7e05b7adeb5433758f20",
+  "validation_log_sha256": "835d84f7dfa53c37f4ec7b0858e74d56779212a70c226898ba80be5c9992b5ce",
   "working_directory": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz"
 }

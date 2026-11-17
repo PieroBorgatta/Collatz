@@ -1,20 +1,22 @@
 # Post-v7 research continuation — 17 November 2026
 
-This local research session began at 13:22:53 UTC, with a requested deadline
-of 16:22:53 UTC. The session is in progress; intermediate checkpoints do
-not claim 180 elapsed minutes. Four actual agents, including the coordinator,
-work on construction, adversarial and primary-literature fronts.
+This local session ran from 13:22:53 UTC to 16:22:54 UTC: 180 minutes and 1 seconds of measured wall time. Four actual agents, including the coordinator, worked on construction, adversarial and primary-literature fronts. The requested 180 actual minutes were fulfilled.
 
 The frozen v1–v7 publication files and separate CollatzShadowing export are
 unchanged. No push, publication, visibility change, external message, GPU or
 paid compute service has been performed.
 
+`DELIVERY_GUIDE_EN.md` explains the archive layout, reproduction prerequisites and historical-snapshot boundaries.
+
 ## Read first
 
 `RESEARCH_SYNTHESIS_EN.md` gives the coherent mathematical argument, its
-verification boundaries, attribution and remaining obligations. It is a
-working draft while the session is active. `SESSION_LOG_EN.md` and
+verification boundaries, attribution and remaining obligations. It is the final synthesis for this local session. `SESSION_LOG_EN.md` and
 `RESUME_STATE.json` record progress and the real deadline.
+
+The final quantitative refinement is in `FINAL_PRECISION_REFINEMENT_EN.md`: source precision p=d, deep constant (d+4)/2, and growing piece coefficient4/9. Its standalone Lean status is recorded separately.
+
+`FRONT_STATUS_EN.md` maps the five requested research fronts to results, verification scope and remaining obligations.
 
 ## Principal proof package
 
@@ -44,7 +46,7 @@ working draft while the session is active. `SESSION_LOG_EN.md` and
   observed paths have source multiplicity at most two; the infinite
   injective case has multiplicity one.
 - `agents/A_VARIABLE_TEMPLATE_BUDGET_EN.md`: the growing piece-budget
-  extension through `(3/8)*sqrt(log2(source))` with the new depth13 interface in
+  extension through `(4/9)*sqrt(log2(source))` with the new depth13 interface in
   `DEPTH13_AND_GROWING_BUDGET_EN.md`; the earlier note establishes
   `sqrt(log2(source))/3`, using the attributed depth14
   packing input. The weaker coefficient `1/4` uses the explicit depth23
@@ -82,7 +84,7 @@ individual finite certificate against an unrelated numerical threshold.
 
 ## Verification boundary
 
-The ten completed new standalone project files use pinned Lean 4.29.1
+The eleven completed new standalone project files use pinned Lean 4.29.1
 and cached Mathlib, with strict selected-root transitive-axiom receipts:
 
 - `verification/DiscountedOrbitBudget.lean`: finite discounted shortcut
@@ -106,6 +108,7 @@ and cached Mathlib, with strict selected-root transitive-axiom receipts:
   actual deep coded word/source harmonic theorem, including literal pairs.
 - `verification/A_CodedDeepGammaBudget.lean`: the complete deep relative
   mass theorem, including the actual observed exp27 and Gamma bridge.
+- `verification/A_RefinedCodedDeepGamma.lean`: improved actual precision M<dA, the full coded-incidence bound with p=d, and the complete refined deep Gamma theorem.
 - `verification/B_OneBallConnector.lean`: actual valuations and endpoint
   from the integer odd affine certificate for the one-ball return word.
   This checks legality; the full local operator theorem remains paper.
@@ -142,7 +145,7 @@ this is neither completed target acceptance nor full analytic endorsement.
 order, exact cache/pin fingerprints and selected axiom roots. The Python
 runner `verification/A_replay_post_v7_formal.py` validates read-only by
 default; only explicit `--run` compiles sequentially into a new task-owned
-work overlay. The ten source checks have 42 selected audited roots. The new runner's four-module deep-mass closure also passed one
+work overlay. The eleven source checks have 45 selected audited roots. The new runner's four-module deep-mass closure also passed one
 end-to-end fresh-overlay replay (18 selected roots), recorded separately
 from the ten original acceptances. Cached canonical imports were reused.
 This replay facility does not rebuild or independently authenticate the

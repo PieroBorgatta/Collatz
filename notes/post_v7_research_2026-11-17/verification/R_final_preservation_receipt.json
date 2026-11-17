@@ -1,0 +1,21 @@
+{
+  "checked_at_utc": "2026-11-17T16:22:54.461152+00:00",
+  "actual_elapsed_seconds": 10801,
+  "baseline_commit": "3964420b32db9318e7271343f7bed39e26a3a8b8",
+  "branch": "codex/post-v7-research-2026-11-17",
+  "tracked_changes_all_within_post_v7_notes": true,
+  "frozen_release_hashes_passed": 22,
+  "separate_export_head": "896056590645c966f93b17a938bb2d2814af77a0",
+  "separate_export_git_status": "clean",
+  "formal_source_log_receipt_triples_matched": 11,
+  "selected_audit_roots": 45,
+  "formal_manifest_sha256": "03f73e3fb59674787154cea7bd87b7a89139d2cb637b1666fadd70b85e7d2dff",
+  "final_pdf_sha256": "10523844d65d849d3942551aa574c2b9a6986506eb752b70e30a9dba00ee613a",
+  "external_atom_target": "INCOMPLETE_RESOURCE_LIMITED 57/323; target and audit roots not reached",
+  "constraints_observed": [
+    "No push or publication",
+    "No visibility changes or external messages",
+    "No GPU or paid services"
+  ],
+  "scope": "Final preservation and delivered-source checks; no compiler was launched by this close operation."
+}

@@ -1,5 +1,5 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage[margin=24mm]{geometry}
+\usepackage[margin=23mm]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
 \usepackage{xcolor,hyperref,enumitem}
@@ -7,7 +7,7 @@
 \hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink,
  pdftitle={Post-v7 Collatz research: coded catalogues and local inverse weights}}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt}
+\setlength{\parskip}{4pt}
 \setlist{nosep,leftmargin=1.4em}
 \newtheorem{theorem}{Theorem}
 \newcommand{\U}{\mathcal U}
@@ -44,12 +44,12 @@ words injective nonempty binary codes whose image is uniquely decodable,
 and write $L(w)$ for code length. Suppose
 \[
  \floor{\log_2 n_j}<d\ell(w),\qquad
- L(w)\le\frac{\floor{\log_2 v}}{d+1}+c .
+ L(w)\le\frac{\floor{\log_2 v}}{d}+c .
 \]
 Then, for $\Gamma_w=\Om(w)/\Om_j$,
 \[
  \boxed{\quad \sum\Gamma_w\le
-       \frac{d+5}{2}\,2^c\,b e^{27}.\quad}
+       \frac{d+4}{2}\,2^c\,b e^{27}.\quad}
 \]
 No alternative first-arrival, different-parent or inverse-prefix condition
 is needed for this upper bound. Such guards remain part of the separate
@@ -57,10 +57,11 @@ v7 lower-allocation interface.
 \end{theorem}
 
 \textbf{Proof mechanism.}
-Put $p=d+1$ and $M=\floor{\log_2 v}$.
+Put $p=d$ and $M=\floor{\log_2 v}$.
 The actual affine identity
 $2^A n_j=3^\ell v+C_w$, with $C_w\ge0$, gives
-$M\le A+\floor{\log_2 n_j}<pA$.
+$n_j<2^{d\ell}$ and $2^{M+\ell}\le3^\ell v\le2^A n_j<2^{A+d\ell}$.
+Thus $M<A+(d-1)\ell\le dA$, using $\ell\le A$.
 The final odd bit puts every source of this fixed word in one class
 modulo $2^{A+1}$, hence modulo $2^{\floor{M/p}+2}$.
 Its reciprocal contribution in source band $M$ is at most
@@ -79,18 +80,18 @@ allows source reuse across different words.
 Finally, actual affine positivity and the observed v7 bound give
 $\Gamma_w\le b e^{27}/v$.
 
-\status{The complete finite deep statement is checked in
-\texttt{A\_CodedDeepGammaBudget.lean}, including actual word matches,
-source precision, Kraft and the observed $e^{27}$ bound. The accepted
-root is \texttt{actual\_deep\_coded\_gamma\_budget}.}
+\status{Checked in \texttt{A\_RefinedCodedDeepGamma.lean}: actual word
+matches, precision, Kraft and observed $e^{27}$. Root:
+\texttt{refined\_actual\_deep\_coded\_gamma\_budget}.}
 
 Adding the separate shallow estimate gives explicit total bound
-$19858\,b e^{27}$ for the code cap $L(w)\le\floor{\log_2 v}/24$.
+$(39715/2)\,b e^{27}<19858\,b e^{27}$ for code cap $L(w)\le\floor{\log_2 v}/23$.
 An attributed packing refinement gives shallow denominator $13$ and
-deep constant $9\cdot2^c$. The shallow addition and explicit encoder
+deep constant $(17/2)\cdot2^c$. The shallow addition and explicit encoder
 parsing remain paper bridges. A fully charged periodic-piece encoder
-recovers summability through $(3/8)\sqrt{\floor{\log_2 v}}$ pieces for
-a fixed finite dictionary, under that application's first-arrival and
+recovers summability through $(4/9)\sqrt{\floor{\log_2 v}}$ pieces for
+a fixed finite dictionary: the tighter shifted-height clock gives code cost
+$(3/8)s^2+O_D(s\log(M+1))$. Keep that application's first-arrival and
 off-path guards. Summability excludes an unbounded-total
 strategy in this class, not every individual finite threshold certificate.
 
@@ -202,7 +203,7 @@ endorsement. A fresh pinned atom-floor closure stopped cleanly after
 57 of 323 modules: the target and its axiom roots were not reached.
 
 \textbf{Verification boundary.}
-Ten isolated new Lean files have accepted pinned checks and 42 selected
+Eleven isolated new Lean files have accepted pinned checks and 45 selected
 transitive-axiom roots, using only \texttt{propext},
 \texttt{Classical.choice}, \texttt{Quot.sound}.
 They use Lean 4.29.1 and cached Mathlib, not a cold rebuild or an independent

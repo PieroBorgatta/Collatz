@@ -67,3 +67,29 @@ The new replay runner's end-to-end four-module closure passed in a fresh work ov
 The coordinator read the complete arbitrary-source f3/f4 renewal note and checked its source residues, full synchronized run, exhaustive next-gap tables, unit repair and intermediate-clock ratio. It does not force a future or supply incoming Gamma mass. The ten proof sources and their original receipts remain unchanged.
 
 The three-page English technical PDF was mathematically reviewed across all agents and visually checked on every page. It explicitly distinguishes checked deep coded mass from the paper one-ball theorem and the checked integer word-legality guard. Its final text keeps periodic-clock/off-path guards, conditional external inputs and finite-certificate limitations. The frozen release hashes were rechecked before the next local checkpoint.
+
+## 15:59 UTC: coordinator final semantic read
+
+The coordinator read the complete actual coded-cylinder composition, final endpoint-depth/source-precision proof and one-ball connector source. The source-band fiber partition counts every distinct(word,source) once, code injectivity is global on the word projection, and the AP +1/final odd bit remain explicit. No semantic gap was found. This is a collaborating-agent review, not human refereeing or another kernel implementation.
+
+A genuine guard counterexample was also checked: the repeating observed fixed point1, singleton alternativeword(2), d1/c1 code0 and observedindex128 violate the claimed mass bound if observed first arrival is removed. The exact integer certificate4^127>6*3^154 proves the violation. The metadata index check found four older records with their read scope but no separate use field. The coordinator added those explicit use descriptions from the existing audit notes, then verified all37 records have author(s), title, date, version, primary URL, read scope and actual use. Their individual full/partial/bibliography scopes are retained.
+
+## 16:09 UTC — final quantitative refinement
+
+Retaining 3^ell>=2^ell improves actual deep precision to M<dA and the deep coded constant to (d+4)/2. A tighter shifted-height clock gives width overhead floor(3s²/8) and growing coefficient4/9 at depth13, exact margin1/351. B and C independently audited both arguments. The separate Lean refinement is running under a bounded attempt; no original accepted file was changed. Final refinement note records all guards and paper/formal boundaries.
+
+### 16:11:24 UTC — refined Lean theorem accepted
+
+The bounded final retry exited0. All three refined roots use only propext/Classical.choice/Quot.sound; the new theorem checks actual source precision, coded incidences and full Gamma composition. Eleven standalone sources and45 selected roots now accepted. Original ten accepted sources/receipts remain frozen; replay manifest extension is separately validated.
+
+## 16:15 UTC — final three-agent narrative audit
+
+A passed the final PDF/synthesis formal mapping; B passed the full mathematical statements and requested two precise encoder/guard wording fixes, now applied; C passed primary attribution/novelty/build-status wording and independently rehashed the refined acceptance artifacts. The packaging preview passed all205 ZIP entries and22 frozen hashes. No new compiler or external job was launched.
+
+## 16:22 UTC — coordinator final mathematical boundary check
+
+The coordinator rechecked the one-ball target-first construction: negative powers of2 cover every ternary unit class; the chosen target congruence simultaneously puts target and reconstructed source in the ball; odd targets make integral inverse exponents exact; intermediate unit guards follow from positive valuation of state plus one, while the final unit guard comes from the source ball. In the height extension, finite paths/parent sets are fixed before taking the affine-height limit. This remains a paper argument, not an additional compiler acceptance. The final short-code consequence uses one unconditional code with charged dictionary/band/count headers; source exceptions retain their first-arrival/different-parent multiplicity guard. No further mathematical gap was found in this final review.
+
+## 16:22:54 UTC — measured close after the requested three hours
+
+Actual elapsed time: 10801 seconds (180 minutes, 1 seconds), measured from 13:22:53 UTC. Four actual agents including coordinator. The final 11-source/45-root source/log/receipt hashes, final PDF hashes, 22 frozen release hashes and clean separate export were checked. All technical work stays local on the dedicated branch. Final checkpoint and checked delivery archive follow this close record. External atom target remains incomplete at 57/323; no lower allocation or global cost composition was obtained.

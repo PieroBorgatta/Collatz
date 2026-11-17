@@ -38,7 +38,8 @@
       "not_checked": "No reproof of the Fourier/renewal machinery or independent formal replay.",
       "local_work_file": "Tao.pdf",
       "bytes": 1774306,
-      "sha256": "62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e"
+      "sha256": "62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e",
+      "use": "Proposition1.14 supplies the exact fine-scale mixing normalization checked in the external atom-floor interface; it is not an input to the new elementary coded-mass or local-regularity proofs."
     },
     {
       "id": "eljaouhari2026v1",
@@ -53,7 +54,8 @@
       "repo_commit": "17e43a340f22ccc0cbd7063a0862a93f72373979",
       "repo_tag": "paper-draft-2026-10-14h",
       "bytes": 118553,
-      "sha256": "93b001f062794cbec6efe142bb382c983f64a7a1d0db10e72b44003dc9966521"
+      "sha256": "93b001f062794cbec6efe142bb382c983f64a7a1d0db10e72b44003dc9966521",
+      "use": "Candidate external every-level uniform atom floor for the conditional v7 lower-density contract; selected analytic/finite-law interfaces audited, while the targeted formal closure stopped57/323 and did not reach the atom theorem."
     },
     {
       "id": "weaver12v1",
@@ -68,7 +70,8 @@
       "local_work_file": "weaver12v1.md",
       "bytes": 75929,
       "sha256": "7f6bc94e4e24e714bc3740bcc5a066582a0f6af064180ae38cabe0174488b185",
-      "additional_read_scope": "Complete Sections8-11 canonical normalization, odd-parent harmonicity, inverse-path oscillation and tail spikes, plus prior Sections2-5 density interface"
+      "additional_read_scope": "Complete Sections8-11 canonical normalization, odd-parent harmonicity, inverse-path oscillation and tail spikes, plus prior Sections2-5 density interface",
+      "use": "Attributed atom/Cesaro-to-logarithmic-density implication and alternate lower-count interface; canonical inverse oscillation is a close precedent for the local-regularity deduction, not an arbitrary-profile theorem imported here."
     },
     {
       "id": "weaver150v2",
@@ -82,7 +85,8 @@
       "not_checked": "Complete Airy and renewal proof, source supplement and formal developments",
       "local_work_file": "weaver150v2.md",
       "bytes": 33025,
-      "sha256": "8bcd93813e26f02bdd851835c3f2fba0dbaa8dc6b3d50ff41296c05c6999b661"
+      "sha256": "8bcd93813e26f02bdd851835c3f2fba0dbaa8dc6b3d50ff41296c05c6999b661",
+      "use": "Comparison of inverse source-size cost, rare-source visits and memory barriers; avoids presenting a cost reformulation or upper visitation bound as a constructed lower allocation. No unread Airy/renewal theorem is imported."
     },
     {
       "id": "nikzad_frinkle_bagherzadeh2026",
@@ -480,5 +484,7 @@
       "not_checked": "No invocation of irreducible convergence-parameter or full matrix classification theorem for the current reducible integer inverse graph"
     }
   ],
-  "second_pass_updated_at_utc": "2026-11-17T15:28:04.134612+00:00"
+  "second_pass_updated_at_utc": "2026-11-17T15:28:04.134612+00:00",
+  "metadata_completion_at_utc": "2026-11-17T16:00:31.733806+00:00",
+  "metadata_completion_scope": "Coordinator supplied four previously implicit use fields from the recorded read scopes and existing comparison notes; no new primary reading or theorem acceptance is claimed."
 }

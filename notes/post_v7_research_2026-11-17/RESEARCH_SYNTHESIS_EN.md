@@ -1,7 +1,7 @@
 # Post-v7: coded inverse catalogues and local bounds for inverse weights
 
 Research continuation, 17 November 2026. This is an unpublished local working
-note. The session began at 13:22:53 UTC and is still in progress at this draft.
+note. The session ran from 13:22:53 UTC to 16:22:54 UTC (180 minutes, 1 seconds measured wall time), with the coordinator and three actual collaborating agents.
 Published versions v1-v7 are unchanged. The proofs below are mathematical
 paper arguments unless a precise Lean declaration is named. They do not
 prove the Collatz conjecture or construct the missing lower mass.
@@ -56,7 +56,7 @@ first arrival is automatic and the same conclusion has a smaller constant.
 before selecting the finite path and catalogues. Put `M(v)=floor(log2(v))`.
 The same uniform finite-mass conclusion holds if, for `M(v)>=M0`,
 
-`comp_D(w) <= (3/8)*sqrt(M(v))`.
+`comp_D(w) <= (4/9)*sqrt(M(v))`.
 
 The constant may depend on `D,M0`. This is the stronger paper variant using
 an attributed elementary recursive packing estimate combined with the
@@ -110,20 +110,20 @@ is needed for either elementary proof.
    contradicting first arrival later. Hence
    `at<=log2(x+1)+c_D`. A free exponent satisfies the same bound. Iterating
    shifted-height growth over pieces gives a position-specific parameter
-   bound `2^i*(M+1+c_D)` at piece position i.
+   bound `(5/3)^i*(M+1+c_D)` at piece position i. The earlier checked clock is a valid weaker bound; the final refinement is proved in `FINAL_PRECISION_REFINEMENT_EN.md`.
 
 4. **The word count is small compared with exact source precision.** At
    mosts pieces in source bandM have at most
-   `s*[C_D*(M+1)]^s*2^(s(s-1)/2)` descriptions. This overcounts physical
+   `s*[C_D*(M+1)]^s*2^floor(3*s^2/8)` descriptions. This overcounts physical
    words, which is harmless. Split words at `d*ell<=N`, with
    `N=floor(log2(n_j))`, taking `d=23`, `14` or `13`. For a deep word, its exact affine
-   equation implies `M<=A+N<(d+1)A`. The final odd bit therefore puts its
+   equation, retaining `3^ell>=2^ell`, implies `M<d*A`. The final odd bit therefore puts its
    source in one residue class modulo
-   `2^(floor(M/(d+1))+2)`.
+   `2^(floor(M/d)+2)`.
 
    Including the essential `+1` in the count of a residue class in a finite
    interval, the deep sources have a summable harmonic bound whenever
-   `s<=kappa*sqrt(M)` and `kappa^2/2<1/(d+1)`. This gives the stated
+   `s<=kappa*sqrt(M)` and `3*kappa^2/8<1/d`. For d13, kappa4/9 has strict margin1/351. This strengthens the earlier valid
    `1/4`, `1/3` and `3/8` constants. Finitely many exceptional source bands are
    harmless because a physical source is used at most twice.
 
@@ -133,7 +133,7 @@ is needed for either elementary proof.
    Add the shallow budget. Every estimate is uniform over finite selections;
    bounded nonnegative sums give the infinite-orbit conclusion.
 
-For fixed `s>=1`, fully explicit safe constants are available. Put
+For fixed `s>=1`, fully explicit safe constants are available. These deliberately retain the earlier coarser clock and precision estimates. Put
 `B=(2^s-1)*(c_D+1)` and `K=s*[(|D|+1)*B]^s`. With the depth23 input, one
 may use
 
@@ -156,7 +156,7 @@ language `{12,212}*`, remain outside the obstruction.
 If any allocation has infinite total Gamma, then for every fixed D and every
 fixed source cutoff V its mass must remain infinite on words simultaneously
 aboveV, deeper than the shallow cutoff, and beyond the stated piece-complexity
-cap, using the depth13 version for the displayed `3/8` budget. This is stronger than merely requiring infinitely many complex words.
+cap, using the depth13 version for the displayed `4/9` budget. This is stronger than merely requiring infinitely many complex words.
 It does not say those words are intrinsically nonperiodic: a newly chosen
 long template absent fromD can also have large `comp_D`.
 
@@ -172,12 +172,12 @@ inverse-path prefix-freeness. Fix an integer allowance `c>=0`.
 select distinct actual nonempty inverse words at its targets. If each
 selected deep word satisfies
 
-`L(w)<=floor(log2(v_w))/14+c`,
+`L(w)<=floor(log2(v_w))/13+c`,
 
-its total deep relative mass is at most `9*2^c*b*exp(27)`. Add the
+its total deep relative mass is at most `(17/2)*2^c*b*exp(27)`. Add the
 uniform depth13 shallow budget to pay the full catalogue. Using the
-explicit depth23 input and the cap `L(w)<=floor(log2(v_w))/24`, the full
-bound is the explicit `19858*b*exp(27)`.
+explicit depth23 input and the cap `L(w)<=floor(log2(v_w))/23`, the full
+bound is `(39715/2)*b*exp(27)<19858*b*exp(27)`.
 
 For this upper bound, alternative first arrival, different last parent
 and physical inverse-prefix-freeness are unnecessary. Such guards remain
@@ -187,7 +187,7 @@ interface. The coding theorem simply dominates a larger word family.
 Here is the complete short reason. A fixed `(word,source)` determines its
 endpoint, and so occurs at most once among distinct observed targets.
 For a deep word in source band `M`, exactness forces one source class
-modulo `2^(floor(M/p)+2)`, where `p=d+1`. Its source reciprocal contribution
+modulo `2^(floor(M/p)+2)`, where `p=d`. Its source reciprocal contribution
 is at most
 
 `E_M=2^(-floor(M/p)-2)+2^(-M)`.
@@ -203,7 +203,7 @@ source-multiplicity factor is needed. All sums are nonnegative. The
 proof, conditional-description version and exact guards are in
 `agents/B_CODE_LENGTH_MASS_BARRIER_EN.md`.
 
-The complete finite **deep** statement is now checked as
+The original, slightly weaker p=d+1 finite **deep** statement is checked as
 `PostV7.CodedDeepGammaBudget.actual_deep_coded_gamma_budget`. It uses
 actual recursive word matches and endpoints, actual observed first
 arrival through the final displayed state, and injective nonempty binary
@@ -214,10 +214,12 @@ bound is supplied as a premise. The code-image condition covers the explicit
 nonempty prefix encoder; its parsing/prefix-to-unique-decoding proof and
 the addition of the separate shallow estimate remain paper bridges.
 
-The earlier periodic-piece theorem is recovered by an explicit
+The improved p=d statement is checked as `PostV7.RefinedCodedDeepGamma.refined_actual_deep_coded_gamma_budget`; its source-bound acceptance is recorded in `agents/A_REFINED_CODED_DEEP_GAMMA_EN.md`; the complete paper derivation and the improved clock are in `FINAL_PRECISION_REFINEMENT_EN.md`.
+
+The periodic-piece theorem is recovered by an explicit
 unconditional code. It encodes the literal dictionary, source band,
 piece count, piece types and bounded parameters. Its complete cost is
-`s*(s-1)/2+s*log2(M+1)+O_D(s+log(M+1)+log(s+1))`.
+`floor(3*s^2/8)+s*log2(M+1)+O_D(s+log(M+1)+log(s+1))`, by the final shifted-height refinement.
 The source band and dictionary are charged before applying Kraft; neither
 is free advice. See `agents/A_PREFIX_FREE_TEMPLATE_ENCODING_EN.md`.
 This also removes the source-multiplicity factor from controlled-band
@@ -227,7 +229,7 @@ wholly unrestricted finite small-source exceptions.
 For any fixed universal prefix machine, a legitimate nonsummable
 off-spine allocation, retaining its original first-arrival and different-parent
 guards when removing the finite-source pool, must retain infinite mass beyond every fixed cap
-`K(w)<=M/14+c`, while also escaping the shallow and finite-source parts.
+`K(w)<=M/13+c`, while also escaping the shallow and finite-source parts.
 This is a statement about word descriptions relative to source height.
 It is not randomness of the supplied orbit, a running-time bound, or
 an obstruction to every computable construction. A changing dictionary
@@ -435,7 +437,7 @@ The best new candidate is the moving-target first-order mass obstruction,
 now in its unconditional prefix-code form, with the growing periodic-piece
 and finite first-arrival versions as explicit applications. Exact
 cylinders, periodic precision, elementary word counts and orbit packing are
-precedents. The consulted primary sources did not contain an equivalent
+precedents. The consulted primary portions did not contain an equivalent
 combined mass statement. That is a focused search result, not a worldwide
 priority guarantee. The one-phase quantitative obstruction forms another narrow candidate; generic positive-kernel pressure is not new. Short merger gates,
 negative-anchor runs and the return to the old tower are attributed mechanisms
@@ -463,13 +465,13 @@ in the portions read; a fresh pinned external formal closure is still incomplete
 The target and its selected transitive-axiom roots were not reached. This
 partial replay is not target acceptance or full analytic review.
 
-The ten completed new project Lean files use 4.29.1 with cached Mathlib.
+The eleven completed new project Lean files use 4.29.1 with cached Mathlib.
 The separate external target uses 4.30.0-rc2. Three selected
 occupation roots, six real-sequence roots, three deterministic multiplicity
 roots, nine actual periodic-piece clock roots, three finite binary-Kraft
 roots, six exact-cylinder/depth roots, four coded harmonic roots and five
-deep relative-mass roots and three actual one-ball connector roots have
-recorded standard-axiom audits (42 selected roots in total). The complete
+deep relative-mass roots and three actual one-ball connector roots plus three refined deep precision/mass roots have
+recorded standard-axiom audits (45 selected roots in total). The complete
 deep coded mass theorem is checked; its shallow addition and explicit
 encoder parsing remain paper bridges. The new local-regularity/operator
 and finite-anchor theorems remain paper arguments. The checked connector

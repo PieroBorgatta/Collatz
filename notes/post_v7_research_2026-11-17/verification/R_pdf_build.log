@@ -33,7 +33,7 @@ Package rerunfilecheck Warning: File `POST_V7_RESEARCH_NOTE_EN.out' has changed
 (rerunfilecheck)                or use package `bookmark'.
 
  )
-Output written on POST_V7_RESEARCH_NOTE_EN.xdv (3 pages, 19364 bytes).
+Output written on POST_V7_RESEARCH_NOTE_EN.xdv (3 pages, 19584 bytes).
 Transcript written on POST_V7_RESEARCH_NOTE_EN.log.
 note: Rerunning TeX because "POST_V7_RESEARCH_NOTE_EN.aux" changed ...
 (POST_V7_RESEARCH_NOTE_EN.tex
@@ -58,9 +58,9 @@ For additional information on amsmath, use the `?' option.
 (POST_V7_RESEARCH_NOTE_EN.out) (POST_V7_RESEARCH_NOTE_EN.out) (ot1lmr.fd)
 (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg) (umsb.fd)
 (mt-msb.cfg) (t1lmtt.fd) [1] [2] [3] (POST_V7_RESEARCH_NOTE_EN.aux) )
-Output written on POST_V7_RESEARCH_NOTE_EN.xdv (3 pages, 19364 bytes).
+Output written on POST_V7_RESEARCH_NOTE_EN.xdv (3 pages, 19584 bytes).
 Transcript written on POST_V7_RESEARCH_NOTE_EN.log.
 note: Running xdvipdfmx ...
-[1][2][3]65057 bytes written
-note: Writing `/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/pdf_build/POST_V7_RESEARCH_NOTE_EN.pdf` (63.5322265625 KiB)
+[1][2][3]65955 bytes written
+note: Writing `/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/pdf_build/POST_V7_RESEARCH_NOTE_EN.pdf` (64.4091796875 KiB)
 note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)

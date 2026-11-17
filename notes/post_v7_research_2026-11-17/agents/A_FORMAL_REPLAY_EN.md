@@ -5,12 +5,12 @@ frozen input manifest is `../verification/A_formal_replay_manifest.json`.
 Run the Python script from any directory. By default it performs read-only
 pin/hash validation and lists the selected topological order; it launches
 no Lean compiler check. This default validation was run for the accepted
-session artifacts. The successful validation checks ten sources, 42 historical audit roots,
+session artifacts. The successful validation checks eleven sources, 45 historical audit roots,
 and 287 pinned source/cache/config files. Its receipt is
-`A_formal_replay_validation_receipt.json`. The complete ten-file replay is supplied for review,
+`A_formal_replay_validation_receipt.json`. The complete eleven-file replay is supplied for review,
 not automatically rerun after the successful individual checks.
 
-The manifest fixes Lean 4.29.1, the Mathlib Git revision, the ten isolated
+The manifest fixes Lean 4.29.1, the Mathlib Git revision, the eleven isolated
 sources, their original accepted compiler logs and receipts, the canonical
 Collatz sources/cache artifacts, and the direct Mathlib import sources/cache
 artifacts. A mismatch stops execution. The unused `CollatzShadowing/Inventory.olean` cache is absent in the
@@ -54,8 +54,8 @@ The new `--run` path was subsequently exercised once with
 `--select A_CodedDeepGammaBudget` into a fresh work overlay. Its four-module
 dependency closure passed, with18 selected transitive-axiom roots. This
 tests the delivered replay runner's import order and fresh session objects;
-it is separate from the ten original accepted checks and the earlier
+it is separate from the eleven original accepted checks and the earlier
 read-only validation. Cached canonical/Mathlib dependencies were reused.
 See `verification/R_runner_smoke_receipt.json` and
-`verification/R_runner_smoke/replay_result.json`. The complete ten-source
+`verification/R_runner_smoke/replay_result.json`. The complete eleven-source
 replay was not repeated.

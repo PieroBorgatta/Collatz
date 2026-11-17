@@ -1,34 +1,34 @@
 {
   "status": "passed",
-  "checked_at_utc": "2026-11-17T15:48:57.070474+00:00",
+  "checked_at_utc": "2026-11-17T16:12:52.225968+00:00",
   "source_path": "notes/post_v7_research_2026-11-17/paper/POST_V7_RESEARCH_NOTE_EN.tex",
-  "source_sha256": "2c65c84bae85e28d6e61b13977dfd45d83800ae8e5367b8800e156ec75d9ffd6",
+  "source_sha256": "7f0111fe56c5701c74d6e355184e955af71b94fa8f12d7393e61f5d12721b3b1",
   "pdf_work_path": "work/post_v7_research_2026-11-17/pdf_build/POST_V7_RESEARCH_NOTE_EN.pdf",
-  "pdf_sha256": "da0d3991fe159bd2db6cd56d01fe8f103b7aa06bd03263c4844bcd7ec3f04703",
+  "pdf_sha256": "10523844d65d849d3942551aa574c2b9a6986506eb752b70e30a9dba00ee613a",
   "compiler": "Bundled Tectonic0.17.0, untrusted mode",
   "compiler_exit_code": 0,
   "page_count": 3,
-  "build_receipt_sha256": "54fb8863923756dc4273bb70ee5ffcb901bb83d8fb9b5dc9081e93fe5905297c",
+  "build_receipt_path": "verification/R_pdf_build_receipt.json",
+  "build_receipt_sha256": "0a87d158959a17597c0277efd783c6aac49ff4838c4dba5c6b20c7dca3f8925b",
   "render_scale_to_pixels": 1800,
   "rendered_pages": [
     {
       "page": 1,
-      "png_sha256": "9676fdc2b805877d509d3f05b2b7b9e3b459a5426958bb479d96f0dacd2f62bd"
+      "png_sha256": "593f5006f4d411bf7e0b1aad558692e8abbcae0319b0ee7cf050734d28cccdf7"
     },
     {
       "page": 2,
-      "png_sha256": "f27c3814f67afe16f442f1a84e6ae50463600becdf4ccf8454841538fae287f3"
+      "png_sha256": "c2ebe54b7ef3fa81a55b39bb087b51e9039241f9c9de57e72bcebd69f57333e8"
     },
     {
       "page": 3,
-      "png_sha256": "10fef07eec7876f5e034b95e0267c7ad54240c0ed68aeb01620912c6a5bffe8f"
+      "png_sha256": "5b9d80aa0caad84d3fa3f5e386e08178f8a35146d2faff81747fcb29306b5cab"
     }
   ],
-  "visual_review": "Coordinator inspected all three final page images; pages2and3 pixel-identical after the final page1 premise fix. No clipping, overlaps or unreadable glyphs found.",
-  "mathematical_review": "Construction agent checked formal mapping; adversarial agent checked mathematics/guards; literature agent checked attribution/status. Recommended premise and scope fixes applied.",
+  "visual_review": "Coordinator inspected all three final updated pages. No clipping, overlaps, unreadable glyphs or overfull boxes found.",
+  "mathematical_review": "Independent B and C full paper refinement audits passed; A source-bound Lean acceptance and C full source semantic review passed.",
   "limitations": [
     "Whole one-ball operator theorem is paper; only actual-word legality has a new standalone Lean check.",
-    "The deep coded Gamma theorem is checked; full shallow addition and encoder parsing remain paper."
-  ],
-  "build_receipt_path": "verification/R_pdf_build_receipt.json"
+    "The refined deep coded Gamma theorem is checked; shallow composition and refined encoder parsing/clock deduction remain paper."
+  ]
 }

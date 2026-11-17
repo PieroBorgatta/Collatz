@@ -1,0 +1,7 @@
+'PostV7.RefinedCodedDeepGamma.actual_depth_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.RefinedCodedDeepGamma.refined_actual_coded_incidence_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PostV7.RefinedCodedDeepGamma.refined_actual_deep_coded_gamma_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

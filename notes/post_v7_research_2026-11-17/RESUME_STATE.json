@@ -1,15 +1,15 @@
 {
-  "recorded_at_utc": "2026-11-17T15:50:48.463792+00:00",
+  "recorded_at_utc": "2026-11-17T16:22:54.461152+00:00",
   "start_utc": "2026-11-17T13:22:53Z",
   "deadline_utc": "2026-11-17T16:22:53Z",
   "requested_wall_minutes": 180,
   "branch": "codex/post-v7-research-2026-11-17",
   "first_checkpoint_commit": "1cddd70",
-  "goal_status": "active; research ongoing, do not claim180minutesbeforedeadline",
+  "goal_status": "complete; requested 180 wall-clock minutes fulfilled",
   "agents": {
-    "paired_constructions": "All10Lean sources/42roots and replaymanifest accepted; final PDF/formal-map review.",
-    "adversarial_review": "Allmainproofs and oneballactualconnector passed; finalPDFmathreview.",
-    "literature_audit": "37source records with explicitly scoped readings; selectedDuranmanual chain, external57/323incomplete, finalnovelty/PDFreview."
+    "paired_constructions": "11 new standalone Lean sources/45roots accepted; refined actual p=d fullGamma, source-bound replay manifest defaultvalidation passed; no compiler running.",
+    "adversarial_review": "Mainproofs, localoperator legality, refined p=d/4/9 paper argument, and all originalguards reviewed.",
+    "literature_audit": "37scoped source records complete; final metadata/novelty audit and refined source semantic review passed; externalclosure57/323 remains incomplete."
   },
   "external_driver_pid": null,
   "external_checkout": "work/post_v7_research_2026-11-17/C_external_atoms",
@@ -25,14 +25,16 @@
     "verification/B_ExactCylinderBand.lean",
     "verification/A_ActualCodedCylinderBudget.lean",
     "verification/A_CodedDeepGammaBudget.lean",
-    "verification/B_OneBallConnector.lean"
+    "verification/B_OneBallConnector.lean",
+    "verification/A_RefinedCodedDeepGamma.lean"
   ],
   "core_findings": [
-    "Complete finite deep codedGamma bound fullycheckedinLean, includingactualwords, observedfirstarrival, fullsourceprecision, binaryUDKraft and exp27; totalshallowaddition/encoderpaper.",
+    "Complete refined finite deep codedGamma bound ((d+4)/2)*2^c*b*exp27 checked inLean with actualp=d sourceprecision, actualwords andobservedfirstarrival; shallow/encoderpaper.",
     "One-ball localoperatorobstruction: anypositiveh withq<1.5 hasinf0orsupinfinityineveryternaryunitball ofonefixedbasin. Paperproof; wordlegalitychecked.",
     "Heightregularity/finiteanchorextension; positivecontrolunrestrictedhittingdepthweightsescapebyzero localfloor.",
     "Allpositivevaluationprofiles requireq>=1.56498055274852; sequencesformal, arithmeticrowbridgepaper; completecap3upperq<1.564982.",
-    "Arbitrarysourcef3/f4renewalguardtables andsource-dependentcostqualifications; no globallowerallocation."
+    "Arbitrarysourcef3/f4renewalguardtables andsource-dependentcostqualifications; no globallowerallocation.",
+    "Refined shifted-height clock yields exactwidth floor(3*s\u00b2/8), growing fixed-dictionary piececoefficient4/9 atdepth13, strictmargin1/351; paper deduction."
   ],
   "limitations": [
     "Main inverse/mass/word arithmetic applications on paper, not fully formalized",
@@ -41,7 +43,23 @@
     "No original lower mass or global exit coverage; Collatz remains open",
     "Frozen mainrelease/core and standalone export unchanged; no push or publication"
   ],
-  "later_findings": [
+  "external_cache_optimization": "C authorized byte-identical dependency-cache relocation to internal /tmp SSD, source hashes/pins/compiler unchanged, single existing driver only; record receipt and avoid duplicates.",
+  "external_accepted_modules": 57,
+  "external_total_modules": 323,
+  "second_checkpoint_commit": "da4d190",
+  "audited_roots": 45,
+  "remaining_work": [],
+  "runner_smoke_result": "PASS four-module fresh work-overlay closure,18 selected roots; cached canonical imports reused; no cold or independent checker replay.",
+  "third_checkpoint_commit": "cd73a70",
+  "completed_at_utc": "2026-11-17T16:22:54.461152+00:00",
+  "actual_elapsed_seconds": 10801,
+  "actual_elapsed_minutes": 180.01666666666668,
+  "research_next_steps": [
+    "Independent human review and a primary-source equivalence check of the standalone coded-mass lemma.",
+    "Escape the proved short-code/local-regularity restrictions while constructing actual admissible nonsummable off-spine first arrivals.",
+    "Keep external lower-density assumptions conditional until their primitive estimates or complete formal target are independently accepted."
+  ],
+  "historical_progress_records": [
     "Full arbitrary-map finite first-arrival multiplicity\u22642 Lean theorem passed (B_FirstArrivalMultiplicity.lean).",
     "Growing fixed-dictionary complexity barrier \u03ba\u00b2/2<1/(d+1), clean d14 \u03ba1/3, plus simple-labelled-cycle SCC DFA corollary.",
     "Critical f3/f4 short merger gates and negative-anchor expansion families; exact two-step landing on old Q_v(q), all q divisible9, q1 excluded.",
@@ -54,15 +72,11 @@
     "Nine semantic periodic-piece clock Lean declarations accepted incl global firstarrival window.",
     "Critical unconditional prefix-code mass obstruction under development with B; distinguishes fixed unconditional Kraft from conditionalM codecounts."
   ],
-  "external_cache_optimization": "C authorized byte-identical dependency-cache relocation to internal /tmp SSD, source hashes/pins/compiler unchanged, single existing driver only; record receipt and avoid duplicates.",
-  "external_accepted_modules": 57,
-  "external_total_modules": 323,
-  "second_checkpoint_commit": "da4d190",
-  "audited_roots": 42,
-  "remaining_work": [
-    "Root final semantic read of coded finite-fiber composition/source precision, with all accepted proof inputs frozen.",
-    "Save user-facing PDF/synthesis/archive, verify archive hashes and no frozen/export changes.",
-    "At or after16:22:53UTC recordactualelapsed180minutes, finalize Englishmetadata/localcommit and Italianchatreport<=300words."
+  "historical_records_scope": "Earlier chronological findings may name stages that were then in progress; final accepted status is in core_findings, checked_standalone_files and FINAL_AUDIT_EN.md.",
+  "local_checkpoint_commits_before_final": [
+    "1cddd70",
+    "da4d190",
+    "cd73a70"
   ],
-  "runner_smoke_result": "PASS four-module fresh work-overlay closure,18 selected roots; cached canonical imports reused; no cold or independent checker replay."
+  "final_checkpoint": "The commit containing this close record; resolve with git log on the dedicated local branch."
 }
