@@ -1,0 +1,14 @@
+../notes/post_v7_research_2026-11-17/verification/B_FirstArrivalMultiplicity.lean:57:5: warning: unused variable `hjJ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../notes/post_v7_research_2026-11-17/verification/B_FirstArrivalMultiplicity.lean:82:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../notes/post_v7_research_2026-11-17/verification/B_FirstArrivalMultiplicity.lean:84:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PostV7.FirstArrivalMultiplicity.times_reverse' depends on axioms: [propext, Quot.sound]
+'PostV7.FirstArrivalMultiplicity.no_three' depends on axioms: [propext, Quot.sound]
+'PostV7.FirstArrivalMultiplicity.card_off_first_arrivals_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

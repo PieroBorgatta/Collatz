@@ -1,0 +1,3 @@
+'PostV7.ValuationWeightRefinedCore.scalar_quadratic_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.ValuationWeightRefinedCore.profile_quadratic_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.ValuationWeightRefinedCore.profile_rational_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

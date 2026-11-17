@@ -1,0 +1,54 @@
+{
+  "recorded_at_utc": "2026-11-17T14:43:18.490016+00:00",
+  "start_utc": "2026-11-17T13:22:53Z",
+  "deadline_utc": "2026-11-17T16:22:53Z",
+  "requested_wall_minutes": 180,
+  "branch": "codex/post-v7-research-2026-11-17",
+  "first_checkpoint_commit": "1cddd70",
+  "goal_status": "active; research ongoing, do not claim180minutesbeforedeadline",
+  "agents": {
+    "paired_constructions": "Actual repeated-word clock and global first-arrival window Lean proof in progress; one compiler",
+    "adversarial_review": "Quantifying source allowances for many-small exits, then auditing stronger radial-profile quadratic",
+    "literature_audit": "Stopping infeasible external closure at clean boundary, recording exact partial scope; primary operator/complexity comparison"
+  },
+  "external_driver_pid": null,
+  "external_checkout": "work/post_v7_research_2026-11-17/C_external_atoms",
+  "external_progress_receipt": "notes/post_v7_research_2026-11-17/verification/C_external_atom_build/receipt.json",
+  "external_build_scope": "INCOMPLETE_RESOURCE_LIMITED: stopped cleanly after57/323 modules; source/object/log hashes verified. Target and audit roots not reached. Resume support saved but not executed.",
+  "checked_standalone_files": [
+    "verification/DiscountedOrbitBudget.lean",
+    "verification/A_ValuationWeightCore.lean",
+    "verification/B_FirstArrivalMultiplicity.lean",
+    "verification/A_PeriodicPieceClock.lean",
+    "verification/A_ValuationWeightRefinedCore.lean"
+  ],
+  "core_findings": [
+    "Arepayment/no-net-height/finite inherited affine menu theorem",
+    "Cfixed and slowly growing periodic-piece complexity cannot give nonsummable offspineGamma; finiteprefix firstarrival version multiplicity2",
+    "simple productive SCC DFA corollary; branching recurrent automata remain outside",
+    "Every positive valuation-only profile q>=131/84 after automatic uniform bootstrap; auxiliary exact q<313/200 certificate. Stronger full-row quadratic under investigation, not yet accepted."
+  ],
+  "limitations": [
+    "Main inverse/mass/word arithmetic applications on paper, not fully formalized",
+    "Novelty narrow candidate; prior tools attributed; no worldwide priority guarantee",
+    "Summability only excludes nonsummable/unbounded allocation criterion, not every finite threshold certificate",
+    "No original lower mass or global exit coverage; Collatz remains open",
+    "Frozen mainrelease/core and standalone export unchanged; no push or publication"
+  ],
+  "later_findings": [
+    "Full arbitrary-map finite first-arrival multiplicity\u22642 Lean theorem passed (B_FirstArrivalMultiplicity.lean).",
+    "Growing fixed-dictionary complexity barrier \u03ba\u00b2/2<1/(d+1), clean d14 \u03ba1/3, plus simple-labelled-cycle SCC DFA corollary.",
+    "Critical f3/f4 short merger gates and negative-anchor expansion families; exact two-step landing on old Q_v(q), all q divisible9, q1 excluded.",
+    "Root new bootstrap removes assumed boundedness from positive valuation-only profile barrier; A formal wrapper in progress.",
+    "Root exploring stronger shifted-power-height times valuation-profile inverse-superharmonic obstruction with B.",
+    "Reviewed height-times-one-phase inverse-superharmonic impossibility with explicit fixed-affine scaling premises.",
+    "Synthesis full semantic/attribution cross-review passed with guard and wording corrections integrated.",
+    "Quadratic radial lower bound1.56498055274852 and strict1.56498 corollary: paper proof reviewed;3sequence Lean roots accepted.",
+    "Exact radial upper certificate plus attributed packing gives shallowdepth13 and growingpiececoefficient3/8.",
+    "Nine semantic periodic-piece clock Lean declarations accepted incl global firstarrival window.",
+    "Critical unconditional prefix-code mass obstruction under development with B; distinguishes fixed unconditional Kraft from conditionalM codecounts."
+  ],
+  "external_cache_optimization": "C authorized byte-identical dependency-cache relocation to internal /tmp SSD, source hashes/pins/compiler unchanged, single existing driver only; record receipt and avoid duplicates.",
+  "external_accepted_modules": 57,
+  "external_total_modules": 323
+}

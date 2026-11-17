@@ -1,0 +1,43 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "audit_roots": {
+    "PostV7.ValuationWeightRefinedCore.profile_quadratic_barrier": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.ValuationWeightRefinedCore.profile_rational_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.ValuationWeightRefinedCore.scalar_quadratic_barrier": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "checked_at_utc": "2026-11-17T14:42:26.326480+00:00",
+  "command": "lake env lean --memory=4096 --threads=1 ../notes/post_v7_research_2026-11-17/verification/A_ValuationWeightRefinedCore.lean",
+  "compiler_exit_code": 0,
+  "compiler_memory_limit_MiB": 4096,
+  "compiler_threads": 1,
+  "exact_quadratic": "q^2 - (1069057/688128)*q - 585/32768 >= 0",
+  "exact_strict_rational_corollary": "q > 78249/50000",
+  "limitations": [
+    "Pinned Lean 4.29.1 with reused cached Mathlib; no independent/current-checker replay.",
+    "Outside canonical library; no aggregate build claimed.",
+    "No square-root or decimal approximation is a formal premise or conclusion."
+  ],
+  "log_sha256": "a58f3c0d8e713a4e663a53281561469f8ec3ce71dae35417ac16595474e51ed9",
+  "mathlib_revision": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "scope": "Three standalone normalized sequence/scalar declarations: exact tail supremum, refined quadratic, strict rational lower bound. Arithmetic rows, profile bootstrap/normalization and original operator bridge remain separate documented proofs.",
+  "source_sha256": "f4afc493588ab956f63ca2a282382b57a579e9d990b9d135d7fafe50bcc3331c",
+  "status": "passed",
+  "toolchain": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)",
+  "working_directory": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/lean"
+}

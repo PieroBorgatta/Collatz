@@ -124,7 +124,63 @@ theorem majorant_ge_131_84_of_uniform_bounds
   exact majorant_ge_131_84 F q (sInf (Set.range F)) hapos hq hglb
     ⟨M, hupper⟩ hrow0 hrow1 hrow2
 
+/-- The three genuine single-edge comparisons bootstrap any strictly
+positive valuation profile to uniform positive lower and finite upper
+bounds. The exact three row consequences remain explicit premises.
+No summability or inverse-operator semantics is hidden in this statement. -/
+theorem majorant_ge_131_84_of_positive_profile
+    (F : ℕ → ℝ) (q : ℝ)
+    (hpositive : ∀ k : ℕ, 0 < F k)
+    (hreturn : ∀ k : ℕ, (3 / 4 : ℝ) * F (k + 1) ≤ q * F 0)
+    (hone : (3 / 2 : ℝ) * F 0 ≤ q * F 1)
+    (hhigh : ∀ k : ℕ, (3 / 32 : ℝ) * F 0 ≤ q * F (k + 2))
+    (hrow0 : ∀ k : ℕ,
+      (34 / 21 : ℝ) * sInf (Set.range F) ≤ q * F (k + 1))
+    (hrow1 : ∀ k : ℕ,
+      (3 / 2 : ℝ) * F (k + 1) + (5 / 42 : ℝ) * sInf (Set.range F) ≤
+        q * F (k + 2))
+    (hrow2 : ∀ k : ℕ,
+      (3 / 4 : ℝ) * F (k + 1) + (5 / 84 : ℝ) * sInf (Set.range F) ≤
+        q * F 0) :
+    (131 / 84 : ℝ) ≤ q := by
+  have hF0 := hpositive 0
+  have hF1 := hpositive 1
+  have hq : 0 < q := by
+    have hr := hreturn 0
+    by_contra hnot
+    have hle : q ≤ 0 := le_of_not_gt hnot
+    have hm := mul_nonpos_of_nonpos_of_nonneg hle hF0.le
+    norm_num at hr
+    nlinarith
+  let a : ℝ := min (F 0) ((3 * F 0) / (32 * q))
+  let M : ℝ := F 0 + (4 / 3 : ℝ) * q * F 0
+  have hden : 0 < 32 * q := by positivity
+  have ha : 0 < a := by
+    dsimp [a]
+    exact lt_min hF0 (div_pos (by positivity) hden)
+  have hfloor : ∀ k : ℕ, a ≤ F k := by
+    intro k
+    cases k with
+    | zero => exact min_le_left _ _
+    | succ k =>
+      apply le_trans (min_le_right (F 0) ((3 * F 0) / (32 * q)))
+      apply (div_le_iff₀ hden).2
+      cases k with
+      | zero => nlinarith [hone]
+      | succ k => nlinarith [hhigh k]
+  have hceiling : ∀ k : ℕ, F k ≤ M := by
+    intro k
+    dsimp [M]
+    cases k with
+    | zero =>
+      have hp : 0 ≤ (4 / 3 : ℝ) * q * F 0 := by positivity
+      linarith
+    | succ k => nlinarith [hreturn k]
+  exact majorant_ge_131_84_of_uniform_bounds F q a M ha hq hfloor hceiling
+    hrow0 hrow1 hrow2
+
 #print axioms majorant_ge_131_84
 #print axioms majorant_ge_131_84_of_uniform_bounds
+#print axioms majorant_ge_131_84_of_positive_profile
 
 end PostV7.ValuationWeightCore

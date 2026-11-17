@@ -157,6 +157,42 @@ is uniform over finite selections; bounded nonnegative partial sums give
 the infinite-series conclusion. The arithmetic lower bound needed to
 contradict v7's conditional budget is not produced.
 
+For a deliberately loose explicit constant when `s>=1`, the series in
+Section3 satisfies
+
+`H_(D,s) <= K*s!*2^(s-1)*(24^(s+1)+4)`.
+
+Indeed group its first sum into blocks `M=24r+t`, use
+`M+1<=24(r+1)`, and apply
+`sum_(r>=0)(r+1)^s*2^(-r)<=s!*2^(s+1)`.
+The latter follows from `(r+1)^s<=s!*binom(r+s,s)` and the binomial
+generating function at1/2. The same moment bound controls the second
+sum. Thus the theorem's constant can be specified by elementary integer
+operations once `D,s,c_D` are supplied. It is not a bound on inverse
+visiting time.
+
+### Finite prefixes with cycle status undecided
+
+There is also a version for a finite observed segment with distinct
+states, without deciding whether it later enters or already lies partly
+on a cycle. Require every selected arrival to be a first arrival,
+excluding earlier hits including time zero. Its word is then injective
+through its endpoint; this suffices for the nonzero periodic residual
+and the same parameter/cylinder counting.
+
+The deterministic proof in `B_SOURCE_MULTIPLICITY_EN.md` shows that a
+fixed source appears in at most two selected catalogues in this finite
+setting. The discounted occupation and shallow estimates are already
+finite-segment estimates. Therefore
+
+`sum_j sum_w Gamma_w <= [19844+2*H_(D,s)]*b*exp(27)`.
+
+Every guard in this finite statement can be checked on displayed finite
+paths. The factor2 is essential in general deterministic maps, as the
+abstract cycle-entry example in the multiplicity note shows. No
+nontrivial Syracuse cycle is asserted. For an infinite injective
+observed orbit, the sharper source multiplicity1 remains valid.
+
 ## 5. A simple explicit example: arbitrary all-one corridors
 
 For the special family `(1)^L`, there is a shorter direct argument and

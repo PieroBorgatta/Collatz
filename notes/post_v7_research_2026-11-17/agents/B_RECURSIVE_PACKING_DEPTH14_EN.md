@@ -4,6 +4,7 @@
 Lean theorem is asserted in this note. The new application is a shallow
 inverse-catalogue summability interface; the stronger packing estimate is
 already stated and proved in the primary source below.
+The review is by collaborating AI agents, not independent human referees.
 
 ## Source and scope
 

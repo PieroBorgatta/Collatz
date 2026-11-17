@@ -117,3 +117,18 @@ The adversarial-review agent checked the balancing invariant, exact affine
 sum, absence of a drop, both height constants, and the finite-cylinder and
 local-reset quantifiers. This is collaborating AI review of a paper proof;
 no new Lean theorem or infinite integer realization is claimed here.
+
+The original source also varies as the requested number of exits grows.
+The refuted constants are universal, independent of that source. An
+arbitrary `b`-dependent initial budget, a potential including `log(b)` or
+a proposed `O_b(log(j))` bound on one fixed source is not excluded. The
+construction gives no fixed-source contradiction to such a budget.
+
+The sharper calculation in `B_MANY_EXIT_SOURCE_COST_EN.md` now proves a
+family-wide allowance: every realization stopped after `r` selected D
+blocks with `n/b<4` has `r<5b`. Thus a linear initial-source budget actually
+pays the entire counterfamily. For selected CRT representatives in
+`[2^A,7*2^A)`, it also computes
+`r/log2(b)->log(9/8)/log(3)`. No logarithmic bound for every least compatible
+source is proved. This quantifies the distinction between a net-height-only
+counterexample and a failure of all source-dependent amortization.

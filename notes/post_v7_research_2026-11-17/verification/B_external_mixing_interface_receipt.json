@@ -1,0 +1,23 @@
+{
+  "review_type": "static mathematical interface review only",
+  "commit": "17e43a340f22ccc0cbd7063a0862a93f72373979",
+  "completed_at_utc": "2026-11-17T14:20:25.654301+00:00",
+  "compiler_run": false,
+  "result": "No mismatch found in the narrowly reviewed law/scales/normalization interfaces; full external proof remains outside this review.",
+  "sha256": {
+    "SyracuseLaw.lean": "123763d13ff2c4d5bab8eb0cbee5b3a4a9aa9c9503447cd167c0cc2d85b630a0",
+    "LawIdentification.lean": "08da55e73163dcfa1c24917ba16a3b60b30084543c631f904be380c32e209653",
+    "MixingBridge.lean": "ef08ebd24b03864fb3e58b0bc25d915279fc3c3859c81a514235448e52906650",
+    "PaperStatements.lean": "30c5311797adf51a78780dc06383eec59ce09b809e49b5693ed6524c707497b0",
+    "Erdos1135/Tao/Syracuse/Syrac.lean": "57266b4ae52def9c4f8d9348a4a6891cc15e87f72d2aff5b1952d6a27109c536",
+    "Erdos1135/Tao/Fourier/MixingStatement.lean": "ad1906d96c281fa6553d07577670db7712beed1bba0087f2a4c9319c4047144f",
+    "Erdos1135/Tao/Fourier/DecayStatement.lean": "6821d417795593c67c29b87e90490f2ae690f26dc8b5bbf95221caef2c099dbe",
+    "Erdos1135/Tao/Fourier/Prop114CanonicalAssembly.lean": "13df0d82f92c8ddcbba951b6c2be2a466f982adfeed3bec33ab140b794ec9058",
+    "Erdos1135/Tao/Fourier/Prop71CanonicalAssembly.lean": "e046de144bb06ab7cce82b420c8e536eacaaa8afeea5cf0a7c7d1cc025783e4f",
+    "Erdos1135/Tao/Section6/Prop114Assembly.lean": "0e5aac15222536f60e7f2d5d2dfda6066a4e05710172ebae03adeb73cbd9fb14",
+    "Erdos1135/Tao/Section6/HighRegimeMixing.lean": "d01280524a62bdf9be018cd71a65f688752c701b857b2a85737361e1fa06ff6d",
+    "Erdos1135/Tao/Section6/HighRegimeAllScale.lean": "b495df831a62c90a26d57aeeb220c0733fb2fd5bf5d1836f4f4bbe55661dc0d1",
+    "Erdos1135/Tao/Section6/AdjacentOneStep.lean": "8c84675d6a7d63e6395263b63944c8c5eed15db300c37d0f9ad845b27132a40b",
+    "Erdos1135/Tao/Section6/UniformLift.lean": "e79628d63f7f72c05db63b5b784b43c00850a41d124ace1e3efa8690cca0b083"
+  }
+}

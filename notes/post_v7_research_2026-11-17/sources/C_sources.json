@@ -48,7 +48,7 @@
       "version": "v1",
       "url": "https://doi.org/10.5281/zenodo.23377671",
       "read_scope": "Fixed-total injectivity, residue kernel, selected blocks, uniform increments, positive-cylinder extraction, bounded inverse spreading; static finite-law and main-contract signatures",
-      "not_checked": "Full analytic reproof, entire formal closure, imported mixing code, external build and independent kernel replay",
+      "not_checked": "Complete human analytic reproof and later density/counting sections; independent checker replay. Targeted323-local-module original-pin closure stopped resource-limited after57 successful support modules; actual-law target roots and transitive axiom audit not reached. Accepted source/object/log hashes re-read and matched.",
       "local_work_file": "uniform-syracuse-atoms-density-regularity.tex",
       "repo_commit": "17e43a340f22ccc0cbd7063a0862a93f72373979",
       "repo_tag": "paper-draft-2026-10-14h",
@@ -214,8 +214,8 @@
     },
     {
       "id": "valbuena_ct_packing_pinned",
-      "author": "Elías Valbuena",
-      "title": "Collatz two-coordinate obstruction, Tao-basin densities manuscript: Lemma ct-packing",
+      "author": "Lucas Valbuena",
+      "title": "Collatz basin densities and canonical traces from first-passage stabilization, Lemma ct-packing",
       "date": "Source header 2026-10-07 at pinned commit",
       "version": "Git commit a7275d5a73814d3d9a400c6fe6577de9542b03a3",
       "url": "https://raw.githubusercontent.com/x1xhlol/collatz-two-coordinate-obstruction/a7275d5a73814d3d9a400c6fe6577de9542b03a3/paper/tao-basin-densities.tex",
@@ -255,7 +255,98 @@
       "url": "https://rstation.ai/problems/collatz/papers/3/v1",
       "read_scope": "Theorem 1 potential class, Lemma 2 complete exact-cylinder proof, Section 7 limitations; no finite verifier replay",
       "use": "Known exact expanding (12)^t negative-cycle shadows with every state above source; different endpoint-potential architecture from recharge/inherited companion obstruction"
+    },
+    {
+      "id": "krieger_rampersad_shallit2007",
+      "authors": [
+        "Dalia Krieger",
+        "Narad Rampersad",
+        "Jeffrey Shallit"
+      ],
+      "title": "Finding the growth rate of a regular language in polynomial time",
+      "date": "arXiv v1 2007-11-30; generated PDF additionally displays2018-10-27",
+      "version": "arXiv:0711.4990v1",
+      "url": "https://arxiv.org/abs/0711.4990v1",
+      "source_url": "https://arxiv.org/pdf/0711.4990",
+      "read_scope": "Lemmas3–4 and Theorem5 Section3.1 complete combinatorial proof",
+      "use": "Classical trim-DFA simple-cycle / polynomial-growth / bounded-expression mechanism; no minimality needed"
+    },
+    {
+      "id": "szilard_yu_zhang_shallit1992",
+      "authors": [
+        "Andrew Szilard",
+        "Sheng Yu",
+        "Kaizhong Zhang",
+        "Jeffrey Shallit"
+      ],
+      "title": "Characterizing regular languages with polynomial densities",
+      "date": "1992",
+      "version": "MFCS1992 LNCS629 pp494–503",
+      "url": "https://doi.org/10.1007/3-540-55808-X_48",
+      "bibliography_url": "https://cs.uwaterloo.ca/~shallit/papers.html",
+      "read_scope": "Author bibliography and explicit attribution/recovery in primary Krieger–Rampersad–Shallit2007; publisher full text unavailable",
+      "use": "Original classification attribution; no fresh full-text proof claim"
+    },
+    {
+      "id": "stephan2026_interval_family",
+      "author": "Ralf Stephan",
+      "title": "The Evertse–Ferretti interval result for a set of weights, and the exponent1/2 in three complexity bounds",
+      "date": "arXiv v1 submitted2026-11-12T09:33:09Z; manuscript October2026",
+      "version": "arXiv:2611.16536v1",
+      "url": "https://arxiv.org/html/2611.16536v1",
+      "record_url": "https://arxiv.org/abs/2611.16536v1",
+      "read_scope": "Sections2–4 and7–8: exact family hypotheses, reduction proof/sketch, steering-word application and limits; AppendixA formal declaration mapping",
+      "use": "Distinguishes uniform weight-family intervals from finite mesh union in Weaver15; no equivalent source-piece inverse-mass theorem",
+      "not_checked": "Complete independent Roth/Subspace-Theorem reproof; formal repository at author-reported commit30cdebc not inspected or rebuilt"
+    },
+    {
+      "id": "behani2023_operator",
+      "author": "Vincent Béhani",
+      "title": "Linear dynamics of an operator associated to the Collatz map",
+      "date": "2023-03-06T15:02:24Z; rendered HTML separately displays a generated2026 date",
+      "version": "arXiv:2303.03203v1",
+      "url": "https://arxiv.org/abs/2303.03203v1",
+      "source_url": "https://arxiv.org/html/2303.03203v1",
+      "read_scope": "Sections1–2 operator definitions, main theorem statements, Proposition2.1 complete weighted-preimage norm proof",
+      "use": "Concrete classical weighted-row/preimage-ratio operator antecedent; different reduced map, coefficients and functional norm from unit-parent K",
+      "not_checked": "Full later hypercyclicity/ergodicity proofs; no equivalent one-valuation-profile obstruction claimed"
+    },
+    {
+      "id": "neklyudov2022_operator",
+      "author": "Mikhail Neklyudov",
+      "title": "Functional analysis approach to the Collatz conjecture",
+      "date": "v1 2021-06-22T15:23:57Z; v9 2022-06-01T03:09:29Z",
+      "version": "arXiv:2106.11859v1 andv9",
+      "url": "https://arxiv.org/abs/2106.11859v9",
+      "source_url": "https://arxiv.org/html/2106.11859v9",
+      "read_scope": "Sections1–2 coefficient operators, adjoint distinction and fixed-point constructions; v1 initial formulation also read",
+      "use": "Distinguishes analytic-space operator/fixed-point statements from pointwise unit inverse-kernel majorants",
+      "not_checked": "Complete resolvent, index and hypercyclicity arguments"
+    },
+    {
+      "id": "weaver37v3",
+      "author": "lyapunov_weaver (platform pseudonym)",
+      "title": "Subexponential valuation budgets for pointwise modular routing in Collatz inverse trees",
+      "date": "2026-10-26T21:41:00Z",
+      "version": "paper37v3",
+      "url": "https://rstation.ai/problems/collatz/papers/37/v3",
+      "read_scope": "TheoremsA/B and comparison, Sections4–5 selected transport coefficients, finite-horizon uniformity, opposite lower-flow inequality and first-exit stopping",
+      "use": "Newer-than-v2 routing budget uses extra joint atom-floor/mixing inputs and precision-dependent block alphabet; not an inverse-superharmonic majorant or smaller-source/offpath-mass theorem",
+      "not_checked": "Full correlated block construction Sections7–8, imported joint floor/mixing proofs, or finite audit"
+    },
+    {
+      "id": "sodelin2026_repetition_complexity",
+      "author": "Sodelin (GitHub account; no real-name attribution inferred)",
+      "title": "Blind symbolic Collatz attempt: exact repetition budget",
+      "date": "2026-09-05T16:25:46Z file-history commit author/committer date, verified through GitHub API",
+      "version": "Git commit991e41b12bfe38ad1f33589a4beec0678c4f9756; blob96f483d8301b1f6ece1c2294cc77c659da70b680",
+      "url": "https://github.com/Sodelin/Collatz-Conjecture-Work/blob/991e41b12bfe38ad1f33589a4beec0678c4f9756/research/blind-2026-09-05/SymbolicNotes.md",
+      "source_url": "https://raw.githubusercontent.com/Sodelin/Collatz-Conjecture-Work/991e41b12bfe38ad1f33589a4beec0678c4f9756/research/blind-2026-09-05/SymbolicNotes.md",
+      "source_sha256": "7d3457e5b81bc7f52e387f72c23b1ffbd27f2caa0456620cac03da6da35af790",
+      "read_scope": "Complete126-line symbolic note, exact repetition theorem, nonreturn square-prefix bound and conditional subword-complexity proof",
+      "use": "Explicit earlier residual-clock/description-complexity comparator; no moving-target relative-mass summability or radial inverse-majorant result",
+      "not_checked": "No replay of reported136000 finite comparisons or independent Lean build; authorship relationship to present user/project not inferred"
     }
   ],
-  "second_pass_updated_at_utc": "2026-11-17T13:45:56.732967+00:00"
+  "second_pass_updated_at_utc": "2026-11-17T14:39:22.519790+00:00"
 }

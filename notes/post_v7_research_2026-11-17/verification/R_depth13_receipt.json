@@ -1,0 +1,27 @@
+{
+  "arithmetic": "exact Python integers and fractions.Fraction",
+  "distinct_word_constant_upper": "6",
+  "entropy_integer_comparison": {
+    "left": "149^2980",
+    "left_bit_length": 21514,
+    "right": "2^2831*94^1880*55^1100",
+    "right_bit_length": 21514,
+    "strict_less": true
+  },
+  "growing_piece_coefficient": "3/8",
+  "inverse_depth_denominator": 13,
+  "inverse_row_majorant": "59978/38325",
+  "optimality_claim": false,
+  "packing_beta": "19/20",
+  "packing_source": "Valbuena pinned public source, ct-packing",
+  "radial_sharpening": {
+    "B": "1069057/688128",
+    "c": "195/16384",
+    "polynomial_at_1.56498": "-31229039/35840000000000"
+  },
+  "rho": "59/57",
+  "scope": "finite coefficients only; general theorems separately proved on paper",
+  "source_bit_entropy_margin": "1/896",
+  "status": "passed",
+  "theta": "94/149"
+}

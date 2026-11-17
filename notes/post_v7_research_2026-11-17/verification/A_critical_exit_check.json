@@ -1,0 +1,174 @@
+{
+  "merger_cases": [
+    {
+      "alternative_constant": 2729,
+      "b": "66319",
+      "endpoint": "3935",
+      "gate": "G3",
+      "min_prefix_gain": "81/2048",
+      "minimal_12_preload": 28,
+      "observed_constant": 2243,
+      "total_exponent": 12
+    },
+    {
+      "alternative_constant": 1729,
+      "b": "24967",
+      "endpoint": "2963",
+      "gate": "G4",
+      "min_prefix_gain": "81/1024",
+      "minimal_12_preload": 22,
+      "observed_constant": 1243,
+      "total_exponent": 11
+    }
+  ],
+  "negative_cases": [
+    {
+      "b": "40722652879",
+      "b_mod_3": 1,
+      "companion_states": [
+        "40722652877",
+        "15270994829",
+        "5726623061",
+        "1"
+      ],
+      "companion_word": [
+        3,
+        3,
+        34
+      ],
+      "existing_Lean_TowerParameter_v_guard": true,
+      "kind": 3,
+      "observed_endpoint": "33354363399333137",
+      "observed_length": 37,
+      "original_companion_is_unit": true,
+      "terminal_exponent_t": 34,
+      "tower_q": 9,
+      "tower_v": 1,
+      "tower_value": "9380914706062445"
+    },
+    {
+      "b": "10675199116730063",
+      "b_mod_3": 2,
+      "companion_states": [
+        "10675199116730061",
+        "4003199668773773",
+        "1501199875790165",
+        "1"
+      ],
+      "companion_word": [
+        3,
+        3,
+        52
+      ],
+      "existing_Lean_TowerParameter_v_guard": false,
+      "kind": 3,
+      "observed_endpoint": "12922163778453346597864481",
+      "observed_length": 55,
+      "original_companion_is_unit": false,
+      "terminal_exponent_t": 52,
+      "tower_q": 27,
+      "tower_v": 0,
+      "tower_value": "7268717125380007461298771"
+    },
+    {
+      "b": "13215256413944072972761907124532362373914319",
+      "b_mod_3": 1,
+      "companion_states": [
+        "13215256413944072972761907124532362373914317",
+        "4955721155229027364785715171699635890217869",
+        "1858395433210885261794643189387363458831701",
+        "1"
+      ],
+      "companion_word": [
+        3,
+        3,
+        142
+      ],
+      "existing_Lean_TowerParameter_v_guard": true,
+      "kind": 3,
+      "observed_endpoint": "112784174679203466826612035498154745979720500042591974947472764914417",
+      "observed_length": 145,
+      "original_companion_is_unit": true,
+      "terminal_exponent_t": 142,
+      "tower_q": 9,
+      "tower_v": 3,
+      "tower_value": "7930137282131493761246158745964005576699097659244748238494178783045"
+    },
+    {
+      "b": "77671",
+      "b_mod_3": 1,
+      "companion_states": [
+        "77669",
+        "14563",
+        "21845",
+        "1"
+      ],
+      "companion_word": [
+        4,
+        1,
+        16
+      ],
+      "existing_Lean_TowerParameter_v_guard": false,
+      "kind": 4,
+      "observed_endpoint": "86093441",
+      "observed_length": 19,
+      "original_companion_is_unit": true,
+      "terminal_exponent_t": 16,
+      "tower_q": 9,
+      "tower_v": 0,
+      "tower_value": "48427561"
+    },
+    {
+      "b": "5337599558365031",
+      "b_mod_3": 2,
+      "companion_states": [
+        "5337599558365029",
+        "1000799917193443",
+        "1501199875790165",
+        "1"
+      ],
+      "companion_word": [
+        4,
+        1,
+        52
+      ],
+      "existing_Lean_TowerParameter_v_guard": false,
+      "kind": 4,
+      "observed_endpoint": "12922163778453346597864481",
+      "observed_length": 55,
+      "original_companion_is_unit": false,
+      "terminal_exponent_t": 52,
+      "tower_q": 27,
+      "tower_v": 0,
+      "tower_value": "7268717125380007461298771"
+    },
+    {
+      "b": "1399219698628043026279",
+      "b_mod_3": 1,
+      "companion_states": [
+        "1399219698628043026277",
+        "262353693492758067427",
+        "393530540239137101141",
+        "1"
+      ],
+      "companion_word": [
+        4,
+        1,
+        70
+      ],
+      "existing_Lean_TowerParameter_v_guard": true,
+      "kind": 4,
+      "observed_endpoint": "5006311009986483202631143972171697",
+      "observed_length": 73,
+      "original_companion_is_unit": true,
+      "terminal_exponent_t": 70,
+      "tower_q": 9,
+      "tower_v": 2,
+      "tower_value": "704012485779349200370004621086645"
+    }
+  ],
+  "raw_odd_cylinder_measure": "1/1152",
+  "scope": "Six finite negative-family witnesses, two guarded gates and exact tower landings; not a universal proof.",
+  "status": "passed",
+  "witness_sha256": "fa1eca68a1fb540180b3b927d1b3b852cc69f3b534e1ef60f1efc9db5f81ea80"
+}

@@ -146,11 +146,11 @@ refute every averaged assertion in Zeng's manuscript.
 One can also state a simple bound on the coordinator's optimization
 without numerical searches. Suppose `0<m<=h(n)<=M` on positive odd
 units and the true inverse operator satisfies `Kh<=q h` everywhere.
-For each length `L`, choose `n=2*3^(L+1)*m−1`, with integer `m>=1`.
+For each length `L`, choose `n=2*3^(L+1)*a−1`, with integer `a>=1`.
 The `L` consecutive inverse exponent-one edges are positive odd units,
 since
 
-`I_1^r(n)=2^(r+1)*3^(L+1−r)*m−1` for `0<=r<=L`.
+`I_1^r(n)=2^(r+1)*3^(L+1−r)*a−1` for `0<=r<=L`.
 
 Their one contribution gives
 `(3/2)^L m <= K^L h(n) <= q^L M`. Letting `L` grow forces `q>=3/2`.

@@ -29,6 +29,8 @@ def main() -> int:
     parser.add_argument("receipt_dir", type=Path)
     parser.add_argument("--total-seconds", type=int, default=7200)
     parser.add_argument("--module-seconds", type=int, default=600)
+    parser.add_argument("--resume", action="store_true",
+                        help="Verify and skip the recorded successful prefix; no unchecked object reuse")
     args = parser.parse_args()
     checkout = args.checkout.resolve()
     receipts = args.receipt_dir.resolve()
@@ -98,12 +100,48 @@ def main() -> int:
     }
     receipt_path = receipts / "receipt.json"
 
+    if args.resume:
+        previous = json.loads(receipt_path.read_text())
+        if (previous.get("commit"), previous.get("mathlib_commit"), previous.get("lean")) != (
+            commit, actual_mathlib, version
+        ):
+            raise SystemExit("Resume pins/checker version do not match previous receipt")
+        accepted = previous.get("modules", [])
+        if len(accepted) > len(order):
+            raise SystemExit("Resume receipt is longer than target closure")
+        for index, item in enumerate(accepted):
+            module = order[index]
+            output = checkout / ".lake/build/lib/lean" / Path(*module.split(".")).with_suffix(".olean")
+            log = receipts / (module + ".log")
+            if (item.get("module") != module or item.get("returncode") != 0
+                    or digest(modules[module]) != item.get("source_sha256")
+                    or digest(output) != item.get("olean_sha256")
+                    or digest(log) != item.get("log_sha256")):
+                raise SystemExit(f"Resume accepted-prefix validation failed at {module}")
+        stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+        snapshot = receipts / ("receipt_before_resume_" + stamp + ".json")
+        snapshot.write_bytes(receipt_path.read_bytes())
+        receipt = previous
+        receipt.setdefault("resume_segments", []).append({
+            "started_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
+            "previous_receipt": str(snapshot),
+            "previous_receipt_sha256": digest(snapshot),
+            "verified_successful_prefix_length": len(accepted),
+            "total_seconds_for_new_segment": args.total_seconds,
+            "checker_binary_sha256": digest(Path(lean)),
+        })
+        receipt["complete"] = False
+        receipt.pop("stop_reason", None)
+        receipt.pop("stopped_at_utc", None)
+
     def save() -> None:
         receipt["elapsed_seconds"] = round(time.monotonic() - start, 3)
         receipt_path.write_text(json.dumps(receipt, indent=2) + "\n")
 
     save()
     for index, module in enumerate(order, 1):
+        if index <= len(receipt["modules"]):
+            continue
         source = modules[module]
         module_path = Path(*module.split("."))
         output = checkout / ".lake/build/lib/lean" / module_path.with_suffix(".olean")

@@ -1,0 +1,167 @@
+{
+  "status": "redirected_verified_cache_same_driver",
+  "started_at_utc": "20261117T142009Z",
+  "staged_at_utc": "2026-11-17T14:20:28.314790+00:00",
+  "physical_internal_root": "/private/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache",
+  "work_exposure_symlink": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_dependency_cache_ssd",
+  "initial_internal_free_bytes": 53228867584,
+  "staged_bytes": 2699663566,
+  "elapsed_stage_seconds": 18.871,
+  "packages": [
+    {
+      "package": "LeanSearchClient",
+      "source": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+      "files": 44,
+      "bytes": 3769787,
+      "symlinks": [],
+      "destination": "/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/LeanSearchClient",
+      "tree_sha256": "36ceb7c63e0398a14c14ce72e93c2d6025496632800c32d20a2c0466232beed9",
+      "verified": true,
+      "recoverable_external_backup": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/LeanSearchClient/.lake/build/lib/lean.C_external_original_20261117",
+      "active_path_resolves_to": "/private/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/LeanSearchClient"
+    },
+    {
+      "package": "Qq",
+      "source": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/Qq/.lake/build/lib/lean",
+      "files": 154,
+      "bytes": 15991363,
+      "symlinks": [],
+      "destination": "/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/Qq",
+      "tree_sha256": "2dcca33247fa18d5460ad6dd26b6d9538ecbb382e977378304eafbbc36319d5a",
+      "verified": true,
+      "recoverable_external_backup": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/Qq/.lake/build/lib/lean.C_external_original_20261117",
+      "active_path_resolves_to": "/private/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/Qq"
+    },
+    {
+      "package": "aesop",
+      "source": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/aesop/.lake/build/lib/lean",
+      "files": 1485,
+      "bytes": 99269136,
+      "symlinks": [],
+      "destination": "/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/aesop",
+      "tree_sha256": "9d26dcc88fe9001ebc1addea1115b232dff34b1508c01ea2f1dd27d2a5cc30db",
+      "verified": true,
+      "recoverable_external_backup": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/aesop/.lake/build/lib/lean.C_external_original_20261117",
+      "active_path_resolves_to": "/private/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/aesop"
+    },
+    {
+      "package": "batteries",
+      "source": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/batteries/.lake/build/lib/lean",
+      "files": 858,
+      "bytes": 62039775,
+      "symlinks": [],
+      "destination": "/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/batteries",
+      "tree_sha256": "c0fc01e63d5ab1c37a33f5f43aae32e5bfcd26e944fd33c903ca8f46097cd2da",
+      "verified": true,
+      "recoverable_external_backup": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/batteries/.lake/build/lib/lean.C_external_original_20261117",
+      "active_path_resolves_to": "/private/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/batteries"
+    },
+    {
+      "package": "importGraph",
+      "source": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/importGraph/.lake/build/lib/lean",
+      "files": 110,
+      "bytes": 4080372,
+      "symlinks": [],
+      "destination": "/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/importGraph",
+      "tree_sha256": "69f9d3efbb052e55c0b96fd4819f1cb0a55a50e93f44ca23e1cfa1b9220eaf1c",
+      "verified": true,
+      "recoverable_external_backup": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/importGraph/.lake/build/lib/lean.C_external_original_20261117",
+      "active_path_resolves_to": "/private/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/importGraph"
+    },
+    {
+      "package": "mathlib",
+      "source": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/mathlib/.lake/build/lib/lean",
+      "files": 34405,
+      "bytes": 2490799579,
+      "symlinks": [],
+      "destination": "/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/mathlib",
+      "tree_sha256": "a72dbff2b09e76951c396af54b5758e2dbf6d7c22916974e2a5c5ce196756434",
+      "verified": true,
+      "recoverable_external_backup": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/mathlib/.lake/build/lib/lean.C_external_original_20261117",
+      "active_path_resolves_to": "/private/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/mathlib"
+    },
+    {
+      "package": "plausible",
+      "source": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/plausible/.lake/build/lib/lean",
+      "files": 143,
+      "bytes": 9736111,
+      "symlinks": [],
+      "destination": "/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/plausible",
+      "tree_sha256": "6a6d7925b14077778ee9961febe3baee05283e0308f8f659e16ee07643a28e25",
+      "verified": true,
+      "recoverable_external_backup": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/plausible/.lake/build/lib/lean.C_external_original_20261117",
+      "active_path_resolves_to": "/private/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/plausible"
+    },
+    {
+      "package": "proofwidgets",
+      "source": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/proofwidgets/.lake/build/lib/lean",
+      "files": 132,
+      "bytes": 13977443,
+      "symlinks": [],
+      "destination": "/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/proofwidgets",
+      "tree_sha256": "4f516d522fcc1056d4d68e38a9569f384a638d44998a6336fc17293468f7422f",
+      "verified": true,
+      "recoverable_external_backup": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/packages/proofwidgets/.lake/build/lib/lean.C_external_original_20261117",
+      "active_path_resolves_to": "/private/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/proofwidgets"
+    }
+  ],
+  "per_file_manifest": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_internal_cache_file_manifest.json",
+  "per_file_manifest_sha256": "0b51d6e92f47b2e6b09ccca4f8b031a21e68a7a5151dbb76f2d0eaae8f3fedc1",
+  "external_checkout_manifest_sha256": "782395d4819d2890a5f0d95bd532017d7903d575beca4b21763fb4fa274daf84",
+  "external_toolchain_sha256": "ce4c4e3d87434b9663f46de25ce34b48a0cf0d392e0a320a0787b4674a2d7b61",
+  "canonical_toolchain_or_binary_changed": false,
+  "same_driver_pid": 9509,
+  "redirected": true,
+  "driver_paused_at_utc": "2026-11-17T14:21:08.468327+00:00",
+  "current_children_at_pause": [
+    {
+      "pid": 13012,
+      "stat": "S",
+      "command": "/Volumes/AFUOCO/MAC/Applicazioni/elan/toolchains/leanprover--lean4---v4.30.0-rc2/bin/lean --threads=1 --tstack=65536 -M3072 -DElab.async=false -DautoImplicit=true -DrelaxedAutoImplicit=true -Dbackward.isDefEq.respectTransparency=false -o /Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/build/lib/lean/Erdos1135/Tao/Syracuse/CylinderMass.olean -i /Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/work/post_v7_research_2026-11-17/C_external_atoms/.lake/build/lib/lean/Erdos1135/Tao/Syracuse/CylinderMass.ilean Erdos1135/Tao/Syracuse/CylinderMass.lean"
+    }
+  ],
+  "completed_modules_before_redirect": 48,
+  "last_recorded_module_before_redirect": "Erdos1135.Tao.Syracuse.ValuationCylinderResidue",
+  "swap_started_at_utc": "2026-11-17T14:21:36.853448+00:00",
+  "swap_finished_at_utc": "2026-11-17T14:21:36.858580+00:00",
+  "driver_resumed_at_utc": "2026-11-17T14:21:36.859427+00:00",
+  "post_redirect_new_module_timings": [
+    {
+      "index": 50,
+      "module": "Erdos1135.Tao.Syracuse.ValuationDistribution",
+      "elapsed_seconds": 67.863,
+      "returncode": 0
+    },
+    {
+      "index": 51,
+      "module": "Erdos1135.Tao.Syracuse.Syrac",
+      "elapsed_seconds": 64.87,
+      "returncode": 0
+    },
+    {
+      "index": 52,
+      "module": "Erdos1135.Tao.Fourier.Basic",
+      "elapsed_seconds": 53.597,
+      "returncode": 0
+    },
+    {
+      "index": 53,
+      "module": "Erdos1135.Tao.Fourier.TV",
+      "elapsed_seconds": 50.166,
+      "returncode": 0
+    },
+    {
+      "index": 54,
+      "module": "Erdos1135.Tao.Fourier.DecayStatement",
+      "elapsed_seconds": 48.334,
+      "returncode": 0
+    },
+    {
+      "index": 55,
+      "module": "Erdos1135.Tao.Probability.Pascal",
+      "elapsed_seconds": 36.502,
+      "returncode": 0
+    }
+  ],
+  "performance_conclusion": "First two new modules were67.863/64.87s; next three53.597/50.166/48.334s. This does not establish a large dependency-cache-only speedup. No parallelism increase."
+}

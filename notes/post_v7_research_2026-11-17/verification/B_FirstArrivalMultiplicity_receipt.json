@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "command": "lake env lean ../notes/post_v7_research_2026-11-17/verification/B_FirstArrivalMultiplicity.lean",
+  "working_directory": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/lean",
+  "exit_code": 0,
+  "completed_at_utc": "2026-11-17T14:02:00.693687+00:00",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "scope": "Complete arbitrary-map deterministic finite-prefix source-multiplicity theorem; structured word counting and mass applications remain paper proofs.",
+  "audited_roots": {
+    "PostV7.FirstArrivalMultiplicity.times_reverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PostV7.FirstArrivalMultiplicity.no_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PostV7.FirstArrivalMultiplicity.card_off_first_arrivals_le_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sha256": {
+    "B_FirstArrivalMultiplicity.lean": "c941c222a92ec496277c7dba3cb3bc6c237eb99e87c4afacbe552442261a54e0",
+    "B_FirstArrivalMultiplicity.log": "1da6df3e2f4261ae93788d74c48d5bb1c8c71bf32de5e983da06c71a7fb7edeb"
+  },
+  "trust_boundary": "Pinned Lean 4.29.1 with reused compiled Mathlib; no independent current-kernel replay or main-library integration.",
+  "attempt_notes": [
+    "Initial extra Mathlib.Tactic.Omega import was unavailable and removed.",
+    "A check importing the complete project FirstArrivalBudget closure was stopped to reduce import load; final successful source uses only Mathlib function/Finset imports and core Omega with the elementary first-arrival argument reproduced locally."
+  ],
+  "warnings": "One unused-variable and two tactic-style linter warnings; no proof errors."
+}

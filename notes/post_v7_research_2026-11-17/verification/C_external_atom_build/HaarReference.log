@@ -1,0 +1,14 @@
+HaarReference.lean:36:29: warning: This simp argument is unused:
+  map_natCast
+
+Hint: Omit it from the simp argument list.
+  simp [cylinder, map_add,̵ ̵m̵a̵p̵_̵n̵a̵t̵C̵a̵s̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+HaarReference.lean:59:33: warning: This simp argument is unused:
+  ENNReal.toReal_natCast
+
+Hint: Omit it from the simp argument list.
+  simp only [ENNReal.toReal_mul, E̵N̵N̵R̵e̵a̵l̵.̵t̵o̵R̵e̵a̵l̵_̵n̵a̵t̵C̵a̵s̵t̵,̵ ̵ENNReal.toReal_one, Nat.cast_pow, Nat.cast_ofNat] at hmass
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -23,11 +23,11 @@ upper bound for every positive index, and also controls index zero since
 The exponent-two witness itself is already local prior work. U15's
 `U15_PHASE_BARRIER_IT.md` uses `x_R=2*3^R-1` and
 `n_R=(3^(R+1)-1)/2`, with even positive `R`. It rejects a particular
-max-plus logarithmic potential. The new statement concerns the full
-bounded positive valuation-only class for a sum operator. It must retain
-both restrictions; it says nothing about weights using more ternary
-digits, unbounded weights, or a different operator. It does not establish
-attainability of `131/84`.
+max-plus logarithmic potential. The initial statement concerns the full
+bounded positive valuation-only class for a sum operator. Its final
+extension below removes the boundedness restriction; it still says
+nothing about weights using more ternary digits or a different operator.
+It does not establish attainability of `131/84`.
 
 ## Primary-source comparisons
 
@@ -58,3 +58,24 @@ The focused searches for bounded inverse weights, one-anchor valuation
 potentials, and their critical constants found no matching class-wide
 barrier in the sources read. This is a candidate project deduction with
 an explicit local antecedent, not an exhaustive priority finding.
+
+## Final positive-profile bootstrap and basin extension
+
+I read the revised final theorem and `B_NONPERIODIC_DOMAIN_WITNESSES_EN.md`.
+The extension passes: with any strictly positive profile, a true exponent-two
+return gives `F_k<=(4q/3)F_0` for every positive index. At depths at least two,
+the exponent-five parent has phase zero and gives
+`F_k>=3F_0/(32q)`; the selected depth-one target has an exponent-one
+phase-zero parent and a stronger bound. Thus positivity and the finite-subsum
+majorant automatically supply the boundedness and uniform floor required
+by the core. No assumption about summability of an initially unbounded real
+`tsum` is silently used.
+
+The explicit witnesses cover every finite ternary unit class in the
+nonperiodic domain, and even in any supplied nonperiodic unit predecessor
+basin. All selected parents stay in that inverse-closed domain. Hence the
+final `131/84` barrier has those narrower-domain versions as stated.
+The modular access mechanism is classical and gives no useful lower mass.
+
+The further height-times-phase theorem has a separate review in
+`C_HEIGHT_WEIGHT_SOURCE_REVIEW_EN.md`; its profile need not be bounded.

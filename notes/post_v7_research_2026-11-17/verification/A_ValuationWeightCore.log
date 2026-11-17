@@ -2,3 +2,6 @@
 'PostV7.ValuationWeightCore.majorant_ge_131_84_of_uniform_bounds' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'PostV7.ValuationWeightCore.majorant_ge_131_84_of_positive_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

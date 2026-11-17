@@ -1,0 +1,15 @@
+'PostV7.PeriodicPieceClock.repeat_constant_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.PeriodicPieceClock.repeat_scaled_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.PeriodicPieceClock.repeat_residual_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.PeriodicPieceClock.residual_ne_zero_of_not_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.PeriodicPieceClock.residual_clock_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.PeriodicPieceClock.residual_ne_zero_of_first_arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PostV7.PeriodicPieceClock.periodic_piece_clock_of_first_arrival' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PostV7.PeriodicPieceClock.periodic_piece_clock_before_first_arrival' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PostV7.PeriodicPieceClock.periodic_piece_exponent_budget_before_first_arrival' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

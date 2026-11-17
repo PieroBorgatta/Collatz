@@ -1,0 +1,71 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "audit_roots": {
+    "PostV7.PeriodicPieceClock.periodic_piece_clock_before_first_arrival": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.PeriodicPieceClock.periodic_piece_clock_of_first_arrival": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.PeriodicPieceClock.periodic_piece_exponent_budget_before_first_arrival": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.PeriodicPieceClock.repeat_constant_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.PeriodicPieceClock.repeat_residual_dvd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.PeriodicPieceClock.repeat_scaled_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.PeriodicPieceClock.residual_clock_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.PeriodicPieceClock.residual_ne_zero_of_first_arrival": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PostV7.PeriodicPieceClock.residual_ne_zero_of_not_return": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "checked_at_utc": "2026-11-17T14:35:26.513933+00:00",
+  "command": "lake env lean --memory=4096 --threads=1 ../notes/post_v7_research_2026-11-17/verification/A_PeriodicPieceClock.lean",
+  "compiler_exit_code": 0,
+  "compiler_memory_limit_MiB": 4096,
+  "compiler_threads": 1,
+  "limitations": [
+    "Pinned Lean 4.29.1 with reused local Mathlib artifacts; no independent/current-checker replay.",
+    "Outside canonical main-library files; no aggregate build claimed.",
+    "Structured description counting, shallow/deep mass split and arithmetic source multiplicity application remain separate paper proofs."
+  ],
+  "log_sha256": "4c27363fbfb64df53256396c69448b459252dbd7589ef79dc11fcd0b73b43de0",
+  "mathlib_revision": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "scope": "Nine standalone semantic periodic-piece declarations: repeated actual words, signed residual identity/divisibility, zero-residual cycle exclusion from first arrival, height and natural-log clocks, including a global first-arrival window.",
+  "source_sha256": "89921bce784d40e12a3ee398224ce7043671958a8d57c022f048971f6fe44148",
+  "status": "passed",
+  "toolchain": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)",
+  "working_directory": "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/lean"
+}

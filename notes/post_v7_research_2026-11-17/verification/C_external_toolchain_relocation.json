@@ -1,0 +1,59 @@
+{
+  "status": "staged_and_all_file_hashes_verified",
+  "staged_at_utc": "2026-11-17T14:27:12.156051+00:00",
+  "source": "/Volumes/AFUOCO/MAC/Applicazioni/elan/toolchains/leanprover--lean4---v4.30.0-rc2",
+  "physical_internal_copy": "/private/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/toolchain-4.30.0-rc2",
+  "initial_internal_free_bytes": 50335805440,
+  "staged_bytes": 2635061737,
+  "files_and_links": 13881,
+  "elapsed_seconds": 11.164,
+  "per_file_manifest": "work/post_v7_research_2026-11-17/C_internal_toolchain_file_manifest.json",
+  "per_file_manifest_sha256": "38dd960f69f797a6638da5a92789e11c05f68522ca5423d33080da60437f1069",
+  "source_toolchain_unchanged": true,
+  "activated": false,
+  "driver_paused_for_isolated_timing_at_utc": "2026-11-17T14:27:54.042473+00:00",
+  "isolated_timing_boundary_at_utc": "2026-11-17T14:29:28.489244+00:00",
+  "boundary_child_states": [
+    [
+      "13884",
+      "9509",
+      "Z",
+      "<defunct>"
+    ]
+  ],
+  "isolated_import_timings": [
+    {
+      "label": "original_external",
+      "command": [
+        "/Volumes/AFUOCO/MAC/Applicazioni/elan/toolchains/leanprover--lean4---v4.30.0-rc2/bin/lean",
+        "--threads=1",
+        "--tstack=65536",
+        "-M3072",
+        "-DElab.async=false",
+        "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/notes/post_v7_research_2026-11-17/verification/C_LeanImportTiming.lean"
+      ],
+      "elapsed_seconds": 91.462,
+      "returncode": 0,
+      "log_sha256": "1a25c8bda2350458f8ed5aa777730e6eff3ebe7ed406bea073fa56f82fc8bc10",
+      "lean_binary_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997"
+    },
+    {
+      "label": "verified_internal_copy",
+      "command": [
+        "/private/tmp/collatz-post-v7-atoms-20261117T142009Z-compiled-cache/toolchain-4.30.0-rc2/bin/lean",
+        "--threads=1",
+        "--tstack=65536",
+        "-M3072",
+        "-DElab.async=false",
+        "/Volumes/AFUOCO/SVILUPPO/TEORIE/Collatz/notes/post_v7_research_2026-11-17/verification/C_LeanImportTiming.lean"
+      ],
+      "elapsed_seconds": 47.283,
+      "returncode": 0,
+      "log_sha256": "1a25c8bda2350458f8ed5aa777730e6eff3ebe7ed406bea073fa56f82fc8bc10",
+      "lean_binary_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997"
+    }
+  ],
+  "timing_finished_at_utc": "2026-11-17T14:31:55.629465+00:00",
+  "decision": "Original driver resumed unchanged: isolated import improved, but actual post-cache module rate and remaining closure imply no session-deadline completion; no resume-segment engineering.",
+  "original_driver_resumed_at_utc": "2026-11-17T14:32:45.361450+00:00"
+}

@@ -208,3 +208,16 @@ fixed affine pair identities thus has no state bound uniform in word length.
 
 A register storing `r` compactly is allowed by a different model; this
 corollary is not a lower bound against all computational representations.
+
+## Dependence on the original source
+
+The counterfamilies vary the original source `b` with the parameter. They
+refute the stated bounds with universal constants independent of `b`, and
+the finite fixed affine menu across all the constructed source families.
+They do not refute a bound with an arbitrary source-dependent initial
+allowance, a potential including `log(b)`, or a statement of the form
+`O_b(log(j))` along one fixed original source. No one fixed `b` is shown
+to violate all such allowances. Likewise a menu chosen separately for each
+fixed `b` is outside the finite universal-menu statement. The example
+isolates a missing finite-prefix implication; it does not prove that
+global amortization with an initial source budget is impossible.

@@ -23,3 +23,29 @@ A separate shallow-catalogue theorem combines exact unit inverse rows, the stand
 Literature reading identified classical paired-word and cylinder mechanisms, no matching exact shallow-catalogue interface in consulted sources, and a stronger external reciprocal-constant manuscript whose full proof and finite record inputs remain unverified. The atom-floor proof received a limited primary-text/static-signature audit; its external status is unchanged.
 
 A proposed valuation-only weight h_d=2^min(v3(n+1),d) was refuted on paper by a single genuine exponent-two parent. The exploratory LP used exact rows and floating proposed weights only; it is secondary and was stopped rather than optimized indefinitely.
+
+## 14:00 UTC: architectural obstruction strengthened
+
+Checkpoint commit 1cddd70 saves the first reviewed proof package. The subsequent structured-corridor theorem excludes nonsummable relative mass from any fixed finite periodic dictionary with a fixed piece count, arbitrary singleton exponents, and arbitrary total depth. Its source-band counting proof needs no S-unit theorem or external density input. A reviewed extension excludes source-dependent piece budgets up to sqrt(log2(v))/3 with the attributed depth14 packing input. Exact finite first-arrival guards give multiplicity at most two per physical source even if the displayed finite path may enter a cycle. The infinite injective case has multiplicity one.
+
+This does not exclude every finite certificate or prove that its total cannot exceed the separate alpha-dependent budget; those constants have not been compared. It rules out a strategy requiring unbounded or nonsummable total Gamma with the fixed stated complexity cap.
+
+The local discounted occupation extension and its three selected transitive-axiom roots pass under pinned Lean4.29.1. Two additional real-sequence declarations check the infimum/supremum core of the131/84 valuation-weight obstruction. The operator and catalogue bridges remain paper proofs.
+
+## 14:35 UTC: consolidation and the external resource boundary
+
+The coherent English synthesis received complete semantic and attribution reviews from the adversarial and literature agents. It now explicitly includes time zero among forbidden earlier target hits, limits the DFA consequence to its stated model, and distinguishes project Lean4.29.1 from the separate external4.30.0-rc2 target.
+
+A third real-sequence Lean wrapper derives the necessary uniform bounds from positivity and true-edge premises. The height-times-one-phase no-go theorem has been checked on paper, including separate fixed-root limits before chain length grows and finite parent subsums at the critical height exponent.
+
+The targeted external323-module atom-floor closure is too slow to complete within the session or its original bounded runtime. Byte-identical cache/toolchain storage experiments were recorded, with no proof-source, pin, global toolchain or checker changes; even the faster isolated import timing does not make completion feasible. The coordinator directed stopping at a clean module boundary and preserving exact partial receipts. This is an incomplete formal replay, not a verified external atom floor. Primary-text checks remain separately scoped.
+
+The coordinator is investigating a sharper radial-profile quadratic using selected phase-one contributions previously bounded only by the global infimum. This strengthening is not yet accepted or incorporated as a theorem.
+
+## 14:43 UTC: sharper rows and the coding formulation
+
+All three agents checked the stronger valuation-row quadratic. Its positive root is approximately1.56498055274852, and three new standalone Lean roots check the normalized sequence implication and the exact rational corollary q>1.56498. The arithmetic/CRT/operator bridge remains paper. The semantic repeated-word clock also passed nine selected-root audits, including a genuine window before a global first arrival; it assumes no expansive gain.
+
+The complete rational upper profile, combined with tighter exact entropy witnesses in the already-attributed packing argument, yields shallowdepth13. The growing periodic-piece coefficient therefore improves to3/8, with exact entropy margin1/896. This is a new application/quantitative threshold, not a new packing exponent.
+
+A further candidate uses unconditional prefix-free binary descriptions to bound deep word-source incidences by Kraft's inequality, potentially without first-arrival or off-parent guards on coded bands. It is still being developed and reviewed. The external atom-floor target remains incomplete at57/323 accepted modules; no formal target acceptance is claimed.
