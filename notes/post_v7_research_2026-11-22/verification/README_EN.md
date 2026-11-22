@@ -58,7 +58,13 @@ If the previous session's objects are absent, use its
    `StreamPrefixCount`, `StreamDeepMass`, `ActualStreamPieces`,
    `TernaryPowerLift`, `ProgrammedArrival`, `IntegerProfileComparison`.
 
-The separate exit receipts are in [the exits verification directory](../exits/verification/).
+The separate receipts cover 12 exit roots in three modules and
+nine adversarial arithmetic roots in four modules. Together
+with the main lane this gives 50 selected declarations in
+21 standalone modules.
+[Exit receipts](../exits/verification/) ·
+[Adversarial receipt](../adversarial/verification/LEAN_RECEIPT.json)
+
 The previous external atom replay stopped at 57 of 323 modules.
 This session's standalone module acceptance has no dependency
 on an external proof replay.
@@ -69,6 +75,7 @@ on an external proof replay.
 python3 -B check_prefix_arithmetic.py
 python3 -B check_programmed_branching.py
 python3 -B check_krasikov_antichains.py
+python3 -B check_critical_log_floor.py
 python3 -B ../adversarial/verification/check_krasikov_certificate.py \
   ../adversarial/verification/krasikov_k11_weights.txt.gz
 ```
@@ -82,3 +89,11 @@ certificate. The integer comparison is checked by the named
 Lean module. The arithmetic subtree inequalities and their
 connection to these inputs are proved in the
 [antichain note](../KRASIKOV_ANTICHAIN_EN.md).
+
+The critical-floor checker independently verifies the
+27 reflected Lyapunov rows, eight finite profiles, 2,187
+reflected depth-eight representatives and the rational tilt
+comparison. The separate [paper proof](../adversarial/CRITICAL_LOG_FLOOR_EN.md)
+uses these finite inputs. Further exact replays cover
+[level 14](../literature/EXACT_KL_CERTIFICATES_EN.md) and
+[physical first-exit flow](../KRASIKOV_EXIT_CUT_EN.md).

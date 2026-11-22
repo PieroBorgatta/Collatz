@@ -9,7 +9,9 @@ odd unit sources, for some `c_y>0`, forming an inverse antichain.
 Each source first reaches `y` through an odd parent other than `p`,
 all its ordinary states before arrival are at most `X`, and the full
 first `floor(log2 v)` departure bits at the source `v` belong to the
-actual arrival and avoid its mask. The conditional lower constant
+actual arrival and avoid its mask. Its ordinary first-arrival time
+can also be required to be `c_0 ln X+o(ln X)` uniformly across the
+chosen family, with `c_0=3/ln(4/3)`. The conditional lower constant
 can depend on the target, the chosen entrance and the fixed
 parameters. The mask influences the onset.
 
@@ -145,6 +147,79 @@ Its guaranteed constant can deteriorate with `y`. This yields
 no divergent relative allocation along a supplied orbit.
 [Published first-arrival correction bound](https://doi.org/10.5281/zenodo.24284425)
 
+For the asserted near-optimal ordinary clock, the fixed-target
+density `d_a` remains valid for every fixed positive `epsilon`
+with the same lower constant. Choose a decreasing sequence
+`epsilon_T` tending to zero sufficiently slowly, using the
+onset at each fixed `epsilon` before moving to the next. The
+same counts and height estimates remain valid. Equations (6.32)
+and (6.33) identify the polylogarithmic witness as the direct
+first passage to its own threshold `2^q_f`, which tends to
+infinity. Eventually this threshold is at least the fixed odd
+target `a`. Any visit to `a` in the ordinary map is a visit in
+the shortcut map as well, so it cannot strictly precede that
+witness. The lower time bound is consequently
+`c_0 ln v-O(sqrt(ln v lnln v))`, and the upper one is
+`(c_0+epsilon_T) ln v`. The normalizations and the final
+off-parent step change the time only by a bounded amount.
+Every retained start has height between `bT` and `RT`, so
+this gives the claimed clock with `ln X` up to bounded offsets.
+[Shaik, fixed-target density Theorem I.2](https://doi.org/10.5281/zenodo.22871622)
+[Shaik, polylogarithmic Proposition 6.4](https://shaikidris.github.io/polylog/paper/)
+
+## A sharper clock and density dependence with Leen's limit law
+
+Leen's every-target corollary, in its ordinary-clock form,
+gives a Gaussian window for the fixed target `a`. If `d(a)>0`
+is its ordinary basin density, the count of odd sources at
+most `T` arriving within one normalized standard deviation
+of `c_0 ln v` is asymptotic to
+`(d(a)/2)(Phi(1)-Phi(-1))T`. Indeed, odd `a` satisfies
+`tau_a(2v)=1+tau_a(v)` for ordinary hitting times. The
+normalization changes the threshold by `O(1)` on the even
+lifts. The continuity of `Phi` shows that the even part
+gives exactly half of each limiting cutoff probability.
+Taking the difference between normalized cutoffs `-1,1`
+gives the stated window. The fixed-target density results
+above ensure the required positivity for a unit `a`.
+[Leen, *Brownian motion in Collatz orbits*, Corollary Every target and Remark The ordinary clock](https://doi.org/10.5281/zenodo.23252395)
+
+Select this odd basin subset instead of the positive-density
+start set in the proof above. Use `b` a sufficiently small
+absolute multiple of `d(a)`, remove sources less than `bT`,
+and choose `R` with `C'/R` sufficiently small compared with
+`d(a)`. There is no need for the two valuation censuses.
+An odd source `s` divisible by three may instead be replaced by
+the odd unit `u=4s+1`. This replacement is injective among
+the nonunit starts and has the same next odd state, since
+`3u+1=4(3s+1)`. In ordinary time it inserts two initial
+even states and then follows the same path. Their heights
+are at most `12T+4` when `s<=T`. A unit source is retained
+unchanged. The combined multiplicity is at most two and all
+sources are at most `5T`. Increase `R` to at least `16`.
+
+The comparison rank has `O(1+ln(1/d(a)))` possible values.
+Indeed the fair-tail exceptional fraction is at most
+`2(8/b)^theta r_theta^J/(1-r_theta)`, and is small
+compared with `d(a)` for a sufficiently large
+`J=O(1+ln(1/d(a)))`. The source replacement delays the
+rank bound by at most two ordinary steps. Taking the
+largest rank and removing the same zero-density masks and
+shallow paths gives antichain cardinality at least a positive
+absolute constant times `d(a) T/(1+ln(1/d(a)))`. Since the
+individual gain is at least `exp(-27)y/(5T)`, the raw mass
+at `y` is bounded below by a positive absolute constant times
+
+`y d(a)/(1+ln(1/d(a)))`.
+
+All these arrivals have ordinary clock `c_0 ln X+O_y(sqrt(ln X))`.
+The near-optimal placement here already comes from Leen's fixed
+target limit. The new use is its combination with the independent
+path height and short comparability control. One exact arrival clock
+also supports order `X/sqrt(ln X)` of the sources, with a constant
+depending on `y`, by choosing a largest clock class. This exact-clock
+subselection loses the corresponding factor in the raw gain bound.
+
 The original Krasikov–Lagarias linear program is a separate
 source of power-growth antichains through the positivity and
 monotonicity transfer. Its auxiliary finite feasibility avoids
@@ -157,3 +232,12 @@ subset. [Krasikov–Lagarias, Theorem 2.2 and Table 2](https://arxiv.org/abs/mat
 A second session reader independently checked Shaik's two input
 interfaces, the placement of the path bounds, the valuation
 censuses, and the final antichain and prefix guards.
+
+The joint terminal-label and ordinary-clock theorem in Leen's full
+Brownian manuscript allows fixed parity exclusions to be charged
+relative to the off-parent density increment. Combined with the
+same height analysis, it gives an absolute linear coefficient
+times the increment and an absolute peak factor. The [off-parent
+density deduction](OFF_PARENT_DENSITY_CATALOGUES_EN.md) records
+that stronger fixed-target result and its common-cutoff application
+to a finite segment.

@@ -168,8 +168,14 @@ shadow. Therefore its homogeneous gain is at least
 This contradicts the positive-cycle gain being less than
 one. Hence the entire actual supplied paths are injective.
 The common endpoint is the first visit, including time zero.
-The last odd parents differ by first counted absorption,
-because the common continuation uses only even departures.
+The last odd parents differ. A shared parent would have
+the same final exponent on both paths, so it would occur at
+aligned shortcut clocks with offset two and equal odd counts.
+If it occurred before the comparison window, determinism
+would give equality at the start of that window, contrary to
+the strict lead \(s>0\). If it occurred in the window, it would
+precede the chosen first counted absorption, since the common
+continuation after absorption uses only even departures.
 The alternative first-arrival clocks are all equal, so no
 alternative source is a proper inverse extension of another.
 

@@ -128,6 +128,43 @@ different last parent and subtracts the omitted clock. For equal
 unrepaired gains, omitting exponent \(e_0\ge2\) gives repaired
 relative gain \(2^{e_0}/3\).
 
+## Other exact returns from the signed test
+
+The specialized signed test also classifies other gap-two returns
+after a run of ones. At any paired boundary \((z,2^A z+1)\) with
+the observed shortcut clock \(A\) ahead and equal odd counts, let
+the observed word be \(1^r(e)\) with \(e\ge2\), ending at \(y\).
+Use \(a,j,q\) from the linked one-run comparison. The signed
+rational residual is \(x=a+3^{-q}\) when \(q\ge0\). At equal
+accumulated shortcut and odd clocks the actual alternate endpoint
+is \(T^{e-1}(x)+y\). Thus it is \(y-2\) exactly when \(x\) first
+enters the integers at a negative power of two \(-2^d\) with
+\(d\ge1\), after \(H\) shortcut steps, and \(e=H+d\).
+For \(q=0\), the starting integer may supply this power immediately.
+For \(q>0\), clearing the initial denominator takes exactly \(q\)
+odd departures. Any subsequent odd departure would exceed the
+required count. To finish at \(-2\) by divisions by two alone
+requires exactly \(d-1\) further ticks. This proves the test,
+including uniqueness of the possible release exponent for each
+fixed \(A,r\) in this comparison. A negative \(q\) fails the
+odd-count condition before the residual test starts.
+[Specialized signed comparison](INHERITED_RELEASE_CLOCK_TEST_EN.md)
+
+For \(A=3,r=4\) the residual is \(-4\) with \(q=0\), so \(e=2\)
+gives a shorter return. The observed \(1^4(2)\) and alternate
+\((21)^2(3)\) have odd length five, total exponents six and nine,
+and affine constants 211 and 421. Directly,
+\(F_{(21)^2(3)}(8z+1)=(243z+83)/64=F_{1^4(2)}(z)-2\).
+The observed gain \(3^5/2^6>3\) makes the alternate endpoint
+positive. This suffix can replace \(W,U\) in all four rows and
+in the paired language argument. The expansive f3 thresholds
+remain sufficient, since the shorter tail also has every
+nonempty prefix gain greater than one. This variant is a paper
+deduction beyond the four kernel-checked rows above. Repeating
+the same finite replay with the shorter two words checked all
+3,768 sequences and their guarded terminal mergers.
+[Shorter-return finite result](../../../work/post_v7_research_2026-11-22/exits/check_short_critical_renewals.json)
+
 ## Scope and precedents
 
 The paired-word affine method is classical. The older project

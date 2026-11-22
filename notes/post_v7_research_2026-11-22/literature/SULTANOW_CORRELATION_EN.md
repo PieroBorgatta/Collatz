@@ -150,3 +150,51 @@ A second session reader independently checked Tao's projection
 and convergence input, the affine support argument, persistence,
 the exact length-two coefficients, the fixed-map limit order
 and the Haar-null conclusion against the pinned draft.
+
+## A partial bound for the specific exact-total close-approach count
+
+The draft also asks for a uniform bound at precision above the word
+depth, for the maps `g_d(x)=2^d x+(2^d-1)/3` with positive even
+`d`. There is a direct finite inequality with an extra factor linear
+in depth. It comes from the [local fixed-total spacing calculation](../TERNARY_DEPTH_AND_FIXED_TOTAL_EN.md).
+
+Let `A,B` be independent words of `k` positive geometric letters
+each, with totals `D_A,D_B` and offsets `beta_A,beta_B`. Define
+`C_A=2^D_A beta_A` and `X_A=2^D_A+3C_A`, and likewise for `B`.
+The integers `X_A` are distinct over all depth-`k` words. Their
+representation has odd coefficients `1,3,...,3^k` with strictly
+decreasing binary exponents, the first being `D_A` and the
+last zero. Recover the exponents from smallest to largest by
+successive binary valuations after subtracting each recovered term.
+
+On `D_A-D_B=d`, the congruence
+`beta_B=g_d(beta_A) mod 3^(k+r)` is precisely
+`X_B=X_A mod 3^(k+r+1)`. To see this, multiply the offset
+condition by `3*2^D_B` and use `D_A=D_B+d`. For any
+fixed pair of totals `T,T-d`, the sets of candidate numerators
+are disjoint because `d≠0`. In one congruence fibre of
+modulus `Q=3^(k+r+1)`, let the two counts be `m_1,m_2`.
+Putting all `m_1+m_2` distinct positive numerators in increasing
+order with spacing at least `Q` gives
+
+`m_1 m_2 <= binom(m_1+m_2,2) <= sum_(X in the fibre) X/Q`.
+
+Every pair at these totals has geometric probability `2^(-2T+d)`.
+After summing fibres and totals, and enlarging each numerator sum
+to all word totals, the two factors are `2^d` and `2^(-d)`
+times `sum_A 4^(-D_A) X_A`. The latter sum is `k+1`.
+Its leading term `2^D_A` sums to one under the squared word
+weight. For the other term, under the independent tilted law
+`g(e)=3*4^(-e)`, the expectation of `C_A/3^k` is `k/3`
+by the suffix change of law. This proves
+
+`3^k P(D_A-D_B=d, beta_B=g_d(beta_A) mod 3^(k+r)) <= (2^d+2^(-d))(k+1)3^(-r-1)`.
+
+The cross-fibre count exploits disjoint numerators and has no
+separate diagonal `1` error. The factor `k+1` prevents this
+bound from giving the draft's desired uniform decay, and the
+argument treats the exact-total difference event. It does not
+bound the full energy of the `g_d` recursion. The missing
+quantitative renewal control remains open. A second session
+reader checked the precision shift, distinct numerators,
+cross-fibre spacing and the two exponential factors.

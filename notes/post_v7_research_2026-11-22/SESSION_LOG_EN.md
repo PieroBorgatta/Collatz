@@ -87,3 +87,48 @@ The new f3/f4 constructions progressed from individual mergers
 to exact renewal blocks preserving the same earlier companion.
 The manuscript survey was refreshed during this phase, including
 Sultanow's author repository revisions.
+
+## Consolidation, from 20:59:07 UTC
+
+The first-exit flow and strict exact row slack supply a logarithmic
+shortcut clock. Both the height/clock proof and the \(109/125\)
+extension at \(y\le X^{1/18}\) passed independent review. The
+independent level-14 coefficient replay retained all 1,594,323
+principal rows. First-exit conservation and capacity were also
+replayed on 988 selected leaves. The count-to-gain guarantee
+still decreases at a fixed target.
+
+The endpoint weight problem was sharpened to an exact
+\(1/(1+\ln(x+1))\) floor at \(q=3/2\). The local checker replays
+the prior 27 reflected Lyapunov rows, eight initial profiles and
+2,187 reflected representatives. A small rational tilt, physical
+one-run growth, and a three-range Green estimate give the upper
+construction. The two-ball chain supplies the converse floor
+condition. The arithmetic replay and paper deduction were
+independently checked by the exit collaborator.
+
+Leen's terminal-label law on each fixed parity cylinder and
+Shaik's quantitative path bounds supply masked, peak-bounded
+catalogues realizing the predecessor-density increment at a
+common cutoff for any finite supplied segment. This was checked
+against the two primary texts and reviewed across research roles.
+The theorem uses their written analytic inputs, and the onset
+can depend on the targets, masks and density increments.
+
+The local checkpoints to this point are f6b4256 for the prefix
+and depth split and 8260b0a for the first merged research evidence.
+The exact finite optimum on the first six odd targets of two
+supplied seeds was computed as a comparison for future quantitative
+work. The companion and published PDF integrity checks were
+repeated during consolidation.
+
+The finite onset comparison separates the scalar marked clock
+count from a periodic coalescence error for all prefix marks.
+An exact six-clock diagnostic gives a large failure fraction at
+the tested range, so it does not yet give an effective peak
+cutoff for a small density increment.
+
+The compiled-scope receipts were checked against their matching
+source and log hashes. Together they cover 50 named declarations
+in 21 standalone files, split across 29 main, 12 exit, and nine
+adversarial roots. The compiled dependency graphs were reused.

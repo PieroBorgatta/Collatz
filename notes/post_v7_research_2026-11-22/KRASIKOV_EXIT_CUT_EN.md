@@ -67,6 +67,69 @@ heights double at each step and the capacity tends to zero.
 Thus the aggregate next-odd masses sum to the mass of the given
 odd state. All positive odd vertices of this support are units.
 
+## Strict slack controls the exit clock
+
+The same argument applies to any verified positive row vector at
+an exponent \(0<\gamma<1\). Set \(B=(\max c)/(\min c)\).
+If the least integer slack is \(s>0\) and the common denominator
+is \(Q\), set \(\rho=1+s/(Q\max c)\). Every actual row then
+has \(Z(z)\ge\rho c(z)\). After \(n\) arms the telescoping bound
+is \(B\rho^{-n}(a/v)^\gamma\). It also holds at an intermediate
+vertex of arm \(n\), since that vertex has the mass of the
+arm endpoint and its height is no greater.
+
+The mass remaining at endpoints after \(n\) full arms without
+a physical exit is at most
+\[
+ B\rho^{-n}a^\gamma\sum_{1\le v\le X}v^{-\gamma}
+ \le \frac{B\rho^{-n}a^\gamma X^{1-\gamma}}{1-\gamma}.
+\]
+The endpoints at that depth are distinct actual integers.
+Consequently at least half the first-exit flow exits in at most
+\[
+ 2\left\lceil\frac{\ln(2Ba^\gamma X^{1-\gamma}/(1-\gamma))}
+                        {\ln\rho}\right\rceil
+\]
+shortcut departures. For an original class-one root and \(X\ge2a\),
+use \(2a\) in this formula and add one shortcut departure. If
+\(a\le X<2a\) the initial even arm exits directly. For \(a\le X\) this is
+\(O(\log X)\) with a constant depending only on the certificate.
+Each shortcut departure costs at most two ordinary Collatz
+departures. These short-clock leaves still number at least
+\((X/a)^\gamma/(2B)\) for a root in class two.
+
+Also \(v\le4^n a\) on arm \(n\). The same capacity bound therefore
+admits the exponent \(\gamma+\ln(\rho)/\ln4\). This small reserve
+depends on the checked strict slack. The estimates below use
+the original rational exponents.
+
+The independent level-14 replay gives \(\gamma=109/125=0.872\)
+with 1,594,323 principal rows and \(B<338\). This supplies
+at least \((X/a)^{109/125}/676\) leaves with the stated
+height and clock bounds when \(a\equiv2\bmod3\).
+This exponent is an independent numerical check in the
+classical feasibility framework. Larger level-14 predecessor
+count exponents already occur in Sharpe's manuscript.
+[Exact level-14 evidence and precedents](literature/EXACT_KL_CERTIFICATES_EN.md)
+
+## Finite first-exit replay
+
+The retained exact replay verified subdivision identities,
+distinct stopped positions, \((X,2X]\) localization,
+total rational mass one and the \(21/25\) capacity inequality
+by integer powers. It checked 988 leaves over five roots
+and four cutoff factors per root. Normal and optimized
+Python modes produced the same output. The finite replay
+covers the original capacity construction, while the
+logarithmic clock bound follows from the argument above.
+
+| Artifact under the dated work directory | SHA-256 |
+|---|---|
+| check_krasikov_exit_flow.py | 98ca21334183cdf8d760dbfddcbf17edcde745a2fb78709fdaeb6ad624b26e9f |
+| krasikov_exit_flow_exact.log | 899b7234d945da1b2a9ffe712d683f73058a94bfa236d5fce3b0b064a43890d0 |
+
+## Relation to earlier bounds
+
 This direct construction uses the same classical inverse rows as
 Krasikov and Lagarias. Exact stochastic row normalization is the
 usual construction behind weighted inverse-tree density bounds.

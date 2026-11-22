@@ -39,8 +39,9 @@ integer inequalities a sufficient feasible-point test for
 principal constraints `c_m>=1`. The existing analytic proof then
 gives a positive multiple of `(X/a)^gamma` for nonperiodic
 unit roots `a`. The level-11 check suffices for the stated
-`21/25` exponent and leaves an exponent reserve. The higher
-check is an optional strengthening of that finite input.
+`21/25` exponent and leaves an exponent reserve. The level-14
+check supplies `109/125` in the stronger [uniform window
+bound](../KRASIKOV_ANTICHAIN_EN.md).
 
 The coefficient search uses `Decimal` only to propose lower
 integer numerators. Candidate weights come from ordinary

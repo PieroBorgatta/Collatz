@@ -2,15 +2,15 @@
 
 22 November 2026. Paper proof of the abstract exponential comparison
 used in the [inverse antichain construction](../KRASIKOV_ANTICHAIN_EN.md).
-It uses the original feasible linear inequalities and the
-monotonicity of the physical profile. It gives the coefficient
-in Krasikov and Lagarias's Theorem 2.2 by a direct finite-state
-argument. An independent exact level-11 certificate below
-verifies the coefficient inequalities at exponent \(21/25\).
+It uses the original feasible linear inequalities and a common
+positive floor for the physical profiles. It gives the coefficient
+in Krasikov and Lagarias's Theorem 2.2 by a direct descent argument.
+An independent exact level-11 certificate below verifies the
+coefficient inequalities at exponent \(21/25\).
 
-Let \(\Phi_m(y)\ge1\), for \(y\ge0\), be finite, nondecreasing
-functions indexed by the finitely many classes \(m\equiv2\bmod3\)
-modulo \(3^k\). Write \(p(m)=4m\bmod3^k\). For \(y\ge2\) assume
+Let \(\Phi_m(y)\ge1\), for \(y\ge0\), be finite functions indexed by
+the classes \(m\equiv2\bmod3\) modulo \(3^k\). Write \(p(m)=4m\bmod3^k\).
+For \(y\ge2\) assume
 the inequalities (D1)–(D3). Each has the principal term
 \(\Phi_{p(m)}(y-2)\). For the two-branch classes the other term
 is \(\min_{q\in Q_m}\Phi_q(y+\delta_m)\), with \(Q_m\) the
@@ -39,64 +39,30 @@ For \(y<2\) it is at most one, since \(\lambda\le2\).
 Call a point bad when \(\Phi_m(y)<F_m(y)\). Its height
 must be at least two. At a bad point choose a minimizer
 \(q\in Q_m\) for the actual second term when that term occurs.
-The coefficient inequality says that the corresponding sum
-of one or two \(F\) terms is at least \(F_m(y)\), even when
-the actual minimizer is not a coefficient minimizer.
+The coefficient minimum is at most the coefficient of this
+chosen lift, so the corresponding sum of \(F\) terms is at
+least \(F_m(y)\).
 Therefore at least one of the chosen children is bad.
 Follow any such child, with the fixed shift prescribed by that
 branch. All child heights are nonnegative, so this can
 continue indefinitely from any bad point.
 
-The \(\Phi\) values along this chain never increase.
-They strictly decrease at every use of a minimum term,
-since its accompanying principal term is positive.
-Principal edges lower height by two. There must therefore
-be infinitely many minimum edges, or the height eventually
-falls below two.
+The \(\Phi\) values along this chain never increase. Every
+minimum-edge move drops \(\Phi\) by **at least one**, because
+its accompanying principal term is at least one. There can only
+be finitely many minimum moves, even for real-valued profiles.
+All remaining bad children would follow principal edges, dropping
+height by two at each step until it is below two. Such a point
+already satisfies the comparison, so the chain cannot exist.
 
-Look only at endpoints of minimum edges. When a residue
-occurs again at such an endpoint, its \(\Phi\) value
-strictly decreases from the earlier occurrence's value.
-Monotonicity in height implies its height also strictly
-decreases. A first occurrence of a residue can gain at
-most \(\log_2 3-1\) over the previous height, and there
-are finitely many first occurrences. Consequently the
-chain's heights are bounded above. In particular the
-number of principal edges between two successive minimum
-edges is uniformly bounded.
-
-Compress those bounded runs of principal edges into
-the steps between successive minimum endpoints.
-Each resulting edge is specified by its source and target
-residue and its fixed real height shift. There are only
-finitely many such edge types. Discard the finite initial
-part containing all occurrences of any edge type that
-occurs only finitely often. For each remaining residue \(m\),
-the heights at its recurring minimum endpoints form a
-strictly decreasing sequence bounded below by two. Write
-\(\ell_m\) for its limit. If a remaining edge \(m\to q\)
-has shift \(\delta\), it occurs infinitely often, so
-\(\ell_q-\ell_m=\delta\) by taking a limit along that edge.
-Thus the difference between the current height and the
-limit of its current residue is constant along the
-remaining chain. On an infinite subsequence at a recurring
-residue this difference tends to zero, so the constant
-is zero. This contradicts that residue's strictly
-decreasing sequence of visits. There was no bad point.
-
-Only positivity, monotonicity, the finite list of real
-shifts and the coefficient inequalities are used.
-The proof is independent of how the profile is obtained,
-and in particular applies to the full height-bounded
-antichain profiles in the linked construction.
-
-For the integer-valued antichain profiles there is a
-shorter final argument. Each minimum step drops the
-integer profile value by at least one, and all
-other edges do not increase it. There can only
-be finitely many minimum steps. Principal-only
-continuation then drops the height by two each
-time, so the chain cannot remain bad.
+The proof uses the common lower floor and the difference
+inequalities directly. For the integer-valued width application,
+the kernel-checked comparison in the main verification directory
+uses the same descent through nested induction. The side-child
+decrease and the actual-minimum comparison appear in earlier
+history-tree pruning arguments. The related sources and the
+distinction from their termination methods are recorded separately.
+[Earlier comparisons and coefficients](KRASIKOV_PRECEDENTS_EN.md)
 
 ## Exact level-11 feasibility at exponent \(21/25\)
 

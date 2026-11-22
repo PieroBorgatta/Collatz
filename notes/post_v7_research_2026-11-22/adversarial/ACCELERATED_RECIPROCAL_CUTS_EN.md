@@ -174,6 +174,27 @@ terminal leaves when no capacity condition is imposed at
 interior vertices.
 [Paper 37/v4, equations (32)–(34)](https://rstation.ai/problems/collatz/papers/37/v4)
 
+### A limitation of optimizing the capacity exponent
+
+Fix the odd root and suppose a conserved unit flow satisfies
+\(f(v)\le C_\sigma v^{-\sigma}\) with \(1/2\le\sigma<1\).
+If a finite cut of mass one
+lies in \((X,cX]\) for a fixed \(c>1\), summing this capacity
+gives at least \(X^\sigma/C_\sigma\) leaves. The reciprocal
+lower bound obtained from this leaf count is
+\(X^{\sigma-1}/(cC_\sigma)\).
+
+Even if the exponent is chosen for each \(X\), this numerical
+guarantee is \(O(1/\ln X)\). Near one the cut obstruction gives
+\(C_\sigma\gg(1-\sigma)^{-1}\). Writing \(a=1-\sigma\) leaves
+the expression \(a\exp(-a\ln X)\), maximized at
+\(a=1/\ln X\). Away from one the root mass gives \(C_\sigma\ge1\)
+and the bound decays as a fixed negative power of \(X\).
+This limitation concerns the gain estimate obtained solely by
+counting leaves from a conserved power capacity. The actual
+reciprocal mass on a selected cut remains a separate quantity.
+[A concrete first-exit flow](../KRASIKOV_EXIT_CUT_EN.md)
+
 ## Verification scope
 
 The exact affine transfer, branching, cut, and power cost

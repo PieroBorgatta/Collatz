@@ -107,8 +107,7 @@ The base words from each `k` and each prescribed prefix
 have total mass at least their count times their common
 weight. After adding the prefix and entrance, this gives
 
-`[c_1 2^D/(3^(k+m+1) sqrt k)] (3^k/2^D)
- (3^m/2^L) g_E = (c_1 g_E/3) 2^(-L)/sqrt k`.
+`[c_1 2^D/(3^(k+m+1) sqrt k)] (3^k/2^D) (3^m/2^L) g_E = (c_1 g_E/3) 2^(-L)/sqrt k`.
 
 All complete words have shortcut duration `L+D+E`. At
 a fixed source the actual bits and all odd valuations up to

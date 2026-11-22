@@ -64,8 +64,7 @@ underlying first-passage mixing proofs.
 For `c>=−1` odd, `3∤c`, fix `n` and a residue `r mod 3^n`.
 Theorem 3 proves
 
-`liminf_(X→infty) X^(-1) sum_(a<=X, a=r mod 3^n) a h(a)
-  >= [2/ln(4/3)] P(c*Syrac_n=r)`.
+`liminf_(X→infty) X^(-1) sum_(a<=X, a=r mod 3^n) a h(a) >= [2/ln(4/3)] P(c*Syrac_n=r)`.
 
 Appendix C sums the physical states collected during a first descent
 through a target window. It clips the resulting observable before
@@ -163,8 +162,7 @@ remains at least `beta log X` for large `X`.
 Consequently there exists a constant `eta>0` from the
 passage estimate such that, uniformly in `n,r`,
 
-`B_r := X^(-1) sum_(X/2<a<=X, a odd, a=r mod 3^n) a h_X^down(a)
-  >= p_r/(2 mu) - C_c [(n+1)/ln X + (ln X)^(-eta)]`.
+`B_r := X^(-1) sum_(X/2<a<=X, a odd, a=r mod 3^n) a h_X^down(a) >= p_r/(2 mu) - C_c [(n+1)/ln X + (ln X)^(-eta)]`.
 
 The only new depth cost in the absolute error is the
 `O(n+1)` renewal boundary term divided by the model log-window
@@ -178,8 +176,7 @@ residues the entrywise inequality
 Each residue contains at most `X/(4Q)+1<=X/(2Q)` odd
 integers of the band. Jensen in each residue class gives
 
-`X^(-1) sum_(X/2<a<=X, a odd) (a h_X^down(a))^p
-  >= 2^(p-1) ||Q B||_p^p`.
+`X^(-1) sum_(X/2<a<=X, a odd) (a h_X^down(a))^p >= 2^(p-1) ||Q B||_p^p`.
 
 At `p=2`, the prior lower bound `||rho_n||_2^2 >= c' n`
 proves the displayed logarithmic-logarithmic growth. At each

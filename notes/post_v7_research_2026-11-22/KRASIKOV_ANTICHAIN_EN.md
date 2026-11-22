@@ -256,3 +256,36 @@ summing this particular guaranteed lower estimate across
 targets cannot imply the required unbounded gain. An estimate
 for the actual gain of the selected families could differ from
 this guarantee.
+
+## Comparable peak bounds and a logarithmic arrival clock
+
+The [first-exit construction](KRASIKOV_EXIT_CUT_EN.md) gives a
+more direct starting antichain at \(a\). Use the half of its
+flow that exits by the logarithmic clock bound. These sources
+already lie in \((X,2X]\), with \(\gg (X/a)^\gamma\) leaves.
+This removes the initial low-height deletion. The unit lift
+and common parity bridge add \(o(\log X)\) shortcut departures,
+and the final step to \(y\) adds at most 14. Hence all the
+grafted arrivals have shortcut and ordinary clocks \(O(\log X)\).
+Their entire paths have peak at most \(X^{1+o(1)}\).
+For a fixed programmed block the bridge can use an exponent
+bounded independently of \(X\), giving a fixed multiple of
+\(X\) for the peak when the growing zero-run condition is omitted.
+
+The count argument works for either of the checked exponents
+\(\gamma=21/25\) and \(\gamma=109/125\), and uniformly on the
+window \(y\le X^\nu\) for \(0<\nu<1-\zeta/\gamma\).
+For the latter exponent this implies \(\nu<1/16\) since
+\(\zeta>327/400=(15/16)(109/125)\), by \(5^{400}>2^{927}\).
+The binomial shallow-word deletion above uses \(k\le R/16\)
+and costs at most \(X^{1/2}\). Mask deletion still costs
+\(X^{\zeta+o(1)}\), so a fixed fraction of the initial leaves
+remains. The window includes \(\nu=1/18\) since
+\(\zeta<1853/2250=(17/18)(109/125)\), by \(5^{2250}<2^{5228}\).
+At \(X=y^{18}\) the resulting guaranteed gain divided by \(b\)
+is bounded below by a constant times \(y^{-397/125-o(1)}\).
+The logarithmic arrival clock refers to an absolute upper
+constant depending on the finite certificate. It does not
+give the short-clock ratio \(A/M\le29/28\).
+[Level-14 replay and earlier exponents](literature/EXACT_KL_CERTIFICATES_EN.md) ·
+[Short-clock upper bound](SHORT_CLOCK_MASS_EN.md)

@@ -1,0 +1,98 @@
+{
+  "baseline": "e8c902f",
+  "recorded_at_utc": "2026-11-22T21:01:11.055110+00:00",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "compiler": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)",
+  "lake_manifest_sha256": "83e5a26c8c107c4615a22196f6e911d51e2632d01d5a4138955b75a70a08fe74",
+  "command": "LEAN_PATH=<pinned compiled import cache> lean -j 1 -M 4096 <source>",
+  "scope": "Standalone local kernel checks against existing pinned dependencies. The arbitrary loop, signed lifting and global mass arguments in the companion notes are paper results.",
+  "module_count": 4,
+  "declaration_count": 9,
+  "modules": [
+    {
+      "source": "notes/post_v7_research_2026-11-22/adversarial/BalancedExitArithmetic.lean",
+      "sha256": "52f8c9b492a16cb17ab6f5873235298a2b422f97ad4aa9ff885819dba9d663d0",
+      "log": "work/post_v7_research_2026-11-22/adversarial/BalancedExitArithmetic.replay.log",
+      "log_sha256": "25234d97d8f5070e88055638c5414454b52f8cf8909e3493e7c04a1640a0998b",
+      "exit_code": 0,
+      "scope": "Affine swap, fixed point, strict positive growth, and exact divisibility exclusion.",
+      "selected_declarations": {
+        "PostV7.BalancedExitArithmetic.two_template_commutator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.BalancedExitArithmetic.contracting_template_fixed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.BalancedExitArithmetic.expanding_template_grows": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.BalancedExitArithmetic.positive_gap_not_dvd_seven": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "notes/post_v7_research_2026-11-22/adversarial/CountedHalfTransitions.lean",
+      "sha256": "f46615b28eafe3f2284612580a8c5684c15265aa0a00dc01ee511d9afab5eab4",
+      "log": "work/post_v7_research_2026-11-22/adversarial/CountedHalfTransitions.replay.log",
+      "log_sha256": "0a8eb1ec199067a19c7dd53ac2f51ee87877a68cad56336f8baa992422013ed3",
+      "exit_code": 0,
+      "scope": "All 17 finite shortcut transition rows, including physical residue lifts.",
+      "selected_declarations": {
+        "PostV7.CountedHalfTransitions.transition_valid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "notes/post_v7_research_2026-11-22/adversarial/DyadicMergerClock.lean",
+      "sha256": "ecb9d95f5f38b15720f8dc6010fd294cea9dbbc1f1f96ed93cb83ba81aca142e",
+      "log": "work/post_v7_research_2026-11-22/adversarial/DyadicMergerClock.replay.log",
+      "log_sha256": "7ccb55173a92fdfb9d7a2b35297d924d5f6abae0df268769dde59ff1090bbc46",
+      "exit_code": 0,
+      "scope": "One-step normalized-height contraction and forced clock in the strict interval.",
+      "selected_declarations": {
+        "PostV7.DyadicMergerClock.normalized_height_succ_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.DyadicMergerClock.matched_clock_of_normalized_near": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "notes/post_v7_research_2026-11-22/adversarial/CofactorContraction.lean",
+      "sha256": "df8cf39470114d535d4c2ff1d300b52a8557948be992257cfdd6521e2458ae93",
+      "log": "work/post_v7_research_2026-11-22/adversarial/CofactorContraction.replay.log",
+      "log_sha256": "b981cca73ff02330d89235d11a24183b173887a229931617992eb49e63e9dced",
+      "exit_code": 0,
+      "scope": "Exact contraction and the integer divisibility consequence of alternating digits.",
+      "selected_declarations": {
+        "PostV7.CofactorContraction.fixed_of_short_integer_contraction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.CofactorContraction.alternating_forces_high_precision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  ]
+}

@@ -132,3 +132,39 @@ difference. This last comparison uses the external countable
 partition, as opposed to only the positive harmonic rows in the
 gain bounds.
 [Weaver, paper 12, equations (23), (24), and (27)](https://rstation.ai/problems/collatz/papers/12)
+
+## The full comparison after deleting rare source masks
+
+Assume additionally the Leen and Shaik inputs of the
+[density-marked construction](literature/OFF_PARENT_DENSITY_CATALOGUES_EN.md).
+For each source band prescribe a common parity mask whose fair
+fraction tends to zero. Let \(G^{\rm out}_J\) denote the guarded
+supremum with sources outside these masks. Then, with absolute
+positive constants apart from the external trace floor,
+\[
+ c b\,[d(n_J)-d(b)]\ \le\ G^{\rm out}_J\ \le\ G_J\
+ \le\ (\kappa e^{27}/\alpha)b\,[d(n_J)-d(b)].
+\]
+The lower bound uses one sufficiently large common peak cutoff and
+actual antichains, with ordinary clocks in the stated Gaussian
+windows for each fixed target. The upper bound uses the full
+canonical trace. In particular the deletion of any one common
+zero-fraction mask schedule preserves a fixed fraction of the full
+supremum under these inputs. The cutoff onset can depend on the
+finite observed segment and on the masks.
+
+For an infinite injective nonperiodic segment the same upper
+comparison bounds the total remaining gain beyond time \(K\),
+with the original normalizers, by
+\[
+ (\kappa e^{27}/\alpha)b\,[d_\infty-d(n_K)],
+ \qquad d_\infty=\lim_j d(n_j).
+\]
+Indeed the row comparison uses the original
+\(n_j/\Omega_j=bP_j\le b e^{27}\) at every index \(j>K\).
+Sum the corresponding density differences. The nested
+densities converge in \([0,1]\). Thus the analytic trace and
+floor imply a vanishing upper bound for the gain of the tail,
+even if the supplied path is infinite and unbounded. The
+quantitative onset for the masked lower comparison is a
+separate finite-scale problem.

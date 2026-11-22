@@ -133,3 +133,58 @@ assuming all orbits reach one, each source has a finite preperiod,
 and the only cycle gain is \(3/4<q\). Both conditions in the
 criterion then hold. At \(q=3/4\), the fixed point one itself
 and its positive side-parent term violate the strict condition.
+
+## Logarithmic lower floors at \(q=3/2\)
+
+On the full positive odd unit graph, a floor
+\(h(x)\ge c/(\ln(x+1))^\sigma\) on one unit ball, with
+\(0\le\sigma<1\), prohibits a finite upper cap on any unit ball.
+Use the two-ball construction with a length-\(L\) exponent-one
+chain and fixed portal and side exponents. The least positive
+odd target representative has height \(O(3^L)\), since the two
+balls and exponents are fixed. The exponent-one predecessors
+decrease in height, so all displayed side parents \(z_i\) also
+satisfy \(z_i=O(3^L)\). At \(q=3/2\) the normalized chain gain
+is one. Iterating the two-parent inequality therefore contributes
+a fixed positive multiple of \(\sum_{i<L}h(z_i)\), which is
+\(\gg L^{1-\sigma}\). This exclusion is an elementary paper
+consequence of the exact two-ball construction.
+[Two-ball chain and least representatives](literature/ONE_BALL_ENDPOINT_EN.md)
+
+In the other direction, use the prior finite atom bound
+\(\rho_k\le(5/3)(3/2)^k\) in supremum norm. On every inverse-closed
+unit domain there is a bounded positive weight with any lower
+floor \(f(x)=\psi(\ln(x+1))\), where \(\psi\) is a finite-valued
+positive nonincreasing integrable function on \([0,\infty)\).
+Set \(q=3/2\) and \(h=\sum_{k\ge0}q^{-k}K^k f\).
+For \(L=\lfloor\log_q(y+1)\rfloor\) and \(k\le L\), every
+actual source \(x\) at depth \(k\) satisfies \(x+1\ge(y+1)/q^k\),
+by \(S(x)+1\le q(x+1)\) at every step. The finite atom bound
+and monotonicity of \(\psi\) give
+\[
+ \sum_{k=0}^{L}q^{-k}K^k f(y)
+ \le \frac53\sum_{j\ge0}\psi(j\ln q).
+\]
+The series on the right is finite by the integral test.
+
+For \(k>L\), the actual homogeneous gain obeys
+\(q^{-k}\Omega_k(x)\le y/(q^k x)\le1/x\).
+Each physical source visits a nonperiodic target at most once.
+For a periodic target, its successive visits have normalized
+gain ratio at most \(1/2\), as in the endpoint construction above.
+Grouping by physical source bounds this entire tail by
+\(2\sum_{x\ge1}\psi(\ln(x+1))/x\). The latter series is finite
+by grouping \(x\) into bands \([e^j,e^{j+1})\) of uniformly
+bounded reciprocal sum. This proves a uniform upper bound for
+\(h\). Nonnegative summation gives \(Kh=q(h-f)\), and the
+time-zero term gives \(h\ge f\).
+
+In particular every logarithmic floor exponent \(\sigma>1\)
+is attained, as is the floor of order
+\(1/[\ln(x+1)(\ln\ln(x+3))^{1+\epsilon}]\) for each
+\(\epsilon>0\), after changing the constant on bounded heights.
+The accompanying tilted-row argument attains the exact
+\(1/\ln(x+1)\) floor, up to a fixed constant. The existence
+proofs use the prior finite peak certificate.
+[Peak certificate and its source audit](literature/ONE_BALL_ENDPOINT_EN.md)
+[Critical logarithmic floor](adversarial/CRITICAL_LOG_FLOOR_EN.md)
