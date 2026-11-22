@@ -90,8 +90,8 @@ gives an elementary proof of `||rho_k||_2^2<=12k^2`,
 with primary antecedents in
 [Tao, Proposition 1.14 and the collision estimate](https://arxiv.org/html/1909.03562v7).
 An even stronger linear full-row bound is stated in
-[Weaver, paper 146](https://rstation.ai/problems/collatz/papers/146).
-Weaver uses the same spacing and change of law on suffixes at a
+[Weaver, paper 146 v1](https://rstation.ai/problems/collatz/papers/146/v1).
+Cassian Mahler uses the same spacing and change of law on suffixes at a
 subcritical tilt. [Paper 164 v1, (2.7)–(2.11)](https://rstation.ai/problems/collatz/papers/164/v1)
 The fixed-total comparison above keeps the total in the
 spacing argument and evaluates its finite geometric sum exactly.
@@ -101,7 +101,10 @@ See the literature audit for known related fixed-total estimates.
 ## 3. The shallow mass bound
 
 Use a finite actual positive odd unit segment
-`n_0=b,...,n_J` with distinct states. Write
+`n_0=b,...,n_J` with distinct states. The shortcut expansion
+is injective through `n_J`. An earlier visit to that endpoint
+would already be a displayed odd visit, and any earlier repeated
+state would force such a visit by determinism. Write
 `N_j=floor(log2(n_j))`. A selected nonempty word reaching
 `n_j` is shallow if
 
@@ -136,6 +139,15 @@ nonnegative. No alternative first arrival, different last parent,
 inverse prefix freedom or density assumption is needed in the
 shallow argument.
 
+The cutoff and integer residue counting have a close antecedent.
+Weaver's Theorem 12 and Corollary 17 use `3^k<=X` with multiplicity
+at most a constant times `X/3^k` and a Hölder comparison to lower
+bound a number of selected physical sources for a fixed root.
+Here the integer samples are the actual target states of a single
+observed segment, the bound is an upper bound, and the complementary
+depth certifies the full dyadic source prefix.
+[Weaver, paper 9 v2, (36) and (B13)–(B14)](https://rstation.ai/problems/collatz/papers/9/v2)
+
 The same calculation covers slightly larger depths if
 `Q<=X^(1+delta)` with any fixed `0<delta<1-beta`, since
 `X+Q<=2X^(1+delta)` and the remaining exponent is still
@@ -166,6 +178,7 @@ classical finite energy and the attributed finite trajectory packing.
 `verification/ExactDeparturePrefix.lean` checks the exact deep
 clock and the finite guarded source-prefix inequality.
 `verification/ShallowBandEnergy.lean` checks the finite
-relative-mass to energy inequality at each depth and target band.
+relative-mass to selected-row energy inequality at a fixed depth,
+total, and target band.
 The power packing, row-probability analysis and resulting infinite
 shallow sum are paper steps in this session.

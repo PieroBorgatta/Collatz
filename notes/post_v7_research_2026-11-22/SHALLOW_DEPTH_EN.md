@@ -19,7 +19,7 @@ The actual inverse state is `2^D(y-beta_w)/3^k`, so in particular
 necessary congruence and allowing all positive exponent words. Because
 `D_i>=i`, we have `0 <= beta_w <= (3/2)^k-1`.
 
-At fixed `k,D), the integers `C_w` are distinct. The exponents
+At fixed `k,D`, the integers `C_w` are distinct. The exponents
 `D-D_i` in the sum strictly decrease to zero. Subtract the last
 term `3^(k-1)`. If any terms remain, the valuation of the
 remainder is exactly the least remaining exponent, as its

@@ -1,0 +1,301 @@
+{
+  "baseline": "e8c902f",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "compiler": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)",
+  "lake_manifest_sha256": "83e5a26c8c107c4615a22196f6e911d51e2632d01d5a4138955b75a70a08fe74",
+  "scope": "Standalone module checks against pinned compiled dependencies. Selected axiom reports only.",
+  "module_count": 14,
+  "declaration_count": 29,
+  "modules": [
+    {
+      "source": "SourceParityBands.lean",
+      "sha256": "0436869fc8c093a914f27ac1f97b69acaaa86ac27be969a0b0a74b9ff07b17ae",
+      "log": "work/post_v7_research_2026-11-22/parity_bands_attempt3.log",
+      "log_sha256": "b9dcbf7199ae203a331f3225993c2246e43fa96092b82e815414b09490fbf65c",
+      "selected_declarations": {
+        "PostV7.SourceParityBands.parityPrefix_injective_in_residue": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.SourceParityBands.sourceBand_card_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.SourceParityBands.sourceBand_reciprocal_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "ActualPrefixMass.lean",
+      "sha256": "af2611c50cc58630d36f6d294537e064590ab01a6f2e6ad6d67f96e1b1e0c6fd",
+      "log": "work/post_v7_research_2026-11-22/actual_prefix_mass_attempt3.log",
+      "log_sha256": "a10a129b177fe658675a3b6e4e3aaf3ed9c033a65c210f26fd09ba155fbb4fb3",
+      "selected_declarations": {
+        "PostV7.ActualPrefixMass.source_fiber_card_le_two": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.ActualPrefixMass.masked_reciprocal_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.ActualPrefixMass.actual_off_arrival_prefix_mass": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "ExactDeparturePrefix.lean",
+      "sha256": "7de89640a84b6e889aca204361256291b5ebebb86111ac42079d9c77a400d37f",
+      "log": "work/post_v7_research_2026-11-22/exact_departure_prefix_attempt2.log",
+      "log_sha256": "5efd19957cc2b862e81adc6a61250dd29c62e497484751282446d38810c38c47",
+      "selected_declarations": {
+        "PostV7.ExactDeparturePrefix.departureBits_eq_word": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.ExactDeparturePrefix.word_endpoint_bit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.ExactDeparturePrefix.full_source_precision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.ExactDeparturePrefix.actual_full_prefix_deep_mass": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "RunDomination.lean",
+      "sha256": "42dff7f75d6f16e87c41fe039ee357369fb84719b90b52c6cde1a33e738b67f9",
+      "log": "work/post_v7_research_2026-11-22/run_domination_attempt1.log",
+      "log_sha256": "5f5ba3bc3d719ba0a491a6c0c415b7b82af76964d4a9dfcf722c4334c8b9eea4",
+      "selected_declarations": {
+        "PostV7.RunDomination.readMoves_markMoves": [
+          "propext"
+        ],
+        "PostV7.RunDomination.surviving_word_avoids_run": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PostV7.RunDomination.card_surviving_le_avoidance": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "FiniteDFA.lean",
+      "sha256": "9d8baefd8fa687c99130b654ba829a457abe7807d8a8b5c8576966c0f5059e4e",
+      "log": "work/post_v7_research_2026-11-22/finite_dfa_attempt2.log",
+      "log_sha256": "27680ea5cc3045194cc43adffe55a74283af6aa1d86b1b8d5468a3380d2166ee",
+      "selected_declarations": {
+        "PostV7.FiniteDFA.dfa_survival_le_run": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "FixedTotalNumerator.lean",
+      "sha256": "6e9209351b9077eb2745e9fe41b45f91f48a7be1b20d189fb775f908a79fba05",
+      "log": "work/post_v7_research_2026-11-22/fixed_total_numerator_attempt1.log",
+      "log_sha256": "ef9ba6a12002369ed8815fcd1dbc1f82e65aace1520ffa69ab9573d0b28ec0f5",
+      "selected_declarations": {
+        "PostV7.FixedTotalNumerator.wordConst_inj_of_same_profile": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.FixedTotalNumerator.fixed_total_residue_count_sq_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.FixedTotalNumerator.actual_fixed_total_count_sq_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "ShallowBandEnergy.lean",
+      "sha256": "c5fad5a18bdc630f40858ac3de7a35fab63abb6b820c2be9b2221e8ace4a3f25",
+      "log": "work/post_v7_research_2026-11-22/shallow_band_energy_attempt2.log",
+      "log_sha256": "a3c0cb7d6624f790c4fc6e6497cac0d0c8ab5b7891ed2c22fe0af99375cc67cc",
+      "selected_declarations": {
+        "PostV7.ShallowBandEnergy.selectedRow_nonneg": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.ShallowBandEnergy.actual_band_mass_le_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "TaggedPrefixCount.lean",
+      "sha256": "54f3309453e190e1d1b56fc27d18ff0e380ae89242ebad50633b63bd25c8b93b",
+      "log": "work/post_v7_research_2026-11-22/tagged_prefix_count_attempt3.log",
+      "log_sha256": "ff40ce58571f6ef037f6a477567a2f45a591fd7111aa2eeeb7c1118581124827",
+      "selected_declarations": {
+        "PostV7.TaggedPrefixCount.weight_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.TaggedPrefixCount.decoded_card_mul_weight_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "StreamPrefixCount.lean",
+      "sha256": "6ccc0d7febd1a2cf99ceb408590e9c15f5992a7e507064efa899e1b27c2c754a",
+      "log": "work/post_v7_research_2026-11-22/stream_prefix_count_attempt1.log",
+      "log_sha256": "8d72c8b8e01fdbbf12d160d5ed030772111ea2231681a06bfd8652f488b5359c",
+      "selected_declarations": {
+        "PostV7.StreamPrefixCount.decode_encode": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PostV7.StreamPrefixCount.stream_prefix_card_mul_weight_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "StreamDeepMass.lean",
+      "sha256": "65dc1bba04f2afb27f780117c45b8c1b6a5185b78d98be1b89523793a9a1ef32",
+      "log": "work/post_v7_research_2026-11-22/stream_deep_mass_attempt2.log",
+      "log_sha256": "627455da2f02a4ad9cfdd38598e131c866937c29297dda33ec391f7f99f3c67c",
+      "selected_declarations": {
+        "PostV7.StreamDeepMass.sum_envelope_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PostV7.StreamDeepMass.actual_deep_stream_mass": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "ActualStreamPieces.lean",
+      "sha256": "3e5ef34d711138f9c7c208f8f422ee2b2cb677101d01911d4e9f6498fa65a5eb",
+      "log": "work/post_v7_research_2026-11-22/actual_stream_pieces_attempt3.log",
+      "log_sha256": "9105fcd850a0b1d9c7ba8c6eb90f1ad9964d916f5aba4af4a4482be90180398d",
+      "selected_declarations": {
+        "PostV7.ActualStreamPieces.actual_deep_mass_of_stream_pieces": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "TernaryPowerLift.lean",
+      "sha256": "9388fe875f940e99d4cb8622480fe7976021a29f1372046e5012bdddf2ee21a1",
+      "log": "work/post_v7_research_2026-11-22/ternary_power_lift_attempt2.log",
+      "log_sha256": "0097f9307924e5027354e4f703e8d7a914afb81b7db9fb7800e02892f0454cbc",
+      "selected_declarations": {
+        "PostV7.TernaryPowerLift.pow_mul_modEq_in_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "ProgrammedArrival.lean",
+      "sha256": "db023ecc85fdd3f94882e778ad2a36814c8c8b324ff7db439b6f8f50687a1d12",
+      "log": "work/post_v7_research_2026-11-22/programmed_arrival_attempt1.log",
+      "log_sha256": "31f1974788d04909abef7a587eaee35984b3608216c0ebefabda72ac4963a283",
+      "selected_declarations": {
+        "PostV7.ProgrammedArrival.programmed_first_arrival": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "source": "IntegerProfileComparison.lean",
+      "sha256": "4a1bc375550c8f235881e297077914103c8e6c0c430a23a2a8dbb7f4c51c93ae",
+      "log": "work/post_v7_research_2026-11-22/integer_profile_comparison_attempt1.log",
+      "log_sha256": "ca54e406cc518175395fcbf08ffea44b2933f337d03e1911a6cddf65a714c6f7",
+      "selected_declarations": {
+        "PostV7.IntegerProfileComparison.integer_profile_ge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  ],
+  "finite_checks": [
+    {
+      "source": "check_prefix_arithmetic.py",
+      "sha256": "fa29a7fe15bc011eb5a54fdc696bcc05d624123f7a63be367df27bf4076d15a9",
+      "log": "work/post_v7_research_2026-11-22/prefix_arithmetic_exact.log",
+      "log_sha256": "53b1eec2b4d2e74a8411edff5d5eff55f49f7f648095531ff98b0c0d4a0486e2",
+      "output": [
+        "Aligned positive source-band lifts: 8191",
+        "Positive compositions through total 16: 65535",
+        "Mixed probability generating function coefficients: 444",
+        "Tagged-code weights and 52/7 paired-band sum: passed",
+        "Realized guarded inverse-tree arrivals across supplied segments: 20145"
+      ]
+    },
+    {
+      "source": "check_programmed_branching.py",
+      "sha256": "62d3d65f38383bb6f121ddaa2b6cd44285cdc4a6eb22ddeb6345e3d2391e869d",
+      "log": "work/post_v7_research_2026-11-22/programmed_branching_exact.log",
+      "log_sha256": "343ba215790c9438d7bd6dc0bfa36bce2f75299a9cac64203b79986da8ccdcc6",
+      "output": [
+        "Exact guarded programmed-prefix leaves at depth 7: 512",
+        "Exact guarded programmed-prefix leaves at depth 1800: 16",
+        "Largest source: 10505 bits"
+      ]
+    },
+    {
+      "source": "check_krasikov_antichains.py",
+      "sha256": "b1339143b3e559473895e5045f259a9745aa9414ebbb2ba62c690280cd63b7bc",
+      "log": "work/post_v7_research_2026-11-22/krasikov_antichains_exact.log",
+      "log_sha256": "395180fc1ed901eb89e3b86002b8a252905eb05d51a9aa4c77a3cf2ca16a1efa",
+      "output": [
+        "Exact residue-width inequalities: 25",
+        "Full guarded programmable grafts on bounded inverse leaves: 90"
+      ]
+    }
+  ],
+  "published_pdf_check_log_sha256": "e822d385121707f1e62303ff71b3807a3466ef570ae69ad65e72440dc7facdcc"
+}

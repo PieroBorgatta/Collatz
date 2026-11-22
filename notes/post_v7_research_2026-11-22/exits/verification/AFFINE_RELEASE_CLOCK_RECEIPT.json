@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-22T20:29:50.087158+00:00",
+  "recorded_git_head": "f6b4256ba6dc44b48636e02b1bc8971d2b525b03",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "mathlib_checkout": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "lean": {
+    "scope": "Signed rational shortcut lifting and odd-factor scaling, exact reduced ternary denominator for zero arrivals, and the equivalent endpoint and odd-count test at a prescribed physical clock, from a common-denominator affine relation.",
+    "source": {
+      "path": "notes/post_v7_research_2026-11-22/exits/verification/AffineReleaseClock.lean",
+      "sha256": "ad3c5264c7d2cf93ed822541621b238ee0f00d64dafb07a68444245062c90479"
+    },
+    "compiled_object": {
+      "path": "work/post_v7_research_2026-11-22/exits/AffineReleaseClock.olean",
+      "sha256": "9e4c49934c1a402de37e54f29dcf911a72491ddb88e918ab86fd82029c803091"
+    },
+    "log": {
+      "path": "work/post_v7_research_2026-11-22/exits/affine_release_attempt3.log",
+      "sha256": "fc8da07d395bf8d4043e5754f6c4e41ba383365774810674fdde3c496adf6189"
+    },
+    "command": "LEAN_PATH=<pinned compiled import cache> lean --threads=1 --tstack=65536 --root=<exits/verification> -o <work/exits/AffineReleaseClock.olean> <exits/verification/AffineReleaseClock.lean>",
+    "exit_code": 0,
+    "successful_elapsed_seconds": 34.91,
+    "audited_roots": {
+      "PostV7.AffineReleaseClock.signed_lift": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PostV7.AffineReleaseClock.scale_trace": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PostV7.AffineReleaseClock.zero_anchor_count_iff": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "PostV7.AffineReleaseClock.merger_iff_zero_anchor": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "compiled_import_sha256": {
+      "Mathlib.Data.Int.Basic": "aa28c51d6842bc4971cd52da6d001263b4025739ff96f18a16df8711d29363fe",
+      "Mathlib.Tactic.Ring": "8bd72807b0319856dcc8c212afe1cd69f0dbdb3de900ef0b57317e9027cfa820"
+    },
+    "trust_boundary": "Standalone Lean kernel check over pinned cached dependencies. Affine setup from the supplied observed word, the first-zero deadline and last-parent formulas, and the specific critical-exit applications are paper deductions. No independent aggregate checker replay."
+  },
+  "finite_checks": {
+    "script": {
+      "path": "work/post_v7_research_2026-11-22/exits/check_affine_release_clocks.py",
+      "sha256": "c7a758431bf2f988a6b9e06a319825d20ae1fd35dad695338a2462f814ce2f32"
+    },
+    "result": {
+      "path": "work/post_v7_research_2026-11-22/exits/check_affine_release_clocks.json",
+      "sha256": "24715fea752e7d9b55d080bb5c7b785c191a834e9d3707a2f75a63efbdfa3a7f"
+    },
+    "optimized_result": {
+      "path": "work/post_v7_research_2026-11-22/exits/check_affine_release_clocks.optimized.json",
+      "sha256": "24715fea752e7d9b55d080bb5c7b785c191a834e9d3707a2f75a63efbdfa3a7f"
+    },
+    "commands": [
+      "python3 -I -B <work/exits/check_affine_release_clocks.py>",
+      "python3 -I -B -O <work/exits/check_affine_release_clocks.py>"
+    ],
+    "results": {
+      "other_affine_pairs_cases_and_mergers": [
+        3948,
+        658
+      ],
+      "scope": "finite exact checks",
+      "signed_run_test_cases_and_mergers": [
+        6864,
+        935
+      ],
+      "two_run_gates": 336
+    }
+  }
+}

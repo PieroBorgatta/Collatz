@@ -27,12 +27,12 @@ Assume also a real lower bound
 `t log 2-r log 3 >= c K^(-kappa)`
 
 whenever `1<=t<=K`, `0<=r<=t`, and the left side is positive, for
-fixed `c,kappa>0). This follows from the classical lower bound
+fixed `c,kappa>0`. This follows from the classical lower bound
 for nonzero linear forms in logarithms of fixed algebraic numbers
 2 and 3, with the case `r=0` immediate. No numerical constant is
 needed.
 
-For every `beta>max(0,gamma)` with `beta<1), there is one finite
+For every `beta>max(0,gamma)` with `beta<1`, there is one finite
 constant `C_beta` such that every finite injective positive
 shortcut trajectory has at most `C_beta X^beta` states at most
 `X`. The same constant works across all finite lengths and starts.
@@ -58,7 +58,7 @@ completed coefficient descents, its height is at most
 
 Each block contributes log homogeneous gain at most
 `-c K^(-kappa)`. For the common additive charge, at each odd
-departure from `u) the multiplicative correction is
+departure from `u` the multiplicative correction is
 `1+1/(3u)`, and even departures have no correction. The
 project's finite injective shortcut reciprocal sum is below
 81 for any such segment. Summing logarithms pays at most 27
@@ -78,7 +78,7 @@ Consequently
 
 `A(X) <= (H+1)[A(sqrt(X))+K+O(X^gamma)]`.
 
-Here `H=O((log X)^(kappa+2))`. For all large integral `X),
+Here `H=O((log X)^(kappa+2))`. For all large integral `X`,
 the factor multiplying `C_beta X^(beta/2)` in the recursive
 term is negligible relative to `C_beta X^beta`, and the two
 remaining terms are `o(X^beta)` since `beta>gamma` and

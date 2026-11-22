@@ -7,7 +7,7 @@ reciprocal estimate. It is a necessary condition for a particular
 relative-mass construction, with no lower allocation.
 
 Write `g=log2(3)`, `h=1-g/2>0`, and take an integer `d>=2`.
-For a selected actual word from `v` to `n_j), write
+For a selected actual word from `v` to `n_j`, write
 `M=floor(log2(v))`, `A=sum(w)`, and `l=len(w)`.
 As before, deep means `floor(log2(n_j))<d*l`. The exact positive
 affine identity and integer endpoint floor give the more precise
@@ -17,7 +17,7 @@ inequality
 
 For an arbitrary positive source, let `r_t(v)` be the number of
 ones among its first `t` shortcut departure bits. For fixed
-`c>0` and `eps>0`, call band `M) exceptional at a source
+`c>0` and `eps>0`, call band `M` exceptional at a source
 if any integer `t` with `floor(c M)<=t<=M` has
 `|r_t(v)-t/2|>eps*t`. We use `0<c<1` and ignore finitely many
 initial bands. Chernoff's inequality and a finite union bound in

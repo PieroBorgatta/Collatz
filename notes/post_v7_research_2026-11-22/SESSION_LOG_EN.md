@@ -62,3 +62,28 @@ failures of growing balanced menus and is testing a distinct
 simultaneous first-arrival construction. Literature has reviewed
 the prior source index and the primary recent inputs, including
 Weaver 202/v1 and the author-pinned Sultanow revisions.
+
+## Verification phase, from 20:34 UTC
+
+The actual branching construction now reaches a fixed supplied target
+with antichain width of order `X^(21/25)`, outside the linear piece
+and fixed transient automaton classes. The proof applies the
+Krasikov–Lagarias inequalities to antichain width. A new independent
+integer coefficient vector for all 59,049 level-11 rows replaces
+dependence on the historical numerical vector. The verifier and
+compressed certificate are in the dated evidence directory.
+
+Cross-reading concentrated on the common mask across targets,
+exact terminal-bit guards, depth-and-total row orientation, and
+which lower comparisons hold for one supplied seed. The second
+actual antichain construction uses chosen varying seeds and
+therefore has a different quantifier. The weighted trace comparison
+and the positive density threshold settle explicit conditional
+interfaces while retaining their analytic premises.
+
+The local pointwise inverse operator also admits a bounded
+positive weight at the critical factor 3/2 without a floor.
+The new f3/f4 constructions progressed from individual mergers
+to exact renewal blocks preserving the same earlier companion.
+The manuscript survey was refreshed during this phase, including
+Sultanow's author repository revisions.

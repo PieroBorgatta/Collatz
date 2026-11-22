@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-22T20:07:49.620585+00:00",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "mathlib_checkout": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "lean": {
+    "scope": "The two complete actual halved-companion gates for any repeated 12 preload and any allowed final exponent. Four audited roots include exact words, positivity, smaller source, different last parents, f3 unit status and the f4 unit repair.",
+    "exit_code": 0,
+    "successful_elapsed_seconds": 68.76,
+    "command": "LEAN_PATH=<pinned compiled import cache> lean --threads=1 --tstack=65536 --root=<exits/verification> -o <work/exits/HalvedCompanionGates.olean> <exits/verification/HalvedCompanionGates.lean>",
+    "source": {
+      "path": "notes/post_v7_research_2026-11-22/exits/verification/HalvedCompanionGates.lean",
+      "sha256": "c68bd144ca01598c59a749cbdd5603ac16003fb1cc01dc5d37d05ef254f66de6"
+    },
+    "compiled_object": {
+      "path": "work/post_v7_research_2026-11-22/exits/HalvedCompanionGates.olean",
+      "sha256": "38b1640a4dbee2b63eb1cd434893d1075908e93efa8b3af794f0e756e9d40e5a"
+    },
+    "compiler_log": {
+      "path": "work/post_v7_research_2026-11-22/exits/halved_gate_attempt7.log",
+      "sha256": "81edf486d40f73e59c6499f4c7f96b8c06d771b7813af35e3009b5478bf3f8f1"
+    },
+    "audited_roots": {
+      "PostV7.HalvedCompanionGates.f3_halved_companion": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PostV7.HalvedCompanionGates.f4_halved_companion": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PostV7.HalvedCompanionGates.f3_companion_unit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PostV7.HalvedCompanionGates.f4_companion_repaired": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "imports": {
+      "CollatzShadowing.ExactCylinders": {
+        "source": {
+          "path": "lean/CollatzShadowing/ExactCylinders.lean",
+          "sha256": "a638c39aad52bfb02cc6c100424d4caf9a190c97d3767ad9c76efefd1e26b2f3"
+        },
+        "compiled_copy_matches_project_dependency": true,
+        "compiled_sha256": "f1a4ddcdda5d1a15b51ecc739cf02876e5d298f11842d9919f19d2355897b521"
+      },
+      "Mathlib.Tactic": {
+        "compiled_sha256": "2d8af3a4f68ffb1060236ae89a9c2ba2c4db68a53ba10f53fd9f07dedf00fe19"
+      }
+    },
+    "trust_boundary": "Standalone proof with pinned cached imports. No aggregate library build or independent current checker replay. The reflected source floors, peak comparison, rationally parametrized repeated-212 gates, finite release matching reduction and off-parent mass bounds are paper deductions.",
+    "compiled_object_mtime_utc": "2026-11-22T20:02:32.445711+00:00"
+  },
+  "finite_checks": {
+    "script": {
+      "path": "work/post_v7_research_2026-11-22/exits/check_exit_arithmetic.py",
+      "sha256": "c3bba5d4d5ad03986bfd6b361c795b2ae3cd0c18af98790711ad69953feb2b75"
+    },
+    "result": {
+      "path": "work/post_v7_research_2026-11-22/exits/check_exit_arithmetic.json",
+      "sha256": "d88f21697547e986811318cc4b1e7bd802b5e41eea257e75e1eaae03016c6672"
+    },
+    "optimized_result": {
+      "path": "work/post_v7_research_2026-11-22/exits/check_exit_arithmetic.optimized.json",
+      "sha256": "d88f21697547e986811318cc4b1e7bd802b5e41eea257e75e1eaae03016c6672"
+    },
+    "commands": [
+      "python3 -I -B <work/exits/check_exit_arithmetic.py>",
+      "python3 -I -B -O <work/exits/check_exit_arithmetic.py>"
+    ],
+    "results": {
+      "critical_f4_source_floor": {
+        "checked_targets": 327,
+        "expanded_reverse_states": 3696
+      },
+      "halved_gates": {
+        "cases": 256,
+        "no_observed_drop": 72,
+        "nonunit_repairs": 64
+      },
+      "mirror_prefixes": 24552,
+      "mixed_gates": 80,
+      "reciprocal_envelope": "133547/1655",
+      "release_anchor_pairs": {
+        "integer_endpoints_above_one": 127,
+        "matching_pairs": 0,
+        "max_releases": 256,
+        "proved_positive_hits_within_clock": 127,
+        "rational_anchors": 255
+      },
+      "repeated_212": {
+        "positive_mergers": 54,
+        "rational_references": 6
+      },
+      "scope": "finite exact checks",
+      "synchronized_cancellations": {
+        "unit_repairs": 288,
+        "witnesses": 576
+      },
+      "trailing_12": 29
+    },
+    "verified_at_utc": "2026-11-22T20:16:01.975314+00:00"
+  },
+  "recorded_git_head": "f6b4256ba6dc44b48636e02b1bc8971d2b525b03",
+  "canonical_import_source_base": "e8c902f"
+}

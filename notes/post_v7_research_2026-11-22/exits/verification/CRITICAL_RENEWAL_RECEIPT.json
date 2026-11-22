@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-22T20:44:20.825674+00:00",
+  "recorded_git_head": "f6b4256ba6dc44b48636e02b1bc8971d2b525b03",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "mathlib_checkout": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "lean": {
+    "scope": "All four displayed critical block pairs. Every matched observed word from s+2 implies the specified actual alternate word from s, with endpoint gap two, equal odd counts and equal shortcut clocks. The f3 run is an arbitrary natural.",
+    "source": {
+      "path": "notes/post_v7_research_2026-11-22/exits/verification/RenewingCriticalBlocks.lean",
+      "sha256": "94e837c027109e756f89cfb768659b155011f5e0121fefdc266de9bbf55e2288"
+    },
+    "compiled_object": {
+      "path": "work/post_v7_research_2026-11-22/exits/RenewingCriticalBlocks.olean",
+      "sha256": "1e5c879ee4fbbad6a9cf856f225c78acb5c9d861ac66f377e45a9926c3e7fcde"
+    },
+    "log": {
+      "path": "work/post_v7_research_2026-11-22/exits/renewing_critical_attempt5.log",
+      "sha256": "8a752940f7098d807b8b2a96c500337280059179fc4d0155007e798cace723b4"
+    },
+    "command": "LEAN_PATH=<pinned compiled import cache> lean --threads=1 --tstack=65536 --root=<exits/verification> -o <work/exits/RenewingCriticalBlocks.olean> <exits/verification/RenewingCriticalBlocks.lean>",
+    "exit_code": 0,
+    "successful_elapsed_seconds": 73.57,
+    "audited_roots": {
+      "PostV7.RenewingCriticalBlocks.f3_plus_renewal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PostV7.RenewingCriticalBlocks.f3_minus_renewal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PostV7.RenewingCriticalBlocks.f4_plus_renewal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PostV7.RenewingCriticalBlocks.f4_minus_renewal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "imports": {
+      "CollatzShadowing.LastExponentTransport": {
+        "source": {
+          "path": "lean/CollatzShadowing/LastExponentTransport.lean",
+          "sha256": "fb8d7098b576f653f0989efbdb9264f951ffd7a9eb16a0b406bd3433f9e165f0"
+        },
+        "compiled_copy_matches_project_dependency": true,
+        "compiled_sha256": "10af637d1bb7a199231e5eff43bc5efb18dd058e0f2c78349f45b409c3d5278b"
+      },
+      "Mathlib.Tactic": {
+        "compiled_sha256": "2d8af3a4f68ffb1060236ae89a9c2ba2c4db68a53ba10f53fd9f07dedf00fe19"
+      }
+    },
+    "trust_boundary": "Standalone kernel check with pinned cached imports. Infinite macro-language exclusion, unit repair and peak and homogeneous-prefix gain bounds are paper deductions. No independent aggregate checker replay."
+  },
+  "finite_checks": {
+    "script": {
+      "path": "work/post_v7_research_2026-11-22/exits/check_critical_renewals.py",
+      "sha256": "cc4b8281745e7dec42d002ae0d02e98d40673c097b99e628a3a58e0291a30d94"
+    },
+    "script_support": {
+      "path": "work/post_v7_research_2026-11-22/exits/check_affine_release_clocks.py",
+      "sha256": "c7a758431bf2f988a6b9e06a319825d20ae1fd35dad695338a2462f814ce2f32"
+    },
+    "result": {
+      "path": "work/post_v7_research_2026-11-22/exits/check_critical_renewals.json",
+      "sha256": "37bed846ebb84447d1fe1435ed785e0934f8a430d1ea22b28625bef9e2404925"
+    },
+    "optimized_result": {
+      "path": "work/post_v7_research_2026-11-22/exits/check_critical_renewals.optimized.json",
+      "sha256": "37bed846ebb84447d1fe1435ed785e0934f8a430d1ea22b28625bef9e2404925"
+    },
+    "commands": [
+      "python3 -I -B <work/exits/check_critical_renewals.py>",
+      "python3 -I -B -O <work/exits/check_critical_renewals.py>"
+    ],
+    "results": {
+      "no_descent_sequences": 516,
+      "repaired_units": 1727,
+      "returns": 10968,
+      "scope": "finite exact checks",
+      "sequences": 3768,
+      "terminal_mergers": 3768
+    }
+  }
+}

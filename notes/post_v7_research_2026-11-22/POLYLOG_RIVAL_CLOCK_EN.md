@@ -40,7 +40,7 @@ passages. Its exceptional fraction on the source band is at most
 `C [sqrt((M+2) ln(M+2)/(L_M+1)) 2^(-kappa L_M)
     +(M+2)^(-N)+R_M^(-1)]`.
 
-In particular it is `O(M^(-q))` with `q=kappa B-1/2>1),
+In particular it is `O(M^(-q))` with `q=kappa B-1/2>1`,
 after taking `N>q+2` and `R_M>=M^(q+2)`. This is an estimate
 for the specific failure set of the passage construction. The
 later parts of the argument use the actual blocks of that
@@ -65,8 +65,8 @@ Every subsequent large-rank block starts at a value
 `eta<=tau`. All these states stay below `v^theta`.
 A final small-rank block starts in a shell of rank
 less than `S_M=O(ln M)` and lasts at most `S_M` steps.
-The elementary per-step bound `T(u)<=2u) puts its entire
-height below `2^(2S_M)), also below `v^theta` for large `M`.
+The elementary per-step bound `T(u)<=2u` puts its entire
+height below `2^(2S_M+2)`, also below `v^theta` for large `M`.
 Halving at a dyadic endpoint satisfies the same bound.
 Thus the first visit to the specified high target cannot occur
 anywhere between the first crossing and the constructed terminal
@@ -87,18 +87,18 @@ There is no independence assumption after the first block.
 
 ## 2. The resulting lower clocks
 
-For a good rival let `u=T^t(v)<(ln v)^B) be the constructed
+For a good rival let `u=T^t(v)<(ln v)^B` be the constructed
 physical visit. The homogeneous multiplier through time `t`
 is `3^s/2^t`, where `s` counts its odd departures.
 Since this is an initial part of the actual first arrival,
-its correction product lies in `[1,exp(27)]).
+its correction product lies in `[1,exp(27)]`.
 Using `1<=u< (ln v)^B` and the quantitative clock gives
 
 `s = (c_*/2) ln v + O_B(sqrt(ln v lnln v))`.
 
 For example the identity follows by taking logarithms of
 `u=v 3^s 2^(-t) P` and using
-`(c_* ln2-1)/ln3=c_*/2).
+`(c_* ln2-1)/ln3=c_*/2`.
 The remaining actual segment must climb from `u` to
 `n_j`. At an odd step `T(x)+1=(3/2)(x+1)`; at an even
 step the shifted value cannot increase. Its number of odd
