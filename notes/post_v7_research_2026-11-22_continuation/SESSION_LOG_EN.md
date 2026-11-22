@@ -67,3 +67,23 @@ two thirds of the canonical trace increment on unit sources.
 Independent review confirmed the limit order and the odd-unit
 normalization. This becomes the main limit theorem to audit
 against the closest primary precedents and finite evidence.
+
+## Closing at the user's request
+
+The user asked to stop and summarize. The session was
+closed at 21:55:10 UTC on 22 November according
+to the execution clock, 2434 seconds after its
+registered continuation start. The original target
+deadline remains recorded for context. All three
+collaborators were active and were interrupted at closure.
+
+Since the first checkpoint the work added the exact
+trace limit and its independently replayed high cuts,
+the empirical workload bracket, the exact comparable-band
+optimum in the limit, and its strict improvement over
+the first-exit layer in one octave. The primary height
+process supplied a simpler late-state justification
+for the asymptotic proof. The independent phase audit
+checked the ordinary first-hit clock histogram and its
+normalization. The finite optimum evaluator and an
+effective error for that optimum remain next steps.

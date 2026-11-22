@@ -5,17 +5,19 @@ layer realizes an exact fraction of the canonical trace
 increment in the limit. The fraction is \(2/3\) for unit
 sources and one for all odd sources. Finite height bands
 have a universal profile. This paper deduction uses
-external weighted-density and marked-clock laws, exact
-parity and the elementary power-cutoff screen.
+external weighted-density and height-process laws, exact
+parity, and a fair prefix tail.
 
 Lagarias and Weiss use a geometric valuation walk for
 excursions. Valbuena gives the weighted predecessor mean
 and the trace, and Weaver records its odd normalization.
-Here the event is the last actual high odd state on a
+Weaver's signed one-step harmonic flux has limit \(d/2\)
+for all odds. Here the event is the last actual high odd state on a
 marked first arrival.
 [Lagarias and Weiss, *The 3x+1 Problem: Two Stochastic Models*](https://doi.org/10.1214/aoap/1177005779) ·
 [Valbuena, Theorems 14 and 16](https://doi.org/10.5281/zenodo.23025885) ·
-[Weaver, equations (23)–(24) and (27)](https://rstation.ai/problems/collatz/papers/12/v1)
+[Weaver, equations (23)–(24) and (27)](https://rstation.ai/problems/collatz/papers/12/v1) ·
+[Weaver, weighted entry, Section 2 and equation (6)](https://rstation.ai/problems/collatz/papers/176/v1)
 
 ## Actual cut and limit
 
@@ -83,6 +85,12 @@ octave, with
 \]
 For each fixed \(j\) this width coefficient is the
 same in \([2^jX,2^{j+1}X)\), normalized by \(X\).
+Writing \(M=\max(0,M^+)\), the width moment is
+\(\int_1^2 q(z)\,dz=\tfrac13\mathbb E e^{-M}\).
+A finite exact calculation brackets the unit-width
+coefficient divided by \(\Delta\) between
+\(0.06588679\) and \(0.06588696\).
+[Finite Lindley replay](verification/check_lindley_profile.py)
 
 Valbuena's \(h(r)=dr\beta_r/2\) and
 \(\omega(p)p/y=3p/(3p+1)\) now give
@@ -173,38 +181,41 @@ geometric law for \(A_i\). At those times the log of the
 multiplier is \(S_n\). The strong law gives \(S_n\to-\infty\),
 so the future supremum is attained and \(q_J(z)\downarrow q(z)\).
 
-Cover the source band by the finitely many intersecting
-complete dyadic bands. In each first high block the actual
-affine correction is at most two outside the power-cutoff
-exception. The exact parity census and the fair fractional
-moment bound for \(F_j\) give a total exception count of
-\(O_R(X\rho^J)\) for some absolute \(\rho<1\), to impose
-\(F_j<1/(4R)\) at all \(J<j\le\lfloor\log_2 v\rfloor\).
-Outside these exceptions, all first-block shortcut states
-after \(J\) stay below \(X\). Later high blocks have
-height \(o_R(X)\). The same bound applies after the power
-witness through first arrival provided
-\(\tau_y(v)\le\mu\ln v+L\sqrt{\ln v}\) with an arbitrary
-fixed \(L\), by the witness-time estimate.
+Set \(k=\lfloor\log_2 X/2\rfloor\). Through this clock
+the actual correction is \(1+O((\ln X)/\sqrt X)\) because
+\(T^i(v)\ge v2^{-i}\). To have a high odd state at
+\(J<j\le k\) thus requires \(F_j\ge1/(2R)\).
+The exact parity census on the finitely many covering
+dyadic bands and the fair fractional-moment bound
+give an exception count \(O_R(X\rho^J)\) for some
+absolute \(\rho<1\).
 
-The marked ordinary clock law for fixed \(A\) gives
-an upper-tail source count whose limsup divided by \(X\)
-tends to zero as \(L\to\infty\). For its terminal clock,
-enter the fixed ordinary cutoff \(\max(y,p)\). The first
-visit to \(y\) and the first eventual minimum both occur
-in bounded ordinary suffix time on the mark, since the
-finitely many qualifying entrances have fixed futures.
-The minimum is attained in the suffix, because all
-earlier states exceed the entrance value. The joint
-terminal-label and ordinary clock law applies to this
-invariant mark. Natural-density counts transfer to
-\([X,RX)\) by subtraction. Thus taking first \(X\to\infty\)
-and then \(J,L\to\infty\) proves the claimed finite-band
-limits. Count errors also bound raw errors by \(y/X\)
-per omitted start. Vanishing-fraction masks on the
-covering dyadic bands cost \(o_R(X)\) starts.
-[Leen, Brownian descent, v2, Theorems 3–4(a) and Remark 7.6](https://doi.org/10.5281/zenodo.23269488) ·
-[Power cutoff and late-height control](POWER_CUTOFF_PEAK_EN.md)
+For later times use Leen's height-process proposition.
+Outside \(o_R(X)\) starts in the compact scaled band,
+all shortcut times \(j\ge k\) through the first
+eventual minimum have height \(o_R(X)\): uniformly
+through that minimum the log height is
+\(\ln v-jd/2+O_{\Pr}(\sqrt{\ln v})\).
+On the mark, first \(y\) and the eventual minimum
+are both in the suffix after first ordinary entrance
+at or below \(\max(y,p)\). The portion from the
+minimum to a later first \(y\), if any, has bounded
+height because there are finitely many qualifying
+entrances. Earlier first hits already lie in the
+controlled prefix. Ordinary intermediate images
+are at most twice the next shortcut state.
+This qualitative height input suffices for fixed
+targets. The separate power-cutoff proof can
+replace it given just a marked ordinary clock
+tail, and gives the stronger power-small exception
+used for the finite construction.
+
+Take \(X\to\infty\), then \(J\to\infty\).
+Count errors bound raw errors by \(y/X\) per omitted
+start. Vanishing-fraction masks on the covering
+dyadic bands cost \(o_R(X)\) starts.
+[Leen, Brownian descent, v2, Section 7.4, height-process proposition](https://doi.org/10.5281/zenodo.23269488) ·
+[Quantitative power cutoff](POWER_CUTOFF_PEAK_EN.md)
 
 ## Full-cut tail and evaluation of the profile
 
@@ -247,3 +258,13 @@ Here the strict survival condition is
 \(A_1>\log_2(3z)+M'/\ln2\), so the floor includes
 the exact equality case. Consequently \(q(2z)=q(z)/2\),
 which gives the dyadic profile and the first-octave share.
+
+
+For the width moment, condition on \(a=3e^{M'}\)
+and put \(P=2^{\lfloor\log_2 a\rfloor}\). On
+\([1,2]\), the reciprocal of \(2^{\lfloor\log_2(az)\rfloor}\)
+changes from \(1/P\) to \(1/(2P)\) at \(z=2P/a\).
+Its integral is \(1/a\), including the case when \(a\)
+is an exact power of two and the change is at the upper
+endpoint. Average
+over \(M'\) to obtain the formula.

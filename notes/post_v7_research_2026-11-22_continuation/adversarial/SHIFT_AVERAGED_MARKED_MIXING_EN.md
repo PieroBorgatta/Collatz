@@ -193,3 +193,74 @@ passage exception and geometric estimates, and a scalar
 lower bound for \(F_T\) on the same source band. In
 particular the argument does not identify a target-dependent
 size where that scalar lower bound first holds.
+
+## Matching lower bound for the averaged pair failure
+
+The dependence on the modulus in the pair input is sharp
+even after shift averaging. For every integer \(Q\ge2\)
+and \(t\ge1\),
+\[
+ \bar\epsilon_t(Q)\asymp
+ \min\left\{1,\sqrt{\frac{1+\ln Q}{t+1}}\right\}
+\]
+with absolute constants. The upper bound is the uniform
+pair estimate above. The lower bound follows from the
+exact cylinder law and the positive-level embedded walk.
+
+First take \(Q=2^K\), \(K\ge1\). Choose the shift \(D\)
+uniformly in \([0,2^K)\) and the original source \(V\)
+independently Haar. The residues of \(V,V+D\) modulo
+\(2^K\) are independent uniform. Their first \(K\)
+parity words are therefore independent and fair, even
+though the infinite trajectories are coupled. The
+canonical level at time \(K\) is
+\[
+ s=\left|\sum_{i=1}^K U_i\right|,
+\]
+where the \(U_i\) are independent with probabilities
+\(1/4,1/2,1/4\) on \(-1,0,1\). The second moment is
+\(K/2\) and the fourth moment is
+\((3K^2-K)/4\). By Cauchy–Schwarz,
+\[
+ \Pr(s\ge\sqrt K/2)\ge 1/12,
+\]
+since the expectation of \(s^2\) on this event is at
+least \(K/4\).
+
+If \(s>0\), counted absorption has not occurred at
+time \(K\). Condition on the fixed value of \(D\) and
+the actual prefix of the canonical process. The future
+labels are still fair. Until the first return to zero,
+the positive-level embedded walk is a symmetric nearest-
+neighbor walk. Its number of moves is at most the
+number of elapsed shortcut steps, since holding steps
+only consume additional time. If \(W_n\) is the ordinary
+symmetric walk from zero, reflection gives the identity
+\[
+ \Pr_s(\text{no return to zero in the first }n\text{ moves})
+    =\Pr(1-s\le W_n\le s).
+\]
+Summing the central binomial masses in that interval
+gives a lower bound \(c\min(1,s/\sqrt{n+1})\) with an
+absolute \(c>0\). In detail, each compatible-parity
+integer of size at most a sufficiently small fixed
+multiple of \(\sqrt{n+1}\) has probability at least
+a constant times \(1/\sqrt{n+1}\), by the central
+binomial estimate. For \(s\ge1\), the displayed interval
+contains order \(\min(s,\sqrt{n+1})\) such integers,
+up to absolute changes for bounded \(n\).
+
+For \(t\ge K\), apply this with \(n=t-K\), and average
+the positive fraction of states with \(s\ge\sqrt K/2\).
+This gives \(c'\min(1,\sqrt{K/(t+1)})\).
+For \(t<K\) the same independence of the first \(t\)
+parity words already gives nonzero level with probability
+at least \(1/12\). For arbitrary \(Q\ge2\), retain only
+the first \(2^{\lfloor\log_2 Q\rfloor}\) shifts in its
+average, a fraction at least one half, and apply the
+dyadic result. Exact finite residue realization transfers
+every fixed \(t\) statement to any aligned source octave
+with at least \(t\) free bits. The lower bound concerns
+counted fusion. A particular marked-label difference
+may be small on some nonabsorbed pairs.
+[Leen, canonical cylinders and the embedded level walk, Sections 2–3](https://doi.org/10.5281/zenodo.23268755)

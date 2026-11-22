@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-22T21:37:14+00:00",
+  "recorded_git_head": "c1e5417568f81f168277bcbccc452ab76f06259f",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "mathlib_checkout": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "scope": "Reflected even-departure budget for exact arrival at minus one, parity lift from a signed anchor, uniqueness of odd and shortcut clocks from a common affine slope, and exact even-departure counts on eight rational residual prefixes.",
+  "source": {
+    "path": "notes/post_v7_research_2026-11-22_continuation/exits/verification/SignedCompanionBudgets.lean",
+    "sha256": "44c12e1f549c2d14dd958cd66f7d0b5231e135c703fba6dc2fc5f632cb84856c"
+  },
+  "compiled_object": {
+    "path": "work/post_v7_research_2026-11-22_continuation/exits/SignedCompanionBudgets.olean",
+    "sha256": "2dd061a9a193f6c0ed2a74c4a3e54ad61869bf86dbb3b7805240fcdd82159efb"
+  },
+  "log": {
+    "path": "work/post_v7_research_2026-11-22_continuation/exits/signed_budgets_attempt2.log",
+    "sha256": "8737cf8bf1d75f934a5f8e318ad0157afcc62c83be8aa2b42b534d42f960687f"
+  },
+  "command": "LEAN_PATH=<first-session compiled exits plus pinned compiled import cache> lean --threads=1 --tstack=65536 --root=<continuation exits/verification> -o <continuation work/exits/SignedCompanionBudgets.olean> <continuation exits/verification/SignedCompanionBudgets.lean>",
+  "exit_code": 0,
+  "successful_elapsed_seconds": 17.28,
+  "audited_roots": {
+    "PostV7.SignedCompanionBudgets.signed_return_even_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PostV7.SignedCompanionBudgets.scaled_anchor_lift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PostV7.SignedCompanionBudgets.shortcut_slope_unique": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "PostV7.SignedCompanionBudgets.late_release_even_ticks": []
+  },
+  "compiled_import_sha256": {
+    "AffineReleaseClock": "9e4c49934c1a402de37e54f29dcf911a72491ddb88e918ab86fd82029c803091",
+    "Mathlib.Data.Nat.Factorization.Basic": "d069f246f0586ff03ecf2cd9527511194b86debec68c3450f8df9914e47313cb"
+  },
+  "earlier_affine_release_receipt_sha256": "867205b9fd76d9ae6ccac6d9b83bc14c146b227cbe2b5bf0718e00bc40485c8e",
+  "trust_boundary": "Standalone Lean kernel check over pinned cached imports. The positive-orbit programming and finite pool, the signed cycle comparison and its growing-window application, and the external analytic depth estimates are paper deductions."
+}
