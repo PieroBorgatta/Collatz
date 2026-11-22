@@ -123,8 +123,9 @@ divergent unit. Every other block in \(\mathcal B\) starts its
 alternate with exponent at least two. The repaired unit is at
 most \((3b-5)/4<b\), remains positive and follows the same orbit.
 This proves the claim with the original seed comparison. For a
-later fixed merger, deleting that initial step preserves its
-different last parent and subtracts the omitted clock. For equal
+later fixed merger with a nonempty remaining alternate word,
+deleting that initial step preserves its different last parent
+and subtracts the omitted clock. For equal
 unrepaired gains, omitting exponent \(e_0\ge2\) gives repaired
 relative gain \(2^{e_0}/3\).
 

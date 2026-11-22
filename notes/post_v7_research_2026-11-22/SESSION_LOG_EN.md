@@ -126,9 +126,34 @@ The finite onset comparison separates the scalar marked clock
 count from a periodic coalescence error for all prefix marks.
 An exact six-clock diagnostic gives a large failure fraction at
 the tested range, so it does not yet give an effective peak
-cutoff for a small density increment.
+cutoff for a small density increment. An independent forward
+enumeration agreed with all 72 bounded inverse weight optima
+from the two finite paths and two mask choices.
 
 The compiled-scope receipts were checked against their matching
 source and log hashes. Together they cover 50 named declarations
 in 21 standalone files, split across 29 main, 12 exit, and nine
 adversarial roots. The compiled dependency graphs were reused.
+The final full refresh of primary archive queries completed
+at 21:06:38 UTC. The recorded primary versions and revisions
+matched the earlier evening check.
+The targeted 21:10:04 UTC reread found Sultanow's 21:08:52
+roadmap commit. Its manuscript matched v4j byte for byte.
+The finite \(g_2\) correlation identity was proved directly
+and checked through depth eight. It leaves the fixed-pilot
+boundedness question open.
+The 21:13:09 UTC endpoint query found a new Fourier Wren
+discussion on rational parity-word complexity. The author
+claims effective constants from a first-repeat lower bound.
+The primary text was read at its main inequalities. It adds
+no estimate for actual off-parent arrival mass.
+
+## Session closed
+
+The final wall-clock reading was 21:14:11 UTC (22:14:11 Europe/Rome).
+The measured duration from 19:14:07 UTC was 7204 seconds.
+All four research roles contributed to the completed local record.
+The published PDF manifest passed for versions v1 through v7.
+The standalone CollatzShadowing snapshot was clean at 8960565.
+The dated materials and local evidence were preserved on the
+research branch, with the pre-existing work directory retained.

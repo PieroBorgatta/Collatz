@@ -25,9 +25,10 @@ gives the exact recurrence
  R_{k,z}(y)=z R_{k,z}(2y)
        +\mathbf 1_{y\equiv2\ (3)}R_{k-1,z}((2y-1)/3).
 \]
-In particular the row vanishes on the nonunits at positive
-depth, type one has \(R_{k,z}(y)=zR_{k,z}(2y)\), and type
-two has \(R_{k,z}(y)=R_{k-1,z}(I_1(y))+z^2R_{k,z}(4y)\).
+At positive depth the row vanishes on residues divisible
+by three. For \(y\equiv1\bmod3\) it satisfies
+\(R_{k,z}(y)=zR_{k,z}(2y)\), and for \(y\equiv2\bmod3\) it satisfies
+\(R_{k,z}(y)=R_{k-1,z}(I_1(y))+z^2R_{k,z}(4y)\).
 For \(M_k=R_{k,z}(-1)\) one obtains
 \[
  M_k=M_{k-1}+z^2R_{k,z}(-4),\qquad M_0=1.

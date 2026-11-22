@@ -81,9 +81,17 @@ of shallow actual first arrivals retained in this band
 with peaks at most \(RT\). A target-dependent polylogarithm
 times \(T^{-1}\) suffices.
 
-Under the same height and onset conditions used in the
-marked catalogue proof, the retained actual unit starts
-have fraction at least
+Use \(T\) large enough for Shaik's construction and the
+height estimates in the catalogue proof. The first block
+has correction at most two. Later high blocks and the
+low blocks stay below \(T/2\). The final continuation,
+when needed, starts at a polylogarithmic height and has
+at most \(C\sqrt{\ln T\,\ln\ln T}\) ordinary departures
+because \(H>0\) supplies the Gaussian window. Its fourfold
+per-step height envelope is also below \(T/2\) for all
+sufficiently large \(T\). These geometric size conditions
+use no residue or marked-count convergence. The retained
+actual unit starts have fraction at least
 \[
  \frac14 F_T-Q\varepsilon_t-\frac{C_\phi Q}{T}
              -C\lambda^K-e_M-\eta_M-u_{M,y}.

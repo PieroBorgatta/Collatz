@@ -5,6 +5,7 @@ import hashlib
 import struct
 from collections.abc import Sequence
 from decimal import Decimal, localcontext
+from fractions import Fraction
 from pathlib import Path
 
 
@@ -65,7 +66,9 @@ def approximate_vector(level: int, coefficients: tuple[int, int, int]) -> tuple[
     raise RuntimeError('power iteration did not find a usable vector')
 
 
-def verify_rows(level: int, weights: Sequence[int], coefficients: tuple[int, int, int]) -> tuple[int, int]:
+def verify_rows(
+    level: int, weights: Sequence[int], coefficients: tuple[int, int, int]
+) -> tuple[int, int, Fraction, int]:
     modulus = 3**level
     if len(weights) != modulus // 3 or min(weights) <= 0:
         raise ValueError('wrong number of weights or a nonpositive weight')
@@ -79,6 +82,9 @@ def verify_rows(level: int, weights: Sequence[int], coefficients: tuple[int, int
 
     minimum = None
     minimizer = None
+    relative_numerator = 1
+    relative_denominator = 1
+    relative_minimizer = None
     for m in range(2, modulus, 3):
         left = COEFFICIENT_DENOMINATOR * weight(m)
         right = even * weight(4 * m)
@@ -96,8 +102,11 @@ def verify_rows(level: int, weights: Sequence[int], coefficients: tuple[int, int
             raise ArithmeticError(f'nonpositive exact slack {margin} at residue {m}')
         if minimum is None or margin < minimum:
             minimum, minimizer = margin, m
-    assert minimum is not None and minimizer is not None
-    return minimum, minimizer
+        if relative_minimizer is None or margin * relative_denominator < left * relative_numerator:
+            relative_numerator, relative_denominator, relative_minimizer = margin, left, m
+    if minimum is None or minimizer is None or relative_minimizer is None:
+        raise ArithmeticError('no principal row was checked')
+    return minimum, minimizer, Fraction(relative_numerator, relative_denominator), relative_minimizer
 
 
 def main() -> None:
@@ -129,13 +138,14 @@ def main() -> None:
             parser.error('certificate size does not match the requested level')
         weights = [value for value, in struct.iter_unpack(f'>{integer_code}', payload)]
         search = 'exact replay only'
-    minimum, minimizer = verify_rows(level, weights, coefficients)
+    minimum, minimizer, relative_minimum, relative_minimizer = verify_rows(level, weights, coefficients)
     if args.output is not None:
         args.output.write_bytes(payload)
     print(f'k={level}, gamma={numerator}/{denominator}, {search}')
     print(f'coefficients={coefficients}, denominator={COEFFICIENT_DENOMINATOR}')
     print(f'rows={len(weights)}, min_weight={min(weights)}, max_weight={max(weights)}')
     print(f'min_integer_margin={minimum}, residue={minimizer} PASS')
+    print(f'min_relative_margin={relative_minimum}, residue={relative_minimizer} PASS')
     print(f'big-endian {integer_code} weights SHA256={hashlib.sha256(payload).hexdigest()}')
 
 

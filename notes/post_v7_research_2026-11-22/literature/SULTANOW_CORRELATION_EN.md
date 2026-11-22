@@ -198,3 +198,46 @@ bound the full energy of the `g_d` recursion. The missing
 quantitative renewal control remains open. A second session
 reader checked the precision shift, distinct numerators,
 cross-fibre spacing and the two exponential factors.
+
+## Late roadmap at 21:08:52 UTC
+
+The follow-up commit fca9cc6120abd2eac99d5ed7ef0c127c3d2332c8
+adds a research roadmap and its index link. The manuscript
+source is byte-identical to the pinned v4j source, with
+SHA-256 7db8ff43eee710cd8524f7d68d353732bd7f9475a839ea2855060fb05898f096.
+The roadmap sets the first pilot as a uniform bound for the
+specific \(g_2(x)=4x+1\), and proposes a renewal separation
+and a finite exact-total experiment.
+[Primary commit and roadmap diff](https://github.com/Sultanow/collatz/commit/fca9cc6120abd2eac99d5ed7ef0c127c3d2332c8)
+
+Its identity \(C_n(g_2)=C_n(x\mapsto x+1/2)\) follows
+directly from the fair doubling recurrence. The left
+integral is supported on \(x\equiv1\bmod3\), where
+\(f_n(x)=f_n(2x)/2\). Substitute \(y=2x\). On the resulting
+class \(y\equiv2\bmod3\), one has
+\(f_n(y+1/2)=f_n(2y+1)/2\) by the same recurrence.
+This is the support of the right integral, so the identity
+holds at every positive depth.
+An exact integer replay agreed at depths one through eight.
+Its work log sultanow_roadmap_identity.log has SHA-256
+ec2955b73b2fcbff0b2037ace2f7222258363915b05df212479187a7012d1f34.
+
+This particular translation cannot be an exact branch-pair
+intertwiner. A translation requires the same depth and
+total \(D\) on the two branches. Its numerator at scale
+\(2^D\) is the difference of the weighted ternary offsets
+with binary exponents \(D-D_i\). At the last differing
+exponent, all later terms cancel and the smaller differing
+power of two occurs once, with odd coefficient. Its
+exponent is at most \(D-2\), because the two differing
+exponents are distinct and both at most \(D-1\). Hence
+every nonzero exact translation has binary valuation at
+most \(-2\), whereas \(1/2\) has valuation \(-1\).
+The roadmap's fixed-translation pilot is outside the exact
+intertwiner mechanism used in the uniform counterexample.
+Its boundedness still needs a separate estimate.
+
+With the roadmap's factor \(3^{k+r}\) in its exact-total
+count, the preceding partial bound becomes
+\((2^d+2^{-d})(k+1)/3\). In that normalization the proof
+has neither decay in \(r\) nor a uniform bound in \(k\).

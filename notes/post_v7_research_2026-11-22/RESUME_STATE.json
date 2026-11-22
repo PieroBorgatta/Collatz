@@ -1,14 +1,32 @@
 {
-  "state": "in progress",
+  "state": "complete",
   "started_at_utc": "2026-11-22T19:14:07Z",
   "deadline_utc": "2026-11-22T21:14:07Z",
+  "finished_at_utc": "2026-11-22T21:14:11Z",
+  "elapsed_wall_seconds": 7204,
   "requested_wall_seconds": 7200,
   "baseline": "e8c902f",
   "branch": "codex/post-v7-research-2026-11-22",
   "agents": ["coordinator", "exits", "adversary", "literature"],
   "primary_question": "Exact parity-prefix rarity for actual deep relative-mass catalogues with recurrent branching.",
   "external_atom_target_replay": "historical incomplete 57/323, not restarted",
-  "last_checkpoint": "full parity-prefix budget, actual KL antichains with exact certificate, and protected growing catalogues",
+  "local_checkpoints": ["f6b4256", "8260b0a", "3934b0c"],
+  "last_checkpoint": "full parity-prefix budget, physical first-exit antichains, critical logarithmic floor, and density-marked actual catalogues",
   "verification_phase_started_utc": "2026-11-22T20:34:07Z",
-  "next_verification": "finish independent audit, bind Lean and exact replay receipts, commit the dated findings"
+  "consolidation_started_utc": "2026-11-22T20:59:07Z",
+  "primary_source_refresh_utc": "2026-11-22T21:06:38Z",
+  "primary_targeted_spot_check_utc": "2026-11-22T21:13:09Z",
+  "local_verification": {
+    "lean_standalone_modules": 21,
+    "lean_named_roots": 50,
+    "krasikov_level_11_exact_rows": 59049,
+    "krasikov_level_14_exact_rows": 1594323,
+    "critical_floor_reflected_rows": 27,
+    "critical_floor_initial_representatives": 2187,
+    "independent_weight_optimum_replays": 72
+  },
+  "open_main_question": "Quantitative off-parent gain at a common finite cutoff on one supplied trajectory.",
+  "next_research": "Bound the scalar marked clock count and finite coalescence error on a supplied segment, then compare with exact weighted optimization.",
+  "next_note": "QUANTITATIVE_MARKED_ONSET_EN.md",
+  "final_audit": "FINAL_AUDIT_EN.md"
 }

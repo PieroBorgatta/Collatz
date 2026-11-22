@@ -147,8 +147,14 @@ positive constants apart from the external trace floor,
 \]
 The lower bound uses one sufficiently large common peak cutoff and
 actual antichains, with ordinary clocks in the stated Gaussian
-windows for each fixed target. The upper bound uses the full
-canonical trace. In particular the deletion of any one common
+windows for each fixed target. The upper bound uses harmonicity,
+the unit floor, and \(h(u)\le\kappa u\,d(u)\). For each finite
+family of off-parent basins, disjointness and finite additivity
+bound its summed densities by \(d(n_j)-d(n_{j-1})\).
+The same bound holds for the nonnegative series by increasing
+finite subsets. Thus this upper comparison does not need
+countable additivity of the predecessor-density partition.
+In particular the deletion of any one common
 zero-fraction mask schedule preserves a fixed fraction of the full
 supremum under these inputs. The cutoff onset can depend on the
 finite observed segment and on the masks.

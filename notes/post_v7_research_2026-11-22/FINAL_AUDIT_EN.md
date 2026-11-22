@@ -48,6 +48,10 @@ The two-stream comparison uses \(1^\infty\), \(10^\infty\) and
 \(\lfloor \lfloor\log_2 v\rfloor/6\rfloor\) pieces. The realized
 paths, final parents, distinct sources across target budgets and
 total exact weights were checked after recovering the optimum.
+An independent forward census recreated the eligible source
+poset and computed the exact same 72 target optima. It used
+an explicit segmentation dynamic program for the mask in
+place of the backward replay's direct stream parser.
 The table gives rounded gain divided by the initial seed.
 
 | Seed | Peak exponent | All deep | Outside the two-stream mask |
@@ -65,16 +69,24 @@ useful accumulated lower estimate. Its guaranteed mass at
 target \(y\) is proportional, up to the programming loss, to
 \(b y^{-\gamma}X^{\gamma-1}\le b/y\). Reciprocal heights are
 summable along the observed injective segment, uniformly in its
-length. The density-marked approach can produce positive relative
-gain on a fixed supplied segment with positive density increment,
+length. Under the reciprocal-cut result, pushing a full
+conserved power capacity close to exponent one forces the
+capacity prefactor to grow at least as \(1/(1-\gamma)\).
+Optimizing the resulting count-to-reciprocal proxy at height
+\(X\) gives at best \(O(1/\ln X)\). The density-marked
+approach can produce positive relative gain on a fixed
+supplied segment with positive density increment,
 but gives a telescoping quantity bounded in total. The protected
 one-target construction uses varying seeds and is subject to its
 separate count and clock guards.
+[Reciprocal-cut and prefactor argument](adversarial/ACCELERATED_RECIPROCAL_CUTS_EN.md)
 
 | Work-only artifact | SHA-256 |
 |---|---|
 | [weighted_segment_probe.py](../../work/post_v7_research_2026-11-22/weighted_segment_probe.py) | 73fc8e7d2d59bd2f256872c642ff9a9c6edc224e9199dbee419b84097b0d31b2 |
 | [weighted_segment_probe.log](../../work/post_v7_research_2026-11-22/weighted_segment_probe.log) | e8c04255fd5f8e98f6aeaa28e1fd684791d0d4c6b788e04b358617345a952467 |
+| [replay_weighted_segment_forward.py](../../work/post_v7_research_2026-11-22/replay_weighted_segment_forward.py) | 0e23a1dec3f4fb95345a9c09a854efcdf891787750e2d64a816414e945d7db6b |
+| [weighted_segment_forward.log](../../work/post_v7_research_2026-11-22/weighted_segment_forward.log) | 4e8dc2d411a4ec71af5a2f4c9485cf36b0d20775008e73654337d9c7c3aa3f5d |
 
 ## Literature and next comparison
 

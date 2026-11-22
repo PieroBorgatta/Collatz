@@ -78,6 +78,12 @@ is \(B\rho^{-n}(a/v)^\gamma\). It also holds at an intermediate
 vertex of arm \(n\), since that vertex has the mass of the
 arm endpoint and its height is no greater.
 
+The minimum exact normalized row slack gives a sharper
+uniform \(\rho-1\). The level-14 replay gives
+\(45790625754127/996774414475329536\).
+The clock constant remains large even with this improvement.
+[Normalized slack replay](literature/EXACT_KL_CERTIFICATES_EN.md)
+
 The mass remaining at endpoints after \(n\) full arms without
 a physical exit is at most
 \[

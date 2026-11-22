@@ -8,7 +8,8 @@ The density results use external analytic papers.
 
 Eldar Sultanow's *Same Shadows, Different Forests: Cycles and Basin
 Densities of Collatz-Type Maps* is publicly posted as version 3 on
-19 November after submission on 17 November. The publisher served
+19 November after submission on 17 November. Crossref registered
+the v3 DOI on 20 November at 01:11:50 UTC. The publisher served
 the abstract and metadata, while its direct PDF request returned
 HTTP 403. The matching full TeX and PDF are in the author's repository
 at commit `e53135ffdd28e60114aaf2d8118605b92b9337a3`, whose subject is
@@ -20,6 +21,7 @@ backward levels, and the appendix reducing the contribution of the
 first-passage tail to a uniform-integrability condition. Its finite
 1097-cycle census retains the bound of 40 shortcut steps and
 `|c|<=1000`. [Publisher v3](https://doi.org/10.20944/preprints202610.2552.v3)
+[Crossref v3 record](https://api.crossref.org/works/10.20944/preprints202610.2552.v3)
 [Publisher v2](https://www.preprints.org/manuscript/202610.2552/v2)
 [Pinned v3 source](https://github.com/Sultanow/collatz/blob/e53135ffdd28e60114aaf2d8118605b92b9337a3/07%20Basins%20of%20Attraction/docs/main.tex)
 

@@ -16,6 +16,26 @@ The finite checks do not formalize the elimination argument.
 | 11 | `841/1000` | 59,049 | 1,641,367,477 | 13,954,484,783,134 | 152,195 |
 | 14 | `872/1000` | 1,594,323 | 5,666,911,581 | 9,470,085,324,126 | 3,257,816 |
 
+The verifier also computes the least normalized slack by
+comparing each integer margin divided by its own left-hand
+side `Qc_m`. This removes the loss from applying the maximum
+weight to every row.
+
+| Level | Exact minimum normalized slack | Residue |
+|---:|---:|---:|
+| 11 | `63572935065163/834338130717835264` | 121,424 |
+| 14 | `45790625754127/996774414475329536` | 3,206,552 |
+
+Writing this minimum as `epsilon`, every actual transition
+row of the [first-exit flow](../KRASIKOV_EXIT_CUT_EN.md)
+satisfies `Z(z)>=(1+epsilon)c(z)` at the corresponding
+checked exponent. This allows `rho=1+epsilon` in its
+clock and exponent-reserve estimates. For a fixed root the
+resulting sufficient asymptotic arm-count coefficient of
+`ln X` is approximately 2,087 at level 11 and 2,786 at
+level 14. These logarithmic budgets are far above the
+separate short-clock scale.
+
 The minimum weight is `2^24` in both checks. The three
 coefficient numerators are `(1338527839,3371990820,6040217955)`
 at level 11 and `(1282222957,3342052614,6116619135)` at level
@@ -66,6 +86,10 @@ larger instance. Use `--output <path>` to save the generated
 vector. The alternative `--certificate <path>` performs only
 exact checking of stored big-endian positive weights, with
 the byte width inferred from the level and file size.
+The normalized slack is reported in both modes. The session
+ran both saved certificates with `python3 -OB` and retained
+the exact outputs as `kl_level11_normalized_replay.log`
+and `kl_level14_normalized_replay.log` in the same work directory.
 
 The session retained both vectors under
 `work/post_v7_research_2026-11-22/literature/`.

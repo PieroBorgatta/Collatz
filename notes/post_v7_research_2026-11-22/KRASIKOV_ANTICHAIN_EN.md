@@ -10,6 +10,8 @@ above by \(X^{1+o(1)}\), outside a specified bandwise linear piece
 criterion. They can simultaneously evade every fixed transient
 binary prefix automaton and the logarithmic gap cap. The gain lower
 bound from this count decays with the source scale.
+The final section strengthens the construction to exponent
+\(109/125\) and logarithmic arrival clocks by using first-exit flow.
 
 ## The Krasikov–Lagarias inequalities for antichain width
 
