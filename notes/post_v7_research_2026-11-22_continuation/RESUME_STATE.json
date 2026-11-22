@@ -1,0 +1,12 @@
+{
+  "state": "in progress",
+  "baseline": "c1e5417",
+  "branch": "codex/post-v7-research-2026-11-22-continuation",
+  "started_at_utc": "2026-11-22T21:14:36Z",
+  "deadline_utc": "2026-11-22T23:14:36Z",
+  "requested_wall_seconds": 7200,
+  "agents": ["coordinator", "exits", "adversary", "literature"],
+  "primary_question": "Quantitative central-window off-parent mass on supplied actual targets from a finite lower-scale certificate.",
+  "prior_external_atom_replay": "Historical incomplete 57/323, not restarted",
+  "opening_priority": "Prove finite marked-clock transport, compare synchronization inputs, and audit physical peak and parent conditions."
+}
