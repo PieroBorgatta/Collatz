@@ -1,0 +1,64 @@
+# Research log, 22 November 2026
+
+The timed session began at 19:14:07 UTC (20:14:07 Europe/Rome). The
+120-minute deadline is 21:14:07 UTC (22:14:07 Europe/Rome). Elapsed time is
+wall time for the coordinated session. Four agents are active, including the
+coordinator. The other roles are paired exits, adversarial research, and
+primary literature.
+
+## Opening minutes
+
+The canonical repository was on `codex/post-v7-research-2026-11-17` at
+`e8c902f`, with no tracked changes and a pre-existing untracked `work/`.
+No later local Git tip extended that checkpoint. The new local branch is
+`codex/post-v7-research-2026-11-22`. The standalone export was clean at
+`8960565`. The previous synthesis, audit, refined precision and front map
+supply the current mathematical boundaries. The external 57/323 replay is
+historical and incomplete.
+
+## Primary question, selected during the opening survey
+
+Can exact source-band parity counts prove an upper relative-mass bound for
+actual off-spine first arrivals in languages with recurrent branching?
+A proof must combine (i) a dyadic prefix contained in each actual deep
+arrival, (ii) uniform counting of that prefix in the actual source band,
+(iii) a catalogue-independent source multiplicity bound, and (iv) the
+already established shallow bridge. It must cover some genuinely branching
+families beyond the earlier fixed-period templates and give an explicit
+criterion for growing exponent caps or forbidden parity patterns. It must
+state every realized arrival and last-parent guard. A counterexample to
+the candidate implication would be guarded catalogues with summably rare
+source prefixes and unbounded relative mass divided by the observed seed.
+
+The planned comparison is with Terras's classical parity vector counting,
+the earlier depth13 packing and coded-word obstruction, and newly indexed
+work on first-arrival clocks, reciprocal cuts and target-specific density.
+Early hypotheses and proposed quantitative thresholds are provisional.
+
+## First research checkpoint, around 20:04 UTC
+
+The source-mask theorem now combines the full shortcut departure
+length `M=floor(log2(v))` with the exact first-arrival catalogue.
+The shallow complement is paid by the ternary quadratic row energy.
+The resulting fixed-dictionary piece cutoff is linear in `M`.
+The deep constant from the elementary weighted count is `104/7`
+times `b exp(27)`. A separate exact run comparison handles growing
+gap caps and transient finite automata. An exact CRT bridge now
+gives genuine first arrivals outside every fixed transient mask
+through growing inverse trees, with summable relative mass due to
+the gain of those trees.
+
+The first standalone Lean pass covers the source band bijection,
+actual mass, full departure word, finite DFA comparison, fixed-total
+numerator spacing, shallow energy interface, weighted tags and
+deterministic stream decoding. These are named finite arguments
+using compiled project dependencies. The finite Python replay checks
+8,191 band lifts, 65,535 compositions and 20,145 guarded arrivals.
+The immutable PDF manifest check returned OK for v1 through v7.
+
+Exits has proved and locally checked guarded half-source mergers
+for selected gates. Adversarial research has identified precise
+failures of growing balanced menus and is testing a distinct
+simultaneous first-arrival construction. Literature has reviewed
+the prior source index and the primary recent inputs, including
+Weaver 202/v1 and the author-pinned Sultanow revisions.
