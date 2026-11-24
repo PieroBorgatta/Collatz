@@ -1,0 +1,92 @@
+{
+  "baseline_commit": "8feb4e7",
+  "matched_outputs": [
+    {
+      "path": "work/post_v7_research_2026-11-24_703_scale/partial_19_5.json",
+      "matched_path": "work/post_v7_research_2026-11-24_703_scale/partial_19_5_optimized.json",
+      "bytes": 50325,
+      "sha256": "e5452d01881c6bf7b7adc87d72a9867587813ecb7b78eaa629d19e25b365c9f3"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24_703_scale/partial_19_6.json",
+      "matched_path": "work/post_v7_research_2026-11-24_703_scale/partial_19_6_optimized.json",
+      "bytes": 50569,
+      "sha256": "b298270d479c9333e0b73e6e754ef10e57127d78c1c6730739b24b0038197907"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24_703_scale/partial_20_5.json",
+      "matched_path": "work/post_v7_research_2026-11-24_703_scale/partial_20_5_optimized.json",
+      "bytes": 52225,
+      "sha256": "0a46989d67fd1ec714083a7d8b976eb33d50fce287ad5bed9a82620d6d28b85d"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24_703_scale/partial_20_6.json",
+      "matched_path": "work/post_v7_research_2026-11-24_703_scale/partial_20_6_optimized.json",
+      "bytes": 52712,
+      "sha256": "ec31434637dd44424eb1f7d6b4d01d00b36606440d70abbf8fe76f59e0109d8a"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24_703_scale/flow_19.json",
+      "matched_path": "work/post_v7_research_2026-11-24_703_scale/flow_19_optimized.json",
+      "bytes": 48592,
+      "sha256": "40b03dc20794b0e6d3c07df07251e0d6e251c1ac5725afc5ae4c078e16d74db7"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24_703_scale/flow_20.json",
+      "matched_path": "work/post_v7_research_2026-11-24_703_scale/flow_20_optimized.json",
+      "bytes": 49809,
+      "sha256": "3c190ac3a94042f3cc92f36ca9c3db93a137eb2619fe129f74da2d4d1ec2a485"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24_703_scale/flow_crosscheck.json",
+      "matched_path": "work/post_v7_research_2026-11-24_703_scale/flow_crosscheck_optimized.json",
+      "bytes": 2066,
+      "sha256": "0ee9e14996b3f633513dc54ecbbec563ec20bc7214ca616c079a5238829df562"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24_703_scale/entrance_transfer.json",
+      "matched_path": "work/post_v7_research_2026-11-24_703_scale/entrance_transfer_final_optimized.json",
+      "bytes": 24033,
+      "sha256": "4c87f9ac5c3b1eb251727623b43a44036d85af745bc4d8f98d2fecab7f3bd923"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24_703_scale/scalar_constants.txt",
+      "matched_path": "work/post_v7_research_2026-11-24_703_scale/scalar_constants_optimized.txt",
+      "bytes": 536,
+      "sha256": "ef6ef51f84e8246c9719924e439f437b4d71d55231ff96c23c98285c98ee7c51"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24_703_scale/upcrossings.txt",
+      "matched_path": "work/post_v7_research_2026-11-24_703_scale/upcrossings_optimized.txt",
+      "bytes": 109,
+      "sha256": "c7a80a71bb108d4192a3a2d82192d829110cb83508dd8e28cd60f2409a8d336a"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "notes/post_v7_research_2026-11-24_703_scale/verification/check_entrance_transfer.py",
+      "bytes": 8744,
+      "sha256": "b902d12c2c35718d0fe330b19fd27657f770ee71d507a189c9e1e3ecffc07bdf"
+    },
+    {
+      "path": "notes/post_v7_research_2026-11-24_703_scale/verification/check_fixed_mark_upcrossings.py",
+      "bytes": 3077,
+      "sha256": "a54eedde208ae5ab6801fd60162ae5cd6fefce1e600646f086eba44277319b22"
+    },
+    {
+      "path": "notes/post_v7_research_2026-11-24_703_scale/verification/check_scalar_pieces.py",
+      "bytes": 3838,
+      "sha256": "1334c9690e1126198c521bf7389e2b45a8b3c8656e4c540b26a90bd6d5d44ce6"
+    },
+    {
+      "path": "notes/post_v7_research_2026-11-24_703_scale/verification/compare_shared_brackets.py",
+      "bytes": 3272,
+      "sha256": "a0559e09b8e725db1e95176c92fb28a8fad627d3903de6ca86372b9bbfe2ac8a"
+    },
+    {
+      "path": "notes/post_v7_research_2026-11-24_703_scale/verification/verify_excursion_flow.py",
+      "bytes": 13449,
+      "sha256": "8438bf0fcd64586a1a1a7c301c77751e53ce65d935fbbb2dee2910101b8137c2"
+    }
+  ]
+}

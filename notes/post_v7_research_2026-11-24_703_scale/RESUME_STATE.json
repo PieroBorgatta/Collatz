@@ -1,0 +1,27 @@
+{
+  "state": "completed",
+  "baseline_commit": "8feb4e7",
+  "branch": "codex/post-v7-research-2026-11-24",
+  "fixture": "The 51 odd edges of the first odd descent from 703 to 157.",
+  "scales": [524288, 1048576],
+  "ordinary_peak_cap_multiples": [5, 6],
+  "shared_prefix_budgets": [8, 12, 16],
+  "verified": {
+    "closed_per_mark_optima": 204,
+    "closed_common_optima": 4,
+    "independent_optimum_and_cut_bracket_pairs": 624,
+    "unresolved_candidates_at_budget_12": 0,
+    "matched_exact_output_pairs": 10,
+    "bottom_zero_marks_positive_at_both_top_scales": 9,
+    "published_pdf_hashes_checked": 7
+  },
+  "paper_deductions": [
+    "Absolute first-exit surplus is monotone in the ordinary peak cap.",
+    "Finite entrance comparison has sharp additive constants for arbitrary labels and for fixed mark mixtures.",
+    "Uniform raw upcrossing return contraction fails even in a prescribed fixed mark."
+  ],
+  "open_analytic_inputs": [
+    "Numerical stopped Fourier constants for the additive fine mixing and a complete effective asymptotic scalar onset.",
+    "Unclipped canonical occupation on the fixed-mark upward crossing class."
+  ]
+}
