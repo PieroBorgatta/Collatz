@@ -258,6 +258,12 @@
       "bytes": 36161,
       "sha256": "c222930117f6895692367cfcf5f352bdd625caa41f2e5a361791c992bbbfa47b",
       "matched_path": "work/post_v7_research_2026-11-24/excursion_703_cap6_primal_dual_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/brute_force_excursion_validation.json",
+      "bytes": 1100,
+      "sha256": "9bfec42995c9148112cca80e95b411b9d5bda9361d2d7565800c08f78ec3d4a5",
+      "matched_path": "work/post_v7_research_2026-11-24/brute_force_excursion_validation_optimized.json"
     }
   ],
   "retained_deeper_outputs": [

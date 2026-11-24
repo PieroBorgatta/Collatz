@@ -340,3 +340,12 @@ The closing GitHub name query returned 30 repositories. One tracked change conce
 The other two changed repository heads were an application workflow rename and an experimental cycle-search log. The nine named GitHub histories queried in the structured refresh retained the same head commits as at 08:35.
 [Exact application workflow commit](https://github.com/KROL9654654/Collatz-lab/commit/d87f53edb3728649537469f924cb364e9f8b1a4f) ·
 [Exact cycle-search log commit](https://github.com/egbenedict/collatz-research/commit/ce2e94789b48ff279e376c1a0bcc8e435e4d8f94)
+
+At 09:13 UTC a targeted repeat fetched the latest 100
+rStation papers and 100 discussions. The paper
+version identities and the discussion revisions and
+comment counts agree with the 09:00 structured
+refresh. The pinned ancestor declaration remained
+the latest file-scoped GitHub commit in its repository.
+This last check is limited to these three endpoints.
+[Final targeted primary receipts](../../../work/post_v7_research_2026-11-24/literature/final_targeted_primary_check.json)

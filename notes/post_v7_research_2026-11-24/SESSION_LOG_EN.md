@@ -150,3 +150,25 @@ The shared intervals and complete uncompressed
 ordinary primal and dual give the same marked optima
 and first-exit weights. Every new excursion output
 has an exact matching optimized replay.
+
+## Final evidence review
+
+The additional subset search agrees at the three
+common-target fixtures. It checks 101,268 decision
+nodes using actual ordinary-map comparability.
+The verification manifest contains 44 byte-matched
+output pairs. All seven local Lean sources and 24
+named declarations agree with the preserved axiom
+log. Static links, the new scripts and the original
+37-entry source ledger pass the final consistency
+check. The 09:13 repeat finds no further version
+changes at its three targeted primary endpoints.
+The final model replay reintegrates the 25 retained
+depth-24 capped cells at forward horizon 320 and
+matches both outward endpoints. The reproduction
+guide distinguishes that calculation from the
+common-depth independent cell check at depth 16.
+All seven published PDF hashes pass. The separate
+library remains clean at its opening checkpoint.
+
+The research session closed at 09:18:01 UTC (10:18:01 Europe/Rome). The measured elapsed duration was 7,206 wall-clock seconds. All three collaborating lanes completed before closure.

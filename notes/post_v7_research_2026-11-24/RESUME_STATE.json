@@ -1,14 +1,45 @@
 {
-  "state": "in progress",
+  "state": "completed",
   "baseline": "3f97b65",
   "branch": "codex/post-v7-research-2026-11-24",
   "started_at_utc": "2026-11-24T07:17:55Z",
   "deadline_utc": "2026-11-24T09:17:55Z",
   "requested_wall_seconds": 7200,
-  "agents": ["coordinator", "adversary", "exits", "literature"],
+  "agents": [
+    "coordinator",
+    "adversary",
+    "exits",
+    "literature"
+  ],
   "primary_question": "Exact finite comparable-band antichain optima and finite upper/lower calibration from observed entrances.",
-  "verified_local_checkpoints": ["559a5ca", "ce29fcc", "df6905c"],
+  "verified_local_checkpoints": [
+    "559a5ca",
+    "ce29fcc",
+    "df6905c",
+    "d652769",
+    "c945955",
+    "95703e3",
+    "c80357a"
+  ],
   "review_stage_started_at_utc": "2026-11-24T08:37:55Z",
   "review_focus": "Independent input and proof audit, exact replays, source provenance, and local consolidation.",
-  "prior_external_atom_replay": "Historical incomplete 57/323, not restarted."
+  "prior_external_atom_replay": "Historical incomplete 57/323, not restarted.",
+  "final_audit_started_at_utc": "2026-11-24T09:02:55Z",
+  "new_evidence": {
+    "matched_exact_output_pairs": 44,
+    "lean_checked_declarations": 24,
+    "lean_source_files": 7,
+    "published_pdf_hashes_checked": 7,
+    "first_excursion": "All 37 layers of 27 to 23 at X=2^17, closed with a common twelve-odd-step prefix graph at cap 6X.",
+    "second_excursion": "All 51 layers of 703 to 157 at X=2^17 independently checked at caps 5X and 6X.",
+    "original_source_entries_rechecked": 37
+  },
+  "next_steps": [
+    "Repeat the shared prefix and independent checks on the fixed 703 segment at X=2^19 and 2^20 under caps 5X and 6X.",
+    "Extract numerical constants for the relative scalar passage and small-modulus transfer to turn entrance certificates into quantitative onsets.",
+    "Control the fixed-mark trace tail on upward valuation-one edges and determine the incoming first-order cap loss."
+  ],
+  "ended_at_utc": "2026-11-24T09:18:01Z",
+  "elapsed_wall_seconds": 7206,
+  "ended_at_europe_rome": "10:18:01"
 }

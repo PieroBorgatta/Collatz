@@ -292,6 +292,16 @@ at \(B=2^{17}\) for the complete mark at 157
 finds 3,743 marked starts among 66,560 odd
 inputs, with suffix-weight mean about 0.05599572.
 
+A third exact check builds the pairwise comparability
+graph by stepping the ordinary map. It searches
+compatible subsets at the three common-terminal
+fixtures, using the sum of the weights of the
+remaining candidates as its branch upper bound.
+The graph components contain up to 46 candidates.
+Across the three fixtures it checks 101,268 search
+nodes and reproduces each exact optimum and cut.
+[Independent compatible-subset search](../../work/post_v7_research_2026-11-24/check_excursion_subsets.py)
+
 From the repository root, the shared prefix
 checks run without a completed reference:
 

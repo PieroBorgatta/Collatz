@@ -77,9 +77,13 @@ python3 notes/post_v7_research_2026-11-24/adversarial/verification/check_mixed_t
 ```
 
 The C++ capped charge arguments are odd inverse depth
-and base-two logarithm of the odd height cap. Use depth
-24 and cap argument one, with forward horizon 320 in
-the integrator, to replay the narrower \(6X\) enclosure.
+and base-two logarithm of the odd height cap. For the
+narrower \(6X\) enclosure, generate new cells at depth
+24 and cap argument one, then integrate at forward
+horizon 320. Omit the optional Python cell audit for
+this deeper replay. When supplied, its depth must match
+the depth used to generate the cells. The command above
+compares the two algorithms at depth 16.
 The default no-cap search and independent exact bracket
 commands are documented in the adversarial numerical
 receipt. A separate stationary replay evaluates the
