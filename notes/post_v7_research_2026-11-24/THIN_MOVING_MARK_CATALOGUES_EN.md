@@ -102,6 +102,16 @@ retained rows for every allowed initial word.
 [Bondareva, Luchin and Salikhov, Theorem 1](https://www.mathnet.ru/eng/cheb619) ·
 [Weaver, Paper 202 v1, octave rounding in §3](https://rstation.ai/problems/collatz/papers/202/v1)
 
+An exact finite replay tests all 16 combinations of four
+integer anchors and four row offsets at each of the five
+ratios \(1+2^{-j}\), \(j=2,\ldots,6\). At \(R=65/64\),
+each tested block of 15,601 rows has at least 116 retained
+rows, exceeding the conservative grid lower bound of 112.
+The finite check uses cubed integer inequalities for the
+buffered radius. The uniform initial-phase assertion in
+the proof follows from the translated grid estimate.
+[Nominal-radius replay](verification/check_nominal_radius_rows.py)
+
 ## Exact paths, upper clocks and the sharp peak
 
 On every retained row the previous balance argument

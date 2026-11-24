@@ -21,6 +21,15 @@ ordinary trajectory may have a physical peak ceiling.
   steps per start proves a strict advantage over the cut
   at all three pairs. With cap \(6X\), sixteen steps close
   all three brackets. [Partial-prefix certificate](FINITE_PREFIX_BRACKETS_EN.md)
+- A contiguous twelve-edge marked segment from 27 tests
+  the same certificate at two additional source scales.
+  Sixteen odd steps close all 24 intervals. The optimum
+  strictly beats the first-exit cut in 23 cases and ties
+  it in one. At a held-out scale, twelve steps close the
+  intervals for all 37 edges before the descent below
+  27. Their exact transported gains also give a single
+  marked optimum at the terminal target.
+  [Supplied-segment pilot and full replay](SUPPLIED_SEGMENT_PILOT_EN.md)
 - First-landing atoms give actual simultaneous lower bounds
   along a supplied finite segment. An upper-clock variant
   of the previous amplification gives a cap \(6X\) and
@@ -55,6 +64,13 @@ ordinary trajectory may have a physical peak ceiling.
   [Thin-band bounds](THIN_BAND_RESONANCES_EN.md) ·
   [Nonconcavity](adversarial/LOG_BAND_OPTIMUM_NONCONCAVITY_EN.md) ·
   [Peak overshoots](PEAK_OVERSHOOT_CONSTANT_EN.md)
+- The general trace payoff has a sharp saturation law.
+  The canonical inverse ray visits the stationary trace
+  support in the sense of finite subsequential limits.
+  An independent count multiplier gives a differentiable
+  limit for the joint gain and count objective.
+  [Saturation and inverse rays](literature/SATURATED_SINK_LAW_EN.md) ·
+  [Gain versus source count](adversarial/MIXED_COUNT_AND_GAIN_EN.md)
 
 ## Trace, clocks and effective transfer
 
@@ -91,7 +107,9 @@ ordinary trajectory may have a physical peak ceiling.
   scale exponents and several attachments from one narrow
   source band. [Sequential attachment](exits/SEQUENTIAL_OFF_PARENT_GAINS_EN.md) ·
   [Prescribed dyadic gains](exits/DYADIC_SCALE_OFF_PARENT_GAINS_EN.md) ·
-  [Attachments before descent in expanding cylinders](exits/PREDESCENT_ATTACHMENT_CATALOGUES_EN.md)
+  [Attachments before descent in expanding cylinders](exits/PREDESCENT_ATTACHMENT_CATALOGUES_EN.md) ·
+  [Target-window exclusion](exits/TARGET_WINDOW_EXCLUSION_EN.md) ·
+  [Later ordered return](exits/LATE_ORDERED_RETURN_AFTER_EXCLUSION_EN.md)
 
 ## Evidence and next questions
 
@@ -103,10 +121,10 @@ integers and rationals, including outward error bounds where
 indicated. The historical external atom-audit replay stopped
 at 57 of 323 modules. It has not been restarted in this study.
 
-The immediate reproducible next experiment is to take a
-longer supplied marked segment, measure its verified low
-entrances and apply partial-prefix brackets to the same
-targets across several source bands. Practical estimates
+The immediate reproducible next experiment is to repeat
+the segment and low-entrance calibration on the
+51-edge excursion from 703 to 157, including a tighter
+cap and weak marks. Practical estimates
 from the relative finite theorem require numerical bounds
 for the imported constants. The open analytic issues include
 the full-band trace tail and the exact incoming contribution

@@ -201,14 +201,73 @@ and terminal program. The expanding
 amplifier and its affine endpoint identities
 are the cited prior work.
 
+## Balancing the actual odd counts
+
+The unit repair also permits an exact count repair.
+In each stage choose \(j=3L+57\) instead. Starting
+from the unit \(a\) above, take \(K\) successive
+unit odd predecessors, each with one exponent
+from \(\{1,\ldots,6\}\). Such a predecessor exists
+because powers of two traverse all units modulo
+nine. The complete inverse word is fixed on
+the supplied cylinder and the already fixed
+class of \(b\bmod3\). Indeed \(a\) is affine
+in \(b\) with linear coefficient \(3^K\) times
+a dyadic unit. Its residue modulo \(3^{K+1}\)
+is therefore fixed. That supplies all the
+digits required for \(K\) consecutive unit
+tests modulo nine.
+
+Let \(\widehat a\) be the resulting original
+odd unit and let \(D\le6K\) be the summed
+exponents of this prepended path. The strict
+inverse height bound gives
+\[
+ 0<\widehat a<\frac{2^D}{3^K}\,a
+            < 2^{-(L+4j+1-D)}\,b .
+\]
+The new alternate path has \(K\) additional
+odd departures, so the two actual odd counts
+at their mark now agree. Its raw and ordinary
+clock saving is the same integer
+\(s'=L+4j+1-D\ge7L\). Thus its exact relative
+gain is \(2^{s'}\). The last-parent distinction
+and the first-intersection proof are unchanged.
+This uses predecessors of the repaired unit
+\(a\), after skipping the nonunit source in
+the published construction. It does not
+prepend an odd history to that nonunit.
+
+The exact recursion is now
+\(L_{\rm next}=34L+638\), so the same
+iteration and common terminal choice apply.
+On the selected large physical bands,
+\(\widehat a=2^{-s'}b+O(\exp(C L_J))\);
+the implicit additive term comes from the
+finite inverse-word constants and the
+smaller-source affine correction. The
+original \(b\) can be made to dominate
+that term on the scale \(b2^{-s'}\) by
+decreasing \(c_\varepsilon\). In that case
+the ordinary surplus of every \(\widehat a\)
+differs from that of \(b\) by at most a
+constant. Consequently the same number
+of actual pre-descent attachments, power
+gain, comparability and convergence claims
+hold with equal physical odd counts.
+
 An exact forward replay checked six distinct attachments
 across three supplied expanding words, including three
 successive marks on one observed orbit. It exercised
 the length-dependent choice in the single-stage case
 and bounded amplifier lengths in the multi-stage cases
-to keep the replay small. Every observed path stayed
+to keep the replay small. Two additional examples
+verify three balanced attachments, including two on
+one observed path and a largest raw clock saving of
+703. Every observed path stayed
 above its original through its final marked target.
-All nine original paths converged within a factor
+All fourteen original paths converged within a factor
 1.1 of the ordinary halving bound. Normal and optimized
 Python gave byte-identical outputs.
 [Exact forward replay](verification/check_predescent_attachment_catalogues.py)
+[Kernel-checked equal-count gain identity](verification/DyadicScaleGuards.lean)

@@ -301,13 +301,16 @@ def main():
     parser.add_argument("--bits", nargs="+", type=int, default=[9, 11, 13, 15, 17])
     parser.add_argument("--horizons", nargs="+", type=int, default=[4, 12, 24, 48])
     parser.add_argument("--cap", type=int, default=None)
+    parser.add_argument("--pair", nargs=2, action="append", type=int, metavar=("PARENT", "TARGET"))
     args = parser.parse_args()
     require(all(bits >= 7 for bits in args.bits), "each band must exceed the roots")
     require(all(j > 0 for j in args.horizons), "positive horizons only")
     require(args.cap is None or args.cap >= 3, "a peak cap must be at least three")
     rows = []
-    for p, y in FIXTURES:
-        require(odd_edge(p)[0] == y, ("bad excluded parent", p, y))
+    for p, y in args.pair or FIXTURES:
+        require(1 < p < 2**min(args.bits) and 1 < y < 2**min(args.bits)
+                and p % 2 and y % 2 and odd_edge(p)[0] == y,
+                ("need a positive odd parent and target below all bands", p, y))
         value = odd_edge(y)[0]
         steps = 0
         while value != 1:

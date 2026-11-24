@@ -18,6 +18,17 @@ interfaces to external analytic results.
   unresolved components with a common terminal gain
   bound and uses exact cap violations. [Complete replay](EXACT_REPLAY_EN.md) ·
   [Partial-prefix replay](FINITE_PREFIX_BRACKETS_EN.md)
+- The fixed twelve-edge pilot covers every mark at both
+  chosen scales. Sixteen odd steps suffice to close all
+  24 exact intervals with cap \(6X\), with one genuine
+  equality between the optimum and first-exit cut.
+  The two shorter-scale bottom censuses give finite
+  entrance data, including small positive masses.
+  The full first-descent segment at \(2^{17}\) gives
+  37 additional complete cases at that scale, including
+  the original \((31,47)\) fixture. The common-target
+  raw optimum strictly exceeds its cut by 16.06%.
+  [Supplied-segment pilot](SUPPLIED_SEGMENT_PILOT_EN.md)
 - Finite backward charges and capped closed branches
   provide opposite sides of the limiting numerical
   interval. Two independently written tree
@@ -99,6 +110,14 @@ upward valuation-one class. That tail remains open.
 [Trace payoff](TRACE_PAYOFF_ANTICHAINS_EN.md) ·
 [Optimizer stability](adversarial/RAW_OPTIMIZER_TRACE_RIGIDITY_EN.md) ·
 [Fixed-mark flux](FIXED_MARK_TRACE_FLUX_EN.md)
+
+The stationary payoff saturation extends to continuous
+nonnegative rewards of at most linear growth. Its
+application to oscillations of the actual canonical ray
+uses Valbuena's greatest lower semicontinuous representative
+and exact equality at positive odd integers. It makes no
+identification at other exceptional ternary points.
+[Saturation, prior source and ray deduction](literature/SATURATED_SINK_LAW_EN.md)
 
 Forward peak loss uses established ladder laws and
 the independent rational Spitzer check. The current

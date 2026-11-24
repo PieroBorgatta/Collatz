@@ -220,3 +220,55 @@ exact liminf. It gives no frequency or uniform waiting
 time for visits to a neighborhood of the floor.
 [Sharp actual trace budget](../adversarial/EXACT_ACTUAL_TRACE_CAPACITY_EN.md) ·
 [Weaver, Paper 12 v1, Theorem 9](https://rstation.ai/problems/collatz/papers/12/v1)
+
+## Saturation and optimizer rigidity for general trace payoffs
+
+Let \(g:[0,\infty)\to[0,\infty)\) be continuous with at most linear growth, and let \(\Xi_g(R;b)\) be the marked limit coefficient for the weight \(\Omega_y(v)g(h(v))\). On the units put
+\[
+ \eta_g=\operatorname*{ess\,sup}_{r}
+                 \frac{g(s(r))}{s(r)} .
+\]
+The full-Haar floor makes this finite. Haar restricted to the units and \(\nu=s\lambda_3\) have the same null sets, so either measure gives the same essential supremum. Then the sharp saturation is
+\[
+ \lim_{R\to\infty}\Xi_g(R;R)
+   =\lim_{R\to\infty}\Xi_g(R;\infty)
+   =\frac{d\,\eta_g}{2},\qquad d=\ln(4/3).                               \tag{4}
+\]
+
+For the local capped tree replace the reward of a stopped word \(w\) by
+\(\Omega_w g(s(r_w))\). Stationary harmonicity at almost every root bounds any prefix-free family by \(\eta_g s(r)\), since the essential bound holds also at all its legal residuals by the countable affine changes of variable. If \(\eta_g>0\), the set where \(g(s)/s>\eta_g-\delta\) has positive \(\nu\)-measure for each \(\delta>0\). The same Bernoulli ergodicity and gain decay used in (1) allow the stopping rule at the first such residual with \(\Omega_w\le1\). It has full conditional mass, and every finite subfamily of its leaves eventually fits in the growing capped band. Therefore the local optimum increases to \(\eta_g s(r)\) for almost every unit root, at every fixed root height \(z\ge1\). The case \(\eta_g=0\) follows directly from the upper bound.
+
+For the physical cap \(3RX\), the limiting model is integrated against \(\frac12 q(z)\,dz/z\,d\lambda_3(r)\), where \(q(z)\) is the high half-line exit factor independent of \(R\). Indeed a capped path with a true band sink cannot visit above the band's upper bound and cannot revisit the band. Monotone convergence yields the first limit in (4). The uncapped coefficient is bounded above by \(\frac12\eta_g J(\ln R)\le d\eta_g/2\) using the true-sink integral and harmonicity. This squeezes the second limit and also gives a finite-width deficit of at least \(\eta_g[d-J(\ln R)]/2\) from the common saturation value. For \(g(h)=1+\theta h\), the essential ratio supremum is \(1/\alpha_*+\theta\). For \(g(h)=h\) it is one.
+[Actual trace-payoff transfer](../TRACE_PAYOFF_ANTICHAINS_EN.md) ·
+[Exact sink deficit](../adversarial/BAND_SINK_OVERSHOOT_EN.md)
+
+The saturation also forces a property of actual selected vertices. Let \(C=dy\Lambda/2\) be the marked harmonic budget and suppose \(\eta_g>0\). In each fixed band choose actual antichains with payoff within \(o(1)\) of the capped or uncapped optimum as \(X\to\infty\). Write \(H_A=\sum_{v\in A}\Omega_y(v)h(v)\) and \(W_A=\sum_{v\in A}\Omega_y(v)g(h(v))\). The auxiliary payoff \(g_+(s)=(g(s)-\eta_g s)_+\) is nonnegative, continuous and of at most linear growth. Its stationary value is zero almost everywhere. Therefore its actual optimum tends to zero at every fixed \(R\), by the same transfer. Its contribution \(E_A\) on every chosen antichain is bounded by that vanishing optimum. Now the exact identity
+\[
+ \eta_g(C-H_A)
+  +\sum_{v\in A}\Omega_y(v)(\eta_g h(v)-g(h(v)))_+
+       =\eta_g C-W_A+E_A
+\]
+has nonnegative terms on the left. Taking first \(X\to\infty\) in the sense of upper and lower limits, then \(R\to\infty\), shows \(H_A\to C\). For every \(\epsilon>0\), the selected vertices whose ratio \(g(h(v))/h(v)\le\eta_g-\epsilon\) carry a vanishing fraction of that harmonic mass. This uses tail control over antichains and does not require a first moment of the trace over all actual sources in the band.
+
+If \(g\) is nonnegative continuous and its stationary ratio \(g(s)/s\) has infinite essential supremum, use \(g_A(t)=\min(g(t),At)\). These payoffs have saturation constants \(dA/2\), and are pointwise bounded above by \(g\). Thus the iterated lower limit of the high-band optimum for \(g\) is infinite as \(R\to\infty\). If \(g(s)\) itself is nonintegrable, the high-source optimum already diverges after the same normalization at any fixed \(R>1\), even with ordinary cap \(3RX\). Indeed the stationary model can always choose its true sink alone, so its objective with truncated payoff \(\min(g,A)\) is at least
+\[
+ \frac12\left(\int_1^R q(z)\frac{dz}{z}\right)
+          \int_{\mathbb Z_3^\times}\min(g(s(r)),A)\,d\lambda_3(r).
+\]
+The first factor is strictly positive and the second increases to infinity. This applies in particular to \(g(t)=t^p\) for \(p\ge2\), by the exact stationary integrability range. Both deductions are lower limits for the actual unbounded payoff, established using bounded or linear-growth test functions.
+[Stationary integrability threshold](https://doi.org/10.5281/zenodo.23377671)
+
+## The trace values visited along the actual inverse ray
+
+Let \(\mathcal H\) be the closed essential support of the finite random variable \(s(r)\) on Haar units. At every fixed positive odd unit root, the canonical inverse ray has almost surely exactly \(\mathcal H\) as the set of finite subsequential limits of \(h(V_i)\). The same statement holds from an off-parent mark with positive budget.
+
+First fix an open interval \(O\) with positive stationary trace mass. Choose a continuous \(0\le\psi\le1\) supported in \(O\), with \(\psi=1\) on a compact subinterval of positive stationary trace mass. For \(g(t)=t\psi(t)\), one has \(\eta_g=1\). Equation (4) gives, above any prescribed height and with the cap whose upper endpoint equals the upper end of the band, an actual finite antichain with \(g\)-payoff arbitrarily close to \(C\). Its vertices in \(O\) have total harmonic mass at least that payoff. The corresponding prefix-cylinder events under the fixed marked canonical law have probability arbitrarily close to one. Thus the ray visits \(O\) above every finite height almost surely. Nonperiodicity gives distinct vertices. A periodic starting root first leaves its cycle almost surely by the cycle product argument above, and then applies the statement at its nonperiodic state. Using a countable basis of intervals proves that each member of \(\mathcal H\) is a subsequential limit, on one event of probability one.
+
+For the reverse inclusion, use Valbuena's greatest lower semicontinuous representative \(E\) of the full-Haar density, which satisfies \(E(n)=h(n)\) at every positive odd integer. It can also be written
+\[
+ E(r)=\sup_{k\ge0}
+            \operatorname*{ess\,inf}_{x\in r+3^k\mathbb Z_3}s(x).
+\]
+Indeed the right side is lower semicontinuous and at least \(E\) by lower semicontinuity of \(E\). It is at most \(s\) almost everywhere, since the cylinders at all depths form a countable family. Thus it represents the same probability density, and maximality of \(E\) gives equality. For a positive odd unit \(n\) every sufficiently small cylinder lies on the units. For every \(\epsilon>0\) some such cylinder has essential infimum between \(h(n)-\epsilon\) and \(h(n)\). The definition of essential infimum then makes the mass of values within \(\epsilon\) of \(h(n)\) positive. This shows \(h(n)\in\mathcal H\) pointwise. Since \(\mathcal H\) is closed, no finite subsequential limit can lie outside it. In particular its infimum is \(\alpha_*\). The known unboundedness of the stationary density and the recurrence argument also recover infinite limsup.
+[Valbuena, greatest representative and arithmetic trace](https://github.com/x1xhlol/collatz-two-coordinate-obstruction/blob/a7275d5a73814d3d9a400c6fe6577de9542b03a3/paper/positive-stationary-envelope.tex#L99-L122) ·
+[Actual inverse trace oscillation prior, Weaver Paper 12 v1, Theorem 9](https://rstation.ai/problems/collatz/papers/12/v1)

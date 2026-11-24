@@ -90,3 +90,42 @@ checks agreed with their ordinary runs. The first critical
 review reread the current extra-precision atom statement
 and identified the need to spell out its bounded-prepend
 extension to the whole central total window.
+
+## 08:38–09:03 UTC
+
+The critical review checked the bounded-prepend atom
+extension against the exact Lemma 7 and proof of
+Theorem 8 in Paper 48 v2. The thin-band proof gained
+an exact nominal-radius replay. The signed-flux proof
+was checked with the explicit cutoff \(X\ge\max(y,U(y))\).
+The independent checks also covered weak and harmonic
+trace transfer, fixed and proportional caps, gain
+versus cardinality, and exact visits of the canonical
+inverse ray to stationary trace neighborhoods.
+
+The exit construction added a balanced predescent
+case whose compared starts have the same actual odd
+count. The exact replay covers nine attachments and
+fourteen starts, including three balanced marks.
+The Lean audit replayed 24 designated arithmetic
+declarations across seven files under the pinned
+dependencies. The older external 57/323-module
+attempt remains incomplete and was left alone.
+
+The 37 original source entries were checked through
+their versioned primary endpoints or exact alternate
+records. The closing literature sweep at 09:00–09:01
+UTC found one relevant newly pinned exact-depth
+ancestor declaration. The comparison records both
+its weaker exponent and its separate scope. It also
+identifies the previous versions of Elsenhans's affine
+evaluator and attributes the earlier capped-tree and
+first-landing inputs.
+
+An exact capped pilot used the first twelve consecutive
+marks from 27 at two scales. Sixteen odd steps per
+source close all 24 intervals. One optimum equals the
+first-exit cut. The pilot led to a prespecified follow-up
+with all 37 edges of the excursion, at a third scale.
+The direct common-terminal replay independently
+matches the transported sum of the marked optima.

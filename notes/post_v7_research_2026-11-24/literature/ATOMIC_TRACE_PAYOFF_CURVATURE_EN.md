@@ -137,3 +137,34 @@ At almost every ternary root no proper candidate is eligible for all sufficientl
 
 An independent arithmetic check used 500 fixed-seed finite weighted trees, including coincident thresholds and zero weights. It compared direct root charges before and after adding a candidate, then compared the exact rational height integral to the reconstruction from the mixed-step coefficients at 19 widths in both the capped and uncapped models. Both normal and optimized Python completed with identical output. The source SHA-256 is `b3a244362e378f992f852c6345476092473822ad47ee7c26c1fb708fb90ee221`. This checks the finite step algebra used in the proof.
 [Exact finite weighted step-grid replay](verification/check_weighted_curvature_grid.py)
+
+## An explicit octave jump with a small harmonic reward
+
+For \(g_\theta(t)=1+\theta t\), the root-71 shape yields an explicit positive octave atom throughout
+\[
+ 0\le\theta\le\frac{13}{8192\cdot3^8},\qquad
+ F_{g_\theta}''\{\ln2\}\ \ge\ \frac{13}{262144\cdot3^7}.
+\]
+Use the certified ternary set of Haar measure at least \(3/(8\cdot3^8)\) for the root-71 shape. Its tied multipliers at width two are \(a=64/81\) (source 55) and \(2a=128/81\) (source 109). The middle candidates are the chain at 71, 83, 73 and 97. The two-source improvement compares 55, which passes through 83 and is comparable to that middle chain, with 109 in the other branch. The middle raw value is 1, that with the lower endpoint is \(81/64\), that with the upper endpoint is \(243/256+81/128\), and that with both is \(81/64+81/128\). Thus the local raw mixed increment is \(13/256\).
+
+Intersect the certified set with \(s(r)\le8\cdot3^8\). Since \(\int s\,d\lambda_3=1\), at most \(1/(8\cdot3^8)\) of its Haar measure is lost. For any of the four subproblems the added harmonic reward is nonnegative and at most \(\theta s(r)\), by the harmonic prefix-free bound. Thus the local mixed increment decreases by at most \(2\theta s(r)\), leaving at least \(13/512\) in the displayed range. At the tied height \(1/a=81/64\), choosing first valuation four brings the forward walk below \(1/4\). The probability of thereafter staying below one is at least \(3/4\) by the mean-one maximum bound, so \(q_2(1/a)\ge3/64\). Every other term at the dyadic width in (2) is nonnegative. Integrating the witness with its odd factor \(1/2\) gives the bound.
+[Root-71 exact finite shape and ternary ball](ATOMIC_BAND_CURVATURE_EN.md) ·
+[Earlier small-reward octave witness](../adversarial/TRACE_PAYOFF_BAND_STRUCTURE_EN.md)
+
+## The cap at a fixed multiple of the band edge
+
+There is also a global atomic curvature theorem along the family with ordinary cap \(3cRX\) and band \([X,RX)\) for any fixed \(c\ge1\). Write \(\widetilde F_{g,c}(t)=\Xi_g(e^t;ce^t)\). At logarithmic source position \(x\) put \(u=t-x\). A backward word meets the upper band test and the ordinary cap when
+\[
+ u\ge \max(0,\ln a_w,L_w-\ln c),
+ \qquad L_w=\max(0,\max_{w'\preceq w}\ln a_{w'}),
+\]
+apart from null boundaries. Its other height test is \(x\ge-\ln a_w\). In the backward-charge integral the forward survival factor is \(P_c(u)=\Pr(M\le u+\ln c)\), because the future path from the charge vertex must stay below the ordinary cap. This factor follows from the same change of variables from true-sink components as in (1).
+
+At fixed \(x\) the charge subject to the candidate thresholds above is nonincreasing in \(u\ge0\) and takes values in \([0,w_0]\). Multiplying by \(P_c(u)\) and extending by zero below zero gives a row with derivative variation at most \(3w_0\). As \(x\) increases, only words with \(a_w<1\) open, each once. The candidate-specific opening threshold in \(u\) is allowed in the single-candidate bound. Multiplying a candidate marginal by \(P_c(u)\) adds at most its supremum \(w_w\) to its variation. Thus the expected total variation across the changes of the derivative rows is bounded by
+\[
+ \int\sum_{a_w<1}(3|w|+4)w_w\,d\lambda_3,
+\]
+finite uniformly in \(t\), together with a finite root boundary contribution. The cap function has an atomic derivative since the fair log-walk maximum \(M\) is attained at a finite time almost surely. Restricting at first to a fixed range of \(t\) makes each word grid locally finite almost surely. Pushing the mixed derivative forward by \((x,u)\mapsto x+u\) proves that \(\widetilde F_{g,c}''\) is purely atomic with finite total variation on the full positive half-line, supported on \(\mathcal S\cup(-\ln(c)+\mathcal S)\).
+
+The initial right slope is \(G\Pr(M\le\ln c)/2\) by local finiteness and right continuity. At \(c=1\) this is \(Gq(1)/2\), since no positive clock has log gain zero. The curve is nondecreasing and bounded for at-most-linear payoffs, by the harmonic budget, so its limiting slope at infinity is zero. Its global signed curvature therefore has mass \(-G\Pr(M\le\ln c)/2\).
+[Band-edge cap and sharp harmonic saturation](SATURATED_SINK_LAW_EN.md)

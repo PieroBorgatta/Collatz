@@ -1,5 +1,6 @@
 """Produce complete exact lower-entrance certificates on the replay targets."""
 
+from argparse import ArgumentParser
 from fractions import Fraction
 import json
 
@@ -88,13 +89,23 @@ def census(parent, target, bits):
         "mean_bottom_suffix_weights": [serialize(value / denominator) for value in sums],
         "mean_bottom_true_weights": serialize(actual_weight / denominator),
         "lambda_decimal": float(sums[0] / denominator),
-        "weighted_mean_odd_clock": float(sums[1] / sums[0]),
+        "weighted_mean_odd_clock": float(sums[1] / sums[0]) if sums[0] else None,
     }
 
 
 def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--bits", nargs="+", type=int, default=[12, 14, 16])
+    parser.add_argument("--pair", nargs=2, action="append", type=int, metavar=("PARENT", "TARGET"))
+    args = parser.parse_args()
+    require(all(bits >= 1 for bits in args.bits), "positive cutoff exponents only")
+    fixtures = args.pair or FIXTURES
+    for parent, target in fixtures:
+        require(1 < parent < 2**min(args.bits) and 1 < target < 2**min(args.bits)
+                and parent % 2 and target % 2 and odd_edge(parent)[0] == target,
+                ("need a positive odd parent and target below all cutoffs", parent, target))
     results = [census(parent, target, bits)
-               for parent, target in FIXTURES for bits in (12, 14, 16)]
+               for parent, target in fixtures for bits in sorted(set(args.bits))]
     print(json.dumps(results, indent=2, sort_keys=True))
 
 

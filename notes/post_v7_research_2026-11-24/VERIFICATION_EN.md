@@ -29,15 +29,21 @@ The `--pair PARENT TARGET` option requires the stated
 parent edge and certifies the target's nonperiodicity by
 its finite actual path to one. The broad capped verifier
 exhausts its finite physical state space.
+The twelve-edge pilot gives a second fixture with a
+complete set of explicit parent arguments. Its ordinary
+reference and uncompressed primal/dual checks agree on
+all 24 additional optima.
+[Supplied-segment replay](SUPPLIED_SEGMENT_PILOT_EN.md#replay)
 
 The local exit constructions have independent ordinary
 path replays. These commands cover the sequential,
-dyadic-scale, target-window and bridge witnesses.
+dyadic-scale, predescent, target-window and bridge witnesses.
 
 ```sh
 n=notes/post_v7_research_2026-11-24/exits/verification
 python3 "$n/check_sequential_off_parent_gains.py"
 python3 "$n/check_dyadic_scale_off_parent_gains.py"
+python3 "$n/check_predescent_attachment_catalogues.py"
 python3 "$n/check_target_window_exclusion.py"
 python3 "$n/check_near_neutral_band_bridges.py"
 ```
@@ -57,8 +63,12 @@ python3 "$n/stationary_ternary_floor.py" 9 --intervals "$w/stationary_floor_repl
 python3 "$n/check_saturation_bounds.py" "$w/stationary_floor_replay.log"
 python3 "$n/check_ternary_stopping.py" --audit-only
 python3 "$n/check_thin_band_resonances.py"
+python3 "$n/check_nominal_radius_rows.py"
 python3 "$n/check_single_resonance.py"
 python3 "$n/check_peak_ladder_constant.py"
+python3 notes/post_v7_research_2026-11-24/adversarial/verification/check_mixed_count_tradeoff.py
+python3 notes/post_v7_research_2026-11-24/adversarial/verification/check_mixed_narrow_tradeoff.py
+python3 notes/post_v7_research_2026-11-24/adversarial/verification/check_mixed_tradeoff_coverage.py
 ```
 
 The C++ capped charge arguments are odd inverse depth
@@ -68,7 +78,12 @@ the integrator, to replay the narrower \(6X\) enclosure.
 The default no-cap search and independent exact bracket
 commands are documented in the adversarial numerical
 receipt. A separate stationary replay evaluates the
-peak constants by a Spitzer series.
+peak constants by a Spitzer series. The finite nominal
+radius replay checks the buffered grid for five widths.
+It uses exact integer powers, so the narrowest default
+width takes longer. Use `--width-exponents 2 3 4 5`
+for the four faster cases. The mixed-count replay checks
+an exact branching witness and its conditional Haar tail.
 [Uncapped numerical replay](adversarial/verification/NUMERICAL_REPLAY_EN.md) ·
 [Spitzer verifier](literature/verification/check_spitzer_peak_constant.py)
 
