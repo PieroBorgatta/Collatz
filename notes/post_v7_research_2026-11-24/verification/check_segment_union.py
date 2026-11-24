@@ -8,10 +8,32 @@ from pathlib import Path
 
 from check_antichain_optima import odd_edge, power_gain, require, run_case, serialize
 from check_bottom_calibration import census
-from check_partial_optima import bracket, verify_fixture
+from check_partial_optima import bracket, segment_bracket, verify_fixture
 
 
 BRACKET_KEYS = ("lower", "upper", "first_exit_lower", "first_exit_upper")
+PRECISION = 10**15
+
+
+def shared_bracket(cases, first, cutoff, cap, horizon):
+    vertices = [first, *(case["target"] for case in cases)]
+    bounds, marks, edges, unresolved = segment_bracket(
+        vertices, cutoff, 2 * cutoff, cap, horizon, PRECISION
+    )
+    closed = strict = 0
+    for case, (_, v, _, limits) in zip(cases, marks):
+        lo, hi, cut_lo, cut_hi = limits
+        require(lo <= Fraction(case["optimum"]) <= hi
+                and cut_lo <= Fraction(case["first_exit_gain"]) <= cut_hi,
+                ("shared prefix intervals must contain the marked exact values", v, horizon))
+        closed += lo == hi
+        strict += lo > cut_hi
+    return (bounds, {
+        "observed_edges": edges,
+        "unresolved_candidates": unresolved,
+        "closed_layer_optima": closed,
+        "strict_layer_advantages": strict,
+    })
 
 
 def compare_prefixes(cases, layer_prefixes, factors, first, target, cutoff, cap, exact):
@@ -31,16 +53,20 @@ def compare_prefixes(cases, layer_prefixes, factors, first, target, cutoff, cap,
     physical_cap = None if cap is None else cap * cutoff
     output = []
     for horizon, total in zip(horizons, totals):
-        direct = bracket(first, target, cutoff, 2 * cutoff, physical_cap, horizon, 10**15)[:4]
-        for source in (total, direct):
+        direct = bracket(first, target, cutoff, 2 * cutoff, physical_cap, horizon, PRECISION)[:4]
+        shared, stats = shared_bracket(cases, first, cutoff, physical_cap, horizon)
+        for source in (total, direct, shared):
             require(source[0] <= exact[0] <= source[1] and source[2] <= exact[1] <= source[3],
                     ("combined prefix bounds must contain the completed optimum and cut", horizon))
         output.append({
             "horizon": horizon,
             "transported_layer_bounds": dict(zip(BRACKET_KEYS, map(serialize, total))),
             "direct_union_bounds": dict(zip(BRACKET_KEYS, map(serialize, direct))),
+            "shared_prefix_bounds": dict(zip(BRACKET_KEYS, map(serialize, shared))),
+            "shared_prefix_stats": stats,
             "strict_advantage_by_layers": total[0] > total[3],
             "strict_advantage_direct": direct[0] > direct[3],
+            "strict_advantage_shared": shared[0] > shared[3],
         })
     return output
 

@@ -34,6 +34,11 @@ complete set of explicit parent arguments. Its ordinary
 reference and uncompressed primal/dual checks agree on
 all 24 additional optima.
 [Supplied-segment replay](SUPPLIED_SEGMENT_PILOT_EN.md#replay)
+The shared `--segment` option yields all first-contact
+brackets from one partially observed graph. At the same
+budget it also certifies the pooled terminal gain. Run
+the two test excursions without a full reference using
+the short commands in the [shared replay](SUPPLIED_SEGMENT_PILOT_EN.md#tighter-caps-on-the-excursion-from-703).
 
 The local exit constructions have independent ordinary
 path replays. These commands cover the sequential,

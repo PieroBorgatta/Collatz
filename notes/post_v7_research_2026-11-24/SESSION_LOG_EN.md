@@ -129,3 +129,24 @@ first-exit cut. The pilot led to a prespecified follow-up
 with all 37 edges of the excursion, at a third scale.
 The direct common-terminal replay independently
 matches the transported sum of the marked optima.
+
+## 09:03–09:10 UTC
+
+The complete excursion from 27 closes all 37 layer
+intervals at twelve odd steps. The exact direct
+union and transported marked weights agree. The
+direct cutoff census also verifies the transported
+zero, first and second clock moments, the true
+correction mean and every tabulated peak tail.
+
+The closing implementation reuses one prefix graph
+for all first contacts and records the unresolved
+terminal gain just once for the pooled certificate.
+In the 27 excursion it observes 126,051 distinct
+edges at budget twelve. A separate fixed excursion,
+from 703 through its first odd descent to 157,
+replays all 51 marks under caps \(5X\) and \(6X\).
+The shared intervals and complete uncompressed
+ordinary primal and dual give the same marked optima
+and first-exit weights. Every new excursion output
+has an exact matching optimized replay.

@@ -189,6 +189,14 @@ orders zero, one and two, the true correction
 mean, and each of the seven peak thresholds.
 It finds 7,096 marked starts among 16,640 odd
 inputs and a suffix-weight mean of about 0.40649846.
+These directly verified entrances can be used as
+one certified set \(E\) for the clock-free finite
+calibration at the common target. The proof uses
+the verified entrance set and its suffixes, so the
+earliest excluded vertex need only lie below the
+common cutoff. Numerical error thresholds still
+require the constants of the relative passage input.
+[Finite calibration for certified entrance sets](EFFECTIVE_BAND_OPTIMUM_EN.md)
 
 ## Full excursion replay
 
@@ -226,7 +234,7 @@ for script, name, arguments in jobs:
     with (work / name).open("w") as output:
         subprocess.run([sys.executable, str(notes / script), *arguments, *pairs],
                        stdout=output, check=True)
-with (work / "excursion_27_union_final.json").open("w") as output:
+with (work / "excursion_27_union_shared.json").open("w") as output:
     subprocess.run([sys.executable, str(notes / "check_segment_union.py"),
                     str(work / "excursion_27_cap6_primal_dual.json"),
                     "--prefix", str(work / "excursion_27_cap6_prefix.json"),
@@ -235,13 +243,68 @@ with (work / "excursion_27_union_final.json").open("w") as output:
 PY
 ~~~
 
-The next exercise is to preselect all 51 odd edges of
-the first-descent excursion from 703 to 157. The largest
-odd state is 83,501. A common bottom cutoff \(2^{17}\)
-and source scales \(2^{19},2^{20}\) leave the entire
-supplied segment below the band. Use caps \(5X\) and
-\(6X\) to measure the effect of removing some high
-starts and paths. At \(2^{20}\) the exact tools
-should use an explicitly chosen work budget and report
-unfinished intervals if necessary.
+## One prefix graph for every mark
+
+The earlier per-mark replays each stop at their own
+target and excluded parent. Instead, stop all sources
+at their first contact with any supplied odd vertex.
+Contact at \(v_0\) rejects the source. Contact at
+\(v_i\), \(i>0\), gives its exact layer. Until a
+recorded path makes contact, every start in the
+same unresolved terminal group will have the same
+future contact. The finite certificate therefore
+charges that group's unknown gain at most once to
+the common target, regardless of the number of
+marked vertices. For any individual layer the
+terminal inequality still gives its upper bound,
+and the confirmed first contacts give the lower
+bound. The path and cap assumptions are the same
+as for the exact composition above.
+
+At \(X=2^{17}\), the shared replay from 27 closes
+all 37 intervals at twelve odd steps with 126,051
+distinct observed edges. The separate replays
+observe 4,665,183 edges when counting repetitions
+across marks. The pooled and single-target bounds
+agree at every tested horizon.
+
+## Tighter caps on the excursion from 703
+
+Use all 51 odd edges through the first odd
+descent from 703 to 157. The largest odd state is
+83,501. At \(X=2^{17}\), the shared scan closes all
+51 intervals at twelve odd steps under both caps.
+It observes 126,036 distinct edges. A second
+calculation uses the ordinary map and checks the
+uncompressed primal and dual. The gains in the
+last columns refer to the common target 157 with
+the subtree of 703 excluded.
+
+| Ordinary cap | Positive layer optima | Strict layer advantages | Common optimum | Common first-exit cut | Relative advantage |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| \(5X\) | 27 | 5 | 0.35570744 | 0.31885060 | 11.56% |
+| \(6X\) | 32 | 12 | 0.47477386 | 0.39435005 | 20.39% |
+
+At the tighter cap some starts are ineligible
+immediately because \(3v+1>5X\), in addition
+to any later cap violations. The bottom census
+at \(B=2^{17}\) for the complete mark at 157
+finds 3,743 marked starts among 66,560 odd
+inputs, with suffix-weight mean about 0.05599572.
+
+From the repository root, the shared prefix
+checks run without a completed reference:
+
+~~~sh
+n=notes/post_v7_research_2026-11-24/verification
+python3 "$n/check_partial_optima.py" --segment 27 --bits 17 --cap 6 --horizons 4 8 12 16 24 32
+python3 "$n/check_partial_optima.py" --segment 703 --bits 17 --cap 5 --horizons 4 8 12 16 24
+python3 "$n/check_partial_optima.py" --segment 703 --bits 17 --cap 6 --horizons 4 8 12 16 24
+~~~
+
+The next exercise is to retain this second fixture
+and both caps at higher scales \(X=2^{19},2^{20}\).
+Reuse the bottom cutoff \(2^{17}\) and track the
+weak marks. The shared verifier can report any
+remaining intervals at a prespecified short budget.
 [Exact output hashes](verification/REPLAY_RECEIPTS.json)

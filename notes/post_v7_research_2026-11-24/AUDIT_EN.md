@@ -28,6 +28,10 @@ interfaces to external analytic results.
   37 additional complete cases at that scale, including
   the original \((31,47)\) fixture. The common-target
   raw optimum strictly exceeds its cut by 16.06%.
+  On the 51-edge excursion from 703 both cap choices
+  independently pass the shared interval and ordinary
+  replay checks. The tighter cap gives fewer positive
+  layers and fewer strict advantages at the same scale.
   [Supplied-segment pilot](SUPPLIED_SEGMENT_PILOT_EN.md)
 - Finite backward charges and capped closed branches
   provide opposite sides of the limiting numerical
@@ -144,3 +148,13 @@ versions and failed requests, and distinguishes the
 latest journal publication from earlier manuscripts.
 [Primary source ledger](literature/RECENT_PRIMARY_EN.md) ·
 [Published archive v7](https://doi.org/10.5281/zenodo.24284425)
+
+The inverse-tree optimum recurrence and the choice
+of reciprocal weights have direct published
+precedents. The candidates for a distinct contribution
+are the two-sided certificates for partially observed
+integer graphs, the shared marked-segment certificate,
+and the marked variational uses of the analytic
+passage and trace laws. The literature check establishes
+the stated comparisons and leaves priority open.
+[Closest prior results and their scope](literature/RECENT_PRIMARY_EN.md#new-sources-closest-to-the-current-work)

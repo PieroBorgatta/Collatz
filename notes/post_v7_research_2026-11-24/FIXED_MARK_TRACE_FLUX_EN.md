@@ -36,9 +36,10 @@ identity
      \sum_{\substack{v\in A\setminus\{y\}\\U(v)\le X}}
                           \frac{h(v)}{v(3v+1)}.                            \tag{1}
 \]
-All finite collection sums converge, since the
-incoming harmonic row is finite and the reciprocal
-coefficient is comparable to the incoming one.
+Each fixed incoming row has finite harmonic mass,
+and the reciprocal coefficient is comparable to
+the incoming one. The sum over targets at most
+\(X\) therefore converges.
 
 On any actual path in the mark, the survival weight
 from its source starts at one and is multiplied at

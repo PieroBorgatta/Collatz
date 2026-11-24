@@ -222,6 +222,42 @@
       "bytes": 2034,
       "sha256": "f973fa6e36745a047ac84dfeeb83ebef17c5c093664c6dc4c2dbf9f0b06292f6",
       "matched_path": "work/post_v7_research_2026-11-24/exits/check_terminal_and_late_returns.consolidation.optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/excursion_27_union_shared.json",
+      "bytes": 14295,
+      "sha256": "270d33bb86d58c5491a0e33255dbd697732d32a7329323018d7de6ead4651f8a",
+      "matched_path": "work/post_v7_research_2026-11-24/excursion_27_union_shared_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/excursion_27_direct_shared.json",
+      "bytes": 84150,
+      "sha256": "5516c9faab230db6c97456d3dc3e33d43ce80b5bcdee68c4687ccd35e37a56d1",
+      "matched_path": "work/post_v7_research_2026-11-24/excursion_27_direct_shared_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/excursion_703_cap5_shared_scout.json",
+      "bytes": 78289,
+      "sha256": "4680d7ac0991c87ff5089e9aee0c18e47b5cef50971ae7d3c94a7f48e355d524",
+      "matched_path": "work/post_v7_research_2026-11-24/excursion_703_cap5_shared_scout_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/excursion_703_cap6_shared_scout.json",
+      "bytes": 78685,
+      "sha256": "cd2be807d740c200b99ccf6c6697f07eef7450a9d18e4edf328bce7387e0294d",
+      "matched_path": "work/post_v7_research_2026-11-24/excursion_703_cap6_shared_scout_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/excursion_703_cap5_primal_dual.json",
+      "bytes": 35883,
+      "sha256": "50769b3ae83893ea6a436a8e1ad4ce69eda147bd4f2154999e1f3bc08802d5ec",
+      "matched_path": "work/post_v7_research_2026-11-24/excursion_703_cap5_primal_dual_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/excursion_703_cap6_primal_dual.json",
+      "bytes": 36161,
+      "sha256": "c222930117f6895692367cfcf5f352bdd625caa41f2e5a361791c992bbbfa47b",
+      "matched_path": "work/post_v7_research_2026-11-24/excursion_703_cap6_primal_dual_optimized.json"
     }
   ],
   "retained_deeper_outputs": [
@@ -259,6 +295,11 @@
       "path": "work/post_v7_research_2026-11-24/segment_27_cap6_reference_optimized.json",
       "bytes": 41135,
       "sha256": "1dfb81c2a88a72de09be4248e94d8841f30eba87b869e6734f83400328fa52b5"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/excursion_703_direct_references.json",
+      "bytes": 3256,
+      "sha256": "7ed2803d2538236b67e79c1d409850c2139fe7e9d7335c6e02bc8ff45c140857"
     }
   ],
   "lean": {

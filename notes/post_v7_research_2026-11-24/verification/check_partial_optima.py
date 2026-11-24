@@ -41,9 +41,8 @@ def trace_through_prefix(source, observed, known):
         known[node] = trace
 
 
-def bracket(p, y, low, high, cap, horizon, precision):
+def prefix_groups(low, high, cap, horizon, traces):
     sources = [v for v in range(low + 1, high, 2) if v % 3]
-    traces = {y: (y, 0, 0, y, y), p: None, 1: None}
     observed = explored_edges(sources, traces, horizon)
     for v in sources:
         trace_through_prefix(v, observed, traces)
@@ -57,31 +56,64 @@ def bracket(p, y, low, high, cap, horizon, precision):
     _, witness, charges = optimize(weights, links, {v: model[v][0] for v in weights})
     groups = defaultdict(Fraction)
     cut_groups = defaultdict(Fraction)
-    confirmed_count = 0
-    unresolved_count = 0
+    counts = defaultdict(int)
     for v, charge in charges.items():
         terminal = traces[v][0]
         groups[terminal] += charge
         if traces[observed[v][0]][4] < low:
             cut_groups[terminal] += weights[v]
-        if terminal == y:
-            confirmed_count += 1
-        else:
-            unresolved_count += 1
+        counts[terminal] += 1
+    witness_groups = defaultdict(Fraction)
+    for v in witness:
+        witness_groups[traces[v][0]] += weights[v]
+    require(groups == witness_groups, "the witness must attain each separate group optimum")
+    return groups, cut_groups, counts, len(observed)
+
+
+def bracket(p, y, low, high, cap, horizon, precision):
+    traces = {y: (y, 0, 0, y, y), p: None, 1: None}
+    groups, cut_groups, counts, observed_size = prefix_groups(low, high, cap, horizon, traces)
     lower = groups.pop(y, Fraction(0))
     cut_lower = cut_groups.pop(y, Fraction(0))
-    require(lower == sum((weights[v] for v in witness if traces[v][0] == y), Fraction(0)),
-            "confirmed witness does not attain its lower bound")
+    confirmed_count = counts.pop(y, 0)
     uncertain = unknown_upper(groups, y, precision)
     cut_upper = cut_lower + unknown_upper(cut_groups, y, precision)
     return (lower, lower + uncertain, cut_lower, cut_upper,
-            confirmed_count, unresolved_count, len(groups), len(observed))
+            confirmed_count, sum(counts.values()), len(groups), observed_size)
 
 
 def unknown_upper(groups, target, precision):
     rounded = sum((precision * Fraction(target, terminal) * gain).__ceil__()
                   for terminal, gain in groups.items())
     return Fraction(rounded, precision)
+
+
+def segment_bracket(vertices, low, high, cap, horizon, precision):
+    """Certify all first contacts and the common terminal from one prefix graph."""
+    first, *targets = vertices
+    target = targets[-1]
+    traces = {v: (v, 0, 0, v, v) for v in targets}
+    traces.update({first: None, 1: None})
+    groups, cuts, counts, edges = prefix_groups(low, high, cap, horizon, traces)
+    known = {
+        v: (groups.pop(v, Fraction(0)), cuts.pop(v, Fraction(0)), counts.pop(v, 0))
+        for v in targets
+    }
+    combined_lower = combined_cut_lower = Fraction(0)
+    factor = Fraction(1)
+    layers = []
+    for p, v in reversed(list(zip(vertices, targets))):
+        lower, cut_lower, confirmed = known[v]
+        upper = lower + unknown_upper(groups, v, precision)
+        cut_upper = cut_lower + unknown_upper(cuts, v, precision)
+        layers.append((p, v, confirmed, (lower, upper, cut_lower, cut_upper)))
+        combined_lower += factor * lower
+        combined_cut_lower += factor * cut_lower
+        factor *= power_gain(1, odd_edge(p)[1])
+    combined_upper = combined_lower + unknown_upper(groups, target, precision)
+    combined_cut_upper = combined_cut_lower + unknown_upper(cuts, target, precision)
+    return ((combined_lower, combined_upper, combined_cut_lower, combined_cut_upper),
+            list(reversed(layers)), edges, sum(counts.values()))
 
 
 def full_reference(p, y, low, high, cap):
@@ -145,23 +177,68 @@ def verify_fixture(parent, target):
         state = odd_edge(state)[0]
 
 
+def first_descent_segment(start):
+    require(start > 1 and start % 2, "the first-descent start must be odd and greater than one")
+    vertices = [start]
+    for _ in range(4096):
+        vertices.append(odd_edge(vertices[-1])[0])
+        if vertices[-1] < start:
+            return vertices
+    raise ArithmeticError("first odd descent was not observed within 4,096 odd steps")
+
+
+def run_segment(vertices, bits, cap, horizons):
+    low = 2**bits
+    require(max(vertices) < low, "the observed segment must be below the source band")
+    physical_cap = None if cap is None else cap * low
+    require(physical_cap is None or 3 * max(vertices[:-1]) + 1 <= physical_cap,
+            "the observed segment must fit under the common peak cap")
+    keys = ("lower", "upper", "first_exit_lower", "first_exit_upper")
+    rows = []
+    for horizon in horizons:
+        bounds, layers, edges, pending = segment_bracket(
+            vertices, low, 2 * low, physical_cap, horizon, 10**15
+        )
+        rows.append({
+            "horizon": horizon, "observed_odd_edges": edges, "unresolved_candidates": pending,
+            "combined": dict(zip(keys, map(serialize, bounds))),
+            "marks": [{"parent": p, "target": y, "confirmed_candidates": n,
+                       **dict(zip(keys, map(serialize, limits)))}
+                      for p, y, n, limits in layers],
+        })
+    return {"segment": vertices, "scale_bits": bits, "cap_multiple": cap, "brackets": rows}
+
+
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--bits", nargs="+", type=int, default=[11, 13, 15])
     parser.add_argument("--horizons", nargs="+", type=int, default=[1, 2, 4, 8, 16, 32, 64])
     parser.add_argument("--cap", type=int)
-    parser.add_argument("--pair", nargs=2, action="append", type=int, metavar=("PARENT", "TARGET"))
+    fixture_args = parser.add_mutually_exclusive_group()
+    fixture_args.add_argument("--pair", nargs=2, action="append", type=int,
+                              metavar=("PARENT", "TARGET"))
+    fixture_args.add_argument("--segment", type=int, metavar="ODD_START",
+                              help="reuse one prefix graph for its full first-descent excursion")
     parser.add_argument("--prefix-only", action="store_true")
     args = parser.parse_args()
     require(all(7 <= b <= 20 for b in args.bits), "checked scales are 2^7 through 2^20")
     require(all(1 <= h <= 4096 for h in args.horizons), "positive bounded horizons")
     require(args.cap is None or args.cap >= 3, "ordinary cap at least 3X")
+    scales = sorted(set(args.bits))
+    horizons = sorted(set(args.horizons))
+    if args.segment is not None:
+        vertices = first_descent_segment(args.segment)
+        verify_fixture(*vertices[-2:])
+        cases = [run_segment(vertices, bits, args.cap, horizons) for bits in scales]
+        print(json.dumps(cases, indent=2, sort_keys=True))
+        return
+
     fixtures = args.pair or FIXTURES
     for p, y in fixtures:
         verify_fixture(p, y)
         require(2**min(args.bits) > max(p, y), "source bands must lie above the parent and target")
-    cases = [run_case(p, y, bits, args.cap, sorted(set(args.horizons)), 10**15, not args.prefix_only)
-             for p, y in fixtures for bits in sorted(set(args.bits))]
+    cases = [run_case(p, y, bits, args.cap, horizons, 10**15, not args.prefix_only)
+             for p, y in fixtures for bits in scales]
     print(json.dumps(cases, indent=2, sort_keys=True))
 
 

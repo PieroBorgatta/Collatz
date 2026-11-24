@@ -26,9 +26,11 @@ ordinary trajectory may have a physical peak ceiling.
   Sixteen odd steps close all 24 intervals. The optimum
   strictly beats the first-exit cut in 23 cases and ties
   it in one. At a held-out scale, twelve steps close the
-  intervals for all 37 edges before the descent below
-  27. Their exact transported gains also give a single
-  marked optimum at the terminal target.
+  intervals for all 37 edges through the first odd descent
+  from 27. A single shared scan gives every optimum
+  and their exact transported gain at the terminal target.
+  The 51-edge excursion from 703 independently tests
+  the same certificate at two different peak caps.
   [Supplied-segment pilot and full replay](SUPPLIED_SEGMENT_PILOT_EN.md)
 - First-landing atoms give actual simultaneous lower bounds
   along a supplied finite segment. An upper-clock variant
@@ -123,8 +125,8 @@ at 57 of 323 modules. It has not been restarted in this study.
 
 The immediate reproducible next experiment is to repeat
 the segment and low-entrance calibration on the
-51-edge excursion from 703 to 157, including a tighter
-cap and weak marks. Practical estimates
+51-edge excursion from 703 to 157 at higher scales,
+including both peak caps and the weak marks. Practical estimates
 from the relative finite theorem require numerical bounds
 for the imported constants. The open analytic issues include
 the full-band trace tail and the exact incoming contribution
