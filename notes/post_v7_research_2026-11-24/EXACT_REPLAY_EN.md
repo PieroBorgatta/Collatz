@@ -68,8 +68,20 @@ unresolved bottom source. For each row it records the
 three exact sums for the suffix weight and its first
 and second odd-clock moments. The actual full gain and
 clock are checked against the recorded entrance and
-suffix. This supplies the finite input used by the
-effective theorem, whose imported constants still need
+suffix. Separate ordinary-map replay checks all nine
+source classifications, weights' clock inputs and odd
+peaks. The verifier reports weighted peak tails at six
+dyadic multiples of the bottom endpoint and at \(b^2\).
+All nine measured tails vanish at \(b^2\). At \(B=2^{16}\)
+the three actual maximum marked odd peaks are
+827370449, 827370449, and 46157525, respectively.
+This supplies the finite input used by the effective
+theorem, whose imported constants still need
 numerical values for a practical top-scale guarantee.
 [Bottom replay](verification/check_bottom_calibration.py) ·
 [Finite calibration theorem](EFFECTIVE_BAND_OPTIMUM_EN.md)
+
+The same exact reference is used by the partial-prefix
+certificates, including a separate upper bound on the
+first-exit cut even when some starts remain unresolved.
+[Partial-prefix certificates](FINITE_PREFIX_BRACKETS_EN.md)

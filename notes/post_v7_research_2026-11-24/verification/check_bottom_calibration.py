@@ -3,7 +3,22 @@
 from fractions import Fraction
 import json
 
-from check_antichain_optima import FIXTURES, extend_odd, odd_edge, power_gain, require, serialize
+from check_antichain_optima import FIXTURES, extend_odd, odd_edge, ordinary_edge, power_gain, require, serialize
+
+
+def ordinary_suffix(value, known):
+    prefix = []
+    while value not in known:
+        prefix.append(value)
+        require(len(prefix) < 16384, ("unresolved ordinary suffix", prefix[0]))
+        value = ordinary_edge(value)
+    result = known[value]
+    for previous in reversed(prefix):
+        if result is not None:
+            elapsed, odds, peak = result
+            result = elapsed + 1, odds + previous % 2, max(peak, previous if previous % 2 else 0)
+        known[previous] = result
+    return result
 
 
 def census(parent, target, bits):
@@ -20,7 +35,10 @@ def census(parent, target, bits):
     }
     sums = [Fraction(0), Fraction(0), Fraction(0)]
     actual_weight = Fraction(0)
-    labelled = max_prefix = max_full = 0
+    peak_cuts = [left * 2**j for j in range(1, 7)] + [left**2]
+    peak_weights = [Fraction(0) for _ in peak_cuts]
+    labelled = max_prefix = max_full = max_peak = 0
+    ordinary = {1: None, parent: None, target: (0, 0, target)}
     for v in range(left + 1, 2 * left, 2):
         u, depth = v, 0
         while u > cutoff:
@@ -31,8 +49,12 @@ def census(parent, target, bits):
         extend_odd(v, traces)
         known = traces[v]
         require((u in anchors) == (known is not None), ("mark census", v, u))
+        direct = ordinary_suffix(v, ordinary)
+        require((direct is None) == (known is None), ("ordinary entrance mark", v, u))
         if known is None:
             continue
+        require(direct == (known[0] + known[1], known[0], known[2]),
+                ("ordinary clock and odd peak", v, known, direct))
         suffix_depth, weight = anchors[u]
         odd_depth = depth + suffix_depth
         require(odd_depth == known[0], ("inconsistent first clock", v, u))
@@ -41,8 +63,12 @@ def census(parent, target, bits):
         actual_weight += correction
         for j in range(3):
             sums[j] += weight * odd_depth**j
+        for j, threshold in enumerate(peak_cuts):
+            if known[2] >= threshold:
+                peak_weights[j] += weight
         labelled += 1
         max_full = max(max_full, odd_depth)
+        max_peak = max(max_peak, known[2])
     denominator = left // 2
     return {
         "excluded_parent": parent,
@@ -55,6 +81,10 @@ def census(parent, target, bits):
         "marked_sources": labelled,
         "max_bottom_odd_passage": max_prefix,
         "max_bottom_first_arrival_odd": max_full,
+        "max_bottom_marked_odd_peak": max_peak,
+        "max_marked_suffix_odd_peak": max(traces[v][2] for v in anchors),
+        "bottom_peak_tail_mean": {str(cut): serialize(weight / denominator)
+                                  for cut, weight in zip(peak_cuts, peak_weights)},
         "mean_bottom_suffix_weights": [serialize(value / denominator) for value in sums],
         "mean_bottom_true_weights": serialize(actual_weight / denominator),
         "lambda_decimal": float(sums[0] / denominator),

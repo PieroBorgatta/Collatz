@@ -45,3 +45,24 @@ The counted-exit lane constructed simultaneous neighboring
 exclusions, with late return and clock controls. The literature
 lane distinguished recent matching inputs from stronger
 claims that would require further estimates.
+
+## 07:55–08:18 UTC
+
+The second local checkpoint captured stationary saturation,
+canonical trace limits and relative residue transfer. The
+coordinator then derived exact antichain brackets for
+partially explored actual trajectories. A new finite replay
+checks these against completed ordinary paths and records
+when the lower optimum already exceeds the upper first-exit
+gain. The bottom census now records exact peak tails.
+
+The thin-band estimates connect the loss to discrete
+two–three log resonances. The exits lane strengthened the
+bridge estimates and extended fixed-clock exclusions to
+target intervals. The adversarial lane found a finite shape
+proving nonconcavity at the octave and derived the signed
+flux obstruction to a first-moment extension. The literature
+lane audited the bridge refinements and independently
+identified the exact precedents for both peak overshoots.
+The coordinator used those renewal laws to separate the
+two contributions to the first-order cap-loss problem.

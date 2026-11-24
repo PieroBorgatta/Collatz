@@ -45,4 +45,6 @@ Taking the supremum gives \(\liminf_k\rho_k(y)\ge\alpha_*g(y)=h_{\rm int}(y)\). 
  \liminf_{k\to\infty}\rho_k(y)=h_{\rm int}(y),\qquad
  \lim_{K\to\infty}\frac1K\#\{k<K:|\rho_k(y)-h_{\rm int}(y)|>\varepsilon\}=0.
 \]
-The proof distinguishes density of the depth indices from ordinary convergence of every depth. Valbuena explicitly leaves convergence of the individual depth sequence unasserted. The present argument allows a sparse set of upper deviations.
+The proof distinguishes density of the depth indices from ordinary convergence of every depth. Valbuena explicitly leaves convergence of the individual depth sequence unasserted. The present argument allows a sparse set of upper deviations. Weaver’s later Theorem 2 proves ordinary convergence on every fixed odd target by a separate killed-location law in total variation. The statistical conclusion here is an independent consequence of the saturation proof.
+
+[Weaver, Paper 176 v1, Theorem 2 and Section 4](https://rstation.ai/problems/collatz/papers/176/v1)

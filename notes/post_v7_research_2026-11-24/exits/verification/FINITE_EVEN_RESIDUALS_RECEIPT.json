@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-24T07:59:39Z",
+  "recorded_git_head": "ce29fcce432c0e878956399fc20adbf78320fc2c",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "mathlib_checkout": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "source": {
+    "path": "notes/post_v7_research_2026-11-24/exits/verification/FiniteEvenResiduals.lean",
+    "sha256": "bf1d1f58716ed0a837fce0c99fde6ac07346c8c0a49486e30fe8aa2b71f20f3b"
+  },
+  "compiled_object": {
+    "path": "work/post_v7_research_2026-11-24/exits/FiniteEvenResiduals.olean",
+    "sha256": "f6b73129bfbe3c3e7fd8d01cbbe49661c6e591a47deed277f248a953f2f38ddb"
+  },
+  "log": {
+    "path": "work/post_v7_research_2026-11-24/exits/finite_even_residuals.log",
+    "sha256": "8cb0223d173e8616a9eb4c3b5c300dab71d0a543b7a7e798e78e24628b0ab2d9"
+  },
+  "command": "LEAN_PATH=<compiled formal shift guards plus pinned cached package lib/lean directories> lean --threads=1 --tstack=65536 --root=<exits/verification> -o <work/exits/FiniteEvenResiduals.olean> <exits/verification/FiniteEvenResiduals.lean>",
+  "exit_code": 0,
+  "successful_elapsed_seconds": 21.94,
+  "audited_roots": {
+    "PostV7.FiniteEvenResiduals.formal_offset_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.FiniteEvenResiduals.even_budget_gain_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.FiniteEvenResiduals.large_residual_avoids_minus_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.FiniteEvenResiduals.small_residual_exits": []
+  },
+  "compiled_import_sha256": {
+    "FormalShiftGuards": "df88a2fd493f736796c8716b53abb0e7f614a18b2fec2eb6c49e22ddbc7f64c2",
+    "Mathlib.Algebra.Ring.Parity": "1e55f241f8894a447cf3b7c272008492cac009d2ea0d5d9c4fbe7e68576d4fa1"
+  },
+  "trust_boundary": "Four arithmetic roots checked, including the full generic m>=6 residual avoidance and four exact small integer-numerator endpoints. The original parity-lift reduction, even cutoff growth, all-slope exclusion, and physical clock comparison are paper deductions."
+}

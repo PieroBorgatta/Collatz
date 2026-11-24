@@ -204,6 +204,28 @@ large \(X\) instead gives arbitrarily large witnesses
 with the same ordinary clock bound.
 [Monks, arithmetic-progression sufficiency](https://doi.org/10.1090/S0002-9939-06-08567-4)
 
+There is also a classwise abundance statement at a
+larger clock coefficient. Given \(\eta>0\), choose a
+sufficiently small \(\delta_0>0\). For every large \(X\)
+and every class of any modulus \(M\le X^{\delta_0}\),
+a fixed positive fraction of its members in a fixed
+comparable band reach one within
+\((8+\eta)\log_2 b\) ordinary steps. Use the exact
+first \(p\) shortcut bits from \(M=2^pQ_0\).
+If there are \(k\) odds, the image runs through one
+odd-modulus class of step \(3^kQ_0\) at scale
+\(Y=(3^k/2^p)X\). The affine offset shifts these
+band endpoints by \(O((3/2)^p)=o(Y)\).
+For small \(\delta_0\), the first section's
+comparator threshold is below \(Y\) uniformly in
+the word and odd class. The image fraction has
+ordinary clock at most \(8\log_2(RY)\). Returning
+to \(b\) adds \(p+k\), so the total is at most
+\(8\log_2 X+(8\log_2(3/2)+2)p+O_R(1)\).
+Reduce \(\delta_0\) to fit the stated coefficient.
+The band ratio can be enlarged by a fixed factor to
+absorb the affine endpoint shift.
+
 ## Sharp additive clock after a fixed prefix
 
 Suppose the supplied binary shortcut word of length \(L\)

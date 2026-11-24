@@ -115,3 +115,10 @@ with \(j\) within one of \(p/2\). The deduction here
 keeps the arbitrary odd-count deviation and exhibits
 the resulting obstruction at the Gaussian scale.
 [Weaver, Paper 215 v1, Section 6.3 and Corollary 8a](https://rstation.ai/problems/collatz/papers/215/v1)
+
+The finite replay checked 306 actual prefix clock
+decompositions and their exact affine progression lifts.
+The Gaussian limit is the paper deduction from the
+specified external law, separate from this arithmetic
+replay.
+[Exact prefix replay](../../../work/post_v7_research_2026-11-24/exits/check_stable_class_transport.py)

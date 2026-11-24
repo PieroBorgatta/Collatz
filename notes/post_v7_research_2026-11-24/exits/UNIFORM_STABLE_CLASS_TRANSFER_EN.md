@@ -205,3 +205,11 @@ jump even between high odd units, so it lies outside
 both the zero-frequency invariant setting and that
 small-phase interface.
 [Affine clock identity](FAST_TERMINAL_PROGRESSIONS_EN.md)
+
+An independent finite replay checked 85,508 mixed-modulus
+pair comparisons, including 14,085 balanced absorptions
+whose raw first clocks were computed directly. It also
+checked four finite rare-clock bands, through a band of
+174,763 odd sources with the unique scheduled hit.
+Normal and optimized Python results agreed.
+[Exact integer replay](../../../work/post_v7_research_2026-11-24/exits/check_stable_class_transport.py)

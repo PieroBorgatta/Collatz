@@ -287,6 +287,36 @@ ticks and twice as many ordinary ticks since both
 low state and mark are odd. Adding the two segments
 proves the physical clock bounds.
 
+For the original \(b-2\), at any mark after the
+displayed \(r\) ones the same argument accounts for
+its compulsory early odd departures. The actual word
+\((2,1)^K(3)1^{n-3}(4,1,1)\) reaches \(w=8z+1\)
+with \(2K+n+1\) odds. Its next \(r+3\) shortcut
+bits follow the signed cycle of \(-7\), namely the
+prefix of \((101)^\infty\). Put
+\[
+ J_0=2K+n+1+
+      \#\{\text{ones among the first }r+3
+                                       \text{ bits of }(101)^\infty\}.
+\]
+The whole compulsory initial path remains at
+least a fixed positive multiple of \(b\).
+The repeated \((2,1)\) blocks and repeated raw
+\(101\) blocks have homogeneous gain \(9/8\)
+and a fixed positive prefix minimum. The only
+other shrinking exponents in this part are three
+and four, with fixed multipliers. Thus an odd
+state of polylogarithmic height occurs only after
+this path and has already accrued at least \(J_0\)
+odd departures. In the descent to \(u\), the
+nonnegative affine correction now gives shortcut
+clock at least \(\log_2(a/u)+(\log_2 3)J_0\),
+and ordinary clock at least
+\(\log_2(a/u)+(1+\log_2 3)J_0\).
+These respective extra terms can be added to the
+two displayed physical lower bounds for \(b-2\).
+[Exact inherited word and local lead](../../post_v7_research_2026-11-22/exits/SYNCHRONIZED_CANCELLATION_GATES_EN.md)
+
 The joint-clock statements hold for all actual
 positive sources in the exact cylinders. The stronger
 all-clock statements select a further continuation.
@@ -300,3 +330,12 @@ references, 9,316 actual small-shift comparisons and
 zero, one, three and five at two preloads. The two
 Python modes agreed.
 [Exact executable replay](../../../work/post_v7_research_2026-11-24/exits/check_even_guard_and_language.py)
+
+Four local Lean roots separately check the even-budget
+affine correction and gain bounds, every large residual
+\(a_m\) with \(m\ge6\), and all four small residual
+endpoints. The signed comparison from the actual
+critical word, the all-slope application, and the
+physical clock deductions are on paper.
+[Lean source](verification/FiniteEvenResiduals.lean),
+[verification receipt](verification/FINITE_EVEN_RESIDUALS_RECEIPT.json)

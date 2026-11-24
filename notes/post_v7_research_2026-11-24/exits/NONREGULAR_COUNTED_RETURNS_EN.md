@@ -51,10 +51,13 @@ ones, let \(J\) be the number of odd bits in those
 \]
 The terminal counted difference is fixed by this
 prefix, regardless of any further source refinement.
-Every additional simultaneous shortcut tick changes
-that difference by at most one. Therefore an accepting
-suffix for either \(\mathcal L_c\) has length at least
-\(r/3-3\).
+It can decrease only on a tick where the observed
+state departs even and the companion departs odd.
+Therefore an accepting suffix for either
+\(\mathcal L_c\) uses at least \(r/3-3\) observed
+even departures, regardless of the number of
+additional odd ticks. This also gives the raw
+length lower bound used below.
 
 For every large \(r\) some accepting suffix exists,
 of length \(O(r)\) independent of \(n\).
@@ -127,6 +130,19 @@ whole-cylinder criterion. It concerns the complete
 language; regular families of sufficient return
 blocks can still give exact certificates.
 [All-clock classification with arbitrary time](../../post_v7_research_2026-11-22_continuation/exits/ALL_CLOCK_COMPANION_OBSTRUCTION_EN.md)
+
+The obstruction also applies when the grammar may
+accept at any of the last \(J\) observed odd endpoints,
+for a fixed positive \(J\), with the chosen mark and
+alternate clock allowed to vary with the numerical
+source. Their list is finite. The all-clock program
+rules out universal success unless at least one has
+its matching identity. In the stretched words above,
+every one of the last \(J\) named endpoints lies at
+or after the \((r'-J)\)-th one in the long observed
+run. Its counted deficit still exceeds the length
+of the fixed suffix for large \(r'\), so none can
+have the identity.
 
 ## Exact recognition with an integer state
 

@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-24T08:17:22Z",
+  "recorded_git_head": "ce29fcce432c0e878956399fc20adbf78320fc2c",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "mathlib_checkout": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "source": {
+    "path": "notes/post_v7_research_2026-11-24/exits/verification/TargetWindowGuards.lean",
+    "sha256": "ce292e829cfde404229255f6020010b065ae07e0ae053604ccbf3738593d58b5"
+  },
+  "compiled_object": {
+    "path": "work/post_v7_research_2026-11-24/exits/TargetWindowGuards.olean",
+    "sha256": "c30a81b3ac79beae7af22d4289173f0631ce3a47ee9fead1fb4e6bced6a3b983"
+  },
+  "log": {
+    "path": "work/post_v7_research_2026-11-24/exits/target_window_guards.log",
+    "sha256": "14564e2a563d9b51da2a3454dde15b13bc39447317255ef646fc507845f56bf8"
+  },
+  "command": "LEAN_PATH=<compiled guards plus pinned cached package lib/lean directories> lean --threads=1 --tstack=65536 --root=<exits/verification> -o <work/exits/TargetWindowGuards.olean> <exits/verification/TargetWindowGuards.lean>",
+  "exit_code": 0,
+  "successful_elapsed_seconds": 4.65,
+  "audited_roots": {
+    "PostV7.TargetWindowGuards.run_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.TargetWindowGuards.large_shift_outside_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.TargetWindowGuards.critical_mark_margins": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "compiled_import_sha256": {
+    "FiniteEvenResiduals": "f6b73129bfbe3c3e7fd8d01cbbe49661c6e591a47deed277f248a953f2f38ddb"
+  },
+  "trust_boundary": "The formal affine translation, both large-shift strict interval exclusions, and both observed margin inequalities are checked. The actual parity-lift guard for small shifts, synchronized completion, ordinary path crossings, and quantitative size bounds are paper deductions."
+}
