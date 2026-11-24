@@ -59,6 +59,29 @@ modular proofs, arithmetic counterexamples, and forward/inverse counts.
 | 14:10 | Checked both affine converter words and eight finite modular lifts for the iterated logarithmic gain. Extended the gated numerical test to shell \(2^{29}\). |
 | 14:13 | Reached shell \(2^{31}\) in the gated maximum scan. The attaining witness has an exact gate interval ending at equality at a half-integer cap. |
 | 14:15 | Matched the physical inverse-prefix barrier with Shaik's finite-word estimate and kept the modular mixed-word question separate. |
+| 14:15:52 | Saved checkpoint f39bd2e with the arithmetic merger families, the ternary overlap estimates and their finite replays. |
 
-The live research block is in progress. The reserved final verification
-block starts at 14:21:11 CET.
+## Reserved verification block
+
+| Time (CET) | Checkpoint |
+|---|---|
+| 14:21:11 | Began verification. Three independent reviewers checked the proof chain, arithmetic families, and numerical comparisons. |
+| 14:21 | Started a fresh Lean 4.29.1 build and both exact row replays at levels 18, 19 and 20. |
+| 14:22 | Normal and optimized Python runs matched for the census and arithmetic families. Both sparse-odd row checks, the exact peak envelope, the ternary word replay and all seven archived PDF checks passed. |
+| 14:22 | A separate rational-cap scan reproduced the gate change at 31,313. A direct weighted census checked the cross-cap identity on six cap configurations. |
+| 14:24 | The independent forward census reproduced the three cap maxima. Verified the ungated and eligible resident counts separately, and checked all baseline release paths. |
+| 14:26 | Primary-source checks confirmed the scope of the external minimum, clock, peak, and fixed-target laws. Recalculated the paper exponents and scalar inequalities. |
+| 14:28 | The independent uncached merger scan replayed all \(2^{30}\) shell labels at \(Y=2^{31}\) and matched the gated maximum, merger cap, future peak, and rich padded point weight. |
+| 14:29 | The old vector failed under the stricter level-18 coefficients at residue 5. Both row verifiers rejected a truncated file. |
+| 14:30 | Independently checked all level-20 rows and the 23 ppm normalized slack with NumPy on a SHA-256-matched temporary copy. |
+| 14:39 | Both exact C++ runs matched the level-20 normalized margin and row count. Rechecked all three canonical vector hashes. Retired the redundant original-file NumPy run after the successful copy replay and removed the temporary copy. |
+| 14:43 | The fresh 14-module Lean build passed. All 71 axiom reports matched the earlier clean build byte for byte and used only the standard axioms. |
+| 14:46:11 | Closed the 25-minute verification block and the 180-minute effective session. The 64-second interruption is excluded. |
+
+The three independent reviews agreed on the stopped-flow heights and
+clocks, the separate exclusions, the arithmetic counterexamples and
+the direct versus inverse counts. The bounds on locations leave
+the products of two incoming band populations in an individual
+admissible exit open.
+
+[Lean declaration audit](../../work/post_v7_research_2026-11-24_r4/final_checks/lean_declarations.log) · [Certificate audit](../../work/post_v7_research_2026-11-24_r4/final_checks/kl_row_audit_complete.log) · [Frozen PDF checksums](../../work/post_v7_research_2026-11-24_r4/final_checks/published_pdfs.log) · [Independent numerical review](../../work/post_v7_research_2026-11-24_r4/FINAL_NUMERIC_VERIFICATION_EN.md)

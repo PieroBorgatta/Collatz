@@ -682,6 +682,8 @@ incomparable labels below \(Y\). This contradicts
 pair count is at most \(2-1/r\). In particular, a
 bound \(r<1/(2-2\gamma_*)=5.815\ldots\) would put
 that part below the strongest local lower exponent.
+For the originally requested exponent \(42/25\), the
+same sufficient threshold would be \(r<25/8\).
 This only concerns the paths through their meeting.
 Their shared future can be unbounded.
 

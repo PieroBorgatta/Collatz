@@ -169,7 +169,9 @@ at 20, then following \(20\to10\to5\to8\to4\to2\to1\).
 At \(X=2^{14}\), the 34 filtered pairs meet at 2,207, and
 the winning exit returns to \([1,X]\) before first exceeding
 \(4X\) at 95,498. The raw value 90 counts residents in the
-full tree. At 31,312 the future peak 125,252 for exit
+full tree among admissible exits. Across all exits, the
+largest full tree has 260 residents at 13,121, whose future
+peak is 19,682. At 31,312 the future peak 125,252 for exit
 22,841 is strictly above \(4X=125248\). At 31,313 the same
 peak is exactly \(4X\), so that exit and 71 others with
 peak equality are rejected.
