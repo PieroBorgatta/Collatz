@@ -1,6 +1,6 @@
 # The sharp canonical trace budget is attained as a supremum
 
-24 November 2026. Let \(y\) be a fixed actual positive nonperiodic odd unit, and let \(p\) be a specified odd unit parent. Write \(A=(P(y)\setminus P(p))\setminus\{y\}\), where \(P(u)\) consists of odd starts that reach \(u\), including \(u\) itself. Excluding \(y\) enforces the nonempty first-arrival requirement. Use the actual first-arrival homogeneous gain \(\Omega_y(v)\) and exact weight normalization from the comparable-band theorem. Let \(h\) be Valbuena's canonical trace and \(\alpha_*\) the least normalized stationary Syracuse atom over all unit cylinders. Put
+24 November 2026. Let \(y\) be a fixed actual positive nonperiodic odd unit, and let \(p\) be a specified positive odd parent. Write \(A=(P(y)\setminus P(p))\setminus\{y\}\), where \(P(u)\) consists of odd starts that reach \(u\), including \(u\) itself. Excluding \(y\) enforces the nonempty first-arrival requirement. Use the actual first-arrival homogeneous gain \(\Omega_y(v)\) and exact weight normalization from the comparable-band theorem. Let \(h\) be Valbuena's canonical trace and \(\alpha_*\) the least normalized stationary Syracuse atom over all unit cylinders. A parent divisible by three has \(h(p)=0\). Put
 \[
  \Delta_h=h(y)-\omega(p)h(p),\qquad
  \omega(p)=3/2^{\nu_2(3p+1)} .

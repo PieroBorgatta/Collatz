@@ -219,15 +219,24 @@ longer gives a fixed physical band
 ratio. Instead use the fast terminal
 progression with width \([X,RX)\)
 and \(\ln X=O((\ln B)^\gamma)\).
-The propagated ternary modulus uses
-only \(O((\ln B)^\gamma)\) digits,
-by the bound on the odd count,
-independent of the \(\Theta(\ln B)\)
-reference clock. The same affine
-formula now has \(2^{L+E}q-C'\)
-in the numerator for the chosen
-fast terminal \(q\). Select \(L+E\)
-with \(2B/X\le2^{L+E}/3^N<4B/X\).
+The propagated terminal modulus is
+\(Q=3^{N+m}\). It uses only
+\(O((\ln B)^\gamma)\) ternary digits
+because \(N\) counts odd departures
+independently of the padded clock
+\(L=\Theta(\ln B)\). The fast
+comparator's horizon is \(O(1+\ln Q)\),
+so the terminal scale can have
+\(\ln X=O(1+\ln Q)\). Use the residue
+\[
+ q\equiv 2^{-(L+E)}(C'+\beta3^N)\pmod Q.
+\]
+The constant \(C'\equiv2^L\pmod3\)
+is a unit. The same affine formula
+now has \(2^{L+E}q-C'\) in the
+numerator for the chosen fast
+terminal \(q\). Select \(L+E\) with
+\(2B/X\le2^{L+E}/3^N<4B/X\).
 Then \(b\in[B,4RB)\) and the final
 division block is still positive.
 
@@ -246,3 +255,161 @@ clocks use the external fast
 terminal input only in this
 growing-list regime.
 [Fast terminal progression](FAST_TERMINAL_PROGRESSIONS_EN.md)
+
+## Equal gains from one narrow source pool
+
+One can instead give all \(J\) attaching sources
+the same dyadic gain while placing them in a
+single narrow relative band. Fix \(0<\theta<1\)
+and use \(s=\lfloor\theta\log_2 B\rfloor\) at
+the first attachment. Keep its original
+companion \(a_1\) as a reference. Before
+each later attachment, let \(\ell\) be
+the actual shortcut clock of \(a_1\) at
+the current reference state. Choose
+\[
+ a_i=a_1-d_i,\qquad
+ d_i\in\{2^{\ell+1},2^{\ell+2}\},
+\]
+using the choice that preserves unit status.
+The first \(\ell\) bits of \(a_i\) are the
+same as those of \(a_1\), so it has the
+same odd count \(k\) at that reference
+clock. Its current height is smaller
+by \(3^k d_i/2^\ell\), a positive gap
+of size at most \(4\cdot3^k\).
+The same steering and merger therefore
+cost \(O(k+1)\) and keep the common
+reference offset \(s\). Each stage
+continues strictly beyond the last
+mark. The \(d_i\) are distinct.
+
+With \(J=\lfloor c\ln\ln B\rfloor\)
+as above, both \(k\) and \(\ell\)
+remain \(O((\ln B)^\gamma)\).
+The common terminal construction
+still applies, and \(a_1\asymp
+B^{1-\theta}\). All sources are
+positive original units in the
+interval
+\[
+ [a_1-\exp(O((\ln B)^\gamma)),a_1] .
+\]
+Thus for every fixed relative band
+width they eventually lie together
+inside that width. Their actual
+relative gain is \(2^s\) each,
+so the total is exactly \(J2^s\).
+Their first intersections with
+the observed odd orbit remain
+distinct and their original sources
+are incomparable. At fixed \(J\)
+the same argument bounds the
+diameter of the smaller source
+pool by a constant, and the pure
+terminal gives bounded additive
+ordinary clock surplus.
+
+For the growing list one may also take
+\(s=\lfloor\log_2 B-(\ln B)^{\gamma'}\rfloor\)
+with \(\gamma<\gamma'<1\). The smaller
+source logarithms are of order
+\((\ln B)^{\gamma'}\), which still
+dominates the terminal comparison and
+steering costs. The common terminal
+block can be positive with this
+choice, since its scale allowance
+is of that larger logarithmic order.
+The total relative gain is now
+\(B^{1-o(1)}\), with all those
+originals and their own marked targets
+tending to infinity. Their relative
+ordinary clock surplus tends to zero.
+
+## Scope and exact replay
+
+There is an independent ordinary-clock obstruction
+to placing these large gains before the original
+observed descent. If a positive odd \(a<b\) reaches
+an observed odd \(y\ge b\) before first one, each
+of the odd departures from \(a\) to \(y\) costs at
+least two ordinary steps. The shifted height
+\(x+1\) grows by at most \(3/2\) at each such
+departure when the divisions are included.
+The remaining path from \(y\) to one takes
+at least \(\log_2 y\) steps. Thus
+\[
+ \tau_1(a)\ge \log_2 b+
+       2\log_{3/2}\frac{b+1}{a+1}.
+\]
+If \(\tau_1(a)\le(1+\varepsilon)\log_2 a\), this entails
+\[
+ \frac{\ln(b/a)}{\ln b}
+ \le
+ \frac{\varepsilon}{1+\varepsilon+2/\log_2(3/2)}
+       +O(1/\ln b).
+\]
+The first-arrival correction bound gives relative
+gain at most \(e^{27} b/a\). Consequently a fixed
+positive-power gain at a pre-descent mark is
+incompatible with ordinary clock factor \(1+o(1)\).
+This restriction does not require matching clocks
+and applies beyond the chosen dyadic construction.
+[Published first-arrival correction](https://doi.org/10.5281/zenodo.24284425)
+
+Weaver's earlier pre-descent constructions
+program a spaced list of allowed ordinary
+clock savings, with a one-step smaller
+visitor and bounded relative gain. The
+prescribed dyadic scales here produce
+power gains at both moving targets and
+moving original competitors, after the
+observed orbit has been allowed to descend.
+[Weaver, discussion 98, 21 November, last paragraph](https://rstation.ai/api/v1/comments/6chSjEM4HVI7ij8N/history?revision=1)
+
+Power-size individual companions are already
+known before first descent. Weaver's Paper 81,
+Theorems 2 and 3, gives equal actual odd counts
+on the protected denominator-139 shadow and
+proves a count in every large octave. Paper 21,
+Theorem 3, extends any expanding supplied prefix
+with at least two odd steps, with a smaller
+visitor having a prescribed nonzero
+odd-count difference. Paper 178, Theorem 6,
+counts the first encounter with any smaller
+source, with a one-step visitor. Here the
+first-contact statement is pairwise and the
+same observed source has successive prescribed
+scale gains from incomparable attaching
+sources, all with a common terminal to one.
+[Weaver, Paper 81 v2, Theorems 2–3](https://rstation.ai/problems/collatz/papers/81/v2) ·
+[Weaver, Paper 21 v3, Theorem 3](https://rstation.ai/problems/collatz/papers/21/v3) ·
+[Weaver, Paper 178 v1, Theorem 6](https://rstation.ai/problems/collatz/papers/178/v1)
+
+The exact replay uses five refinements of
+three supplied exponent words and checks ten
+different-parent attachments. One example
+has three attaching sources with the same
+relative gain and relative spread below
+one part in 1,048,576.
+It reaches the largest raw clock difference
+2,047 with a direct programmed terminal
+value one and just ten odd departures in
+the full path. Other cases replay actual
+finite terminal suffixes as well as the
+symbolic direct-to-one exponent congruence.
+The replays independently test the supplied
+observed exponents, first common odd states,
+exact odd counts, clock savings, and
+pairwise incomparable smaller sources.
+Normal and optimized Python outputs agree.
+[Exact forward replay](verification/check_dyadic_scale_off_parent_gains.py)
+
+Three additional checked Lean declarations certify
+the additive offset bound in terms of the odd count,
+the first-departure canonical offset, and the exact
+homogeneous gain under a clock shift. The counted
+steering, terminal choice and actual path conclusions
+remain paper deductions.
+[Lean source](verification/DyadicScaleGuards.lean) ·
+[Verification receipt](verification/DYADIC_SCALE_GUARDS_RECEIPT.json)

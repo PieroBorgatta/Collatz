@@ -16,11 +16,12 @@ set and gain weights, the first odd exit layer, the
 witness's incomparability, and the coverage inequality
 for the charges on the uncompressed orbit closure. This
 proves exact finite optimality. The costs are summed as
-dyadic rationals. Ties are resolved by choosing the
-vertex closest to the sink.
+dyadic rationals. The modular denominator argument shows
+the positive raw optimizer is unique.
 [Charge certificate](BACKWARD_CHARGE_EN.md) ·
 [Checked finite summation lemma](verification/AntichainCharges.lean) ·
-[Replay source](verification/check_antichain_optima.py)
+[Replay source](verification/check_antichain_optima.py) ·
+[Uniqueness and stability](adversarial/RAW_OPTIMIZER_TRACE_RIGIDITY_EN.md)
 
 Eighteen uncapped cases use \(X=2^M\),
 \(M=9,11,13,15,17,19\), for three supplied
@@ -43,6 +44,9 @@ short links by direct shortcut replay and verifies the
 loss inequality using the observed weighted late-high
 set. The medium-clock optima can lie on either side of
 the target optimum when the peak filter is truncated.
+For \((p,y)=(3,5)\), \(X=2^{17}\) and cap \(6X\), four
+shortcut steps give an excess of about 9.73 percent and
+twelve give a deficit of about 1.92 percent.
 This motivated the separate monotone backward upper
 and true-terminal lower constructions.
 
@@ -117,3 +121,26 @@ The cut denominator is the actual first exit above
 \(2^{11}\) in the same capped region. These ratios
 concern a fixed, much wider finite band.
 [Exact nested capped replay](verification/check_broad_capped_optima.py)
+
+## Exact residue calibration of the high first exit
+
+The first-exit cut in a dyadic octave automatically
+satisfies the ordinary cap \(6X\). Its first odd image
+is at most \(6X-2\), and every later odd predecessor
+is below \(X\). Independent capped and uncapped ordinary
+replays give identical cut members and weights for all
+15 tested rows. This identity concerns the first-exit
+baseline, while later comparisons can change the
+optimal antichain under the cap.
+
+At \(X=2^{19}\), the exact reciprocal-weighted cut
+histograms have total variation distance from uniform
+unit residues modulo 81 of approximately 0.006450,
+0.017045 and 0.050384 for the three marked pairs.
+On the same data the exact stationary row test
+\(v\mapsto\rho_4(v)\) has means 1.500360, 1.513841,
+and 1.538042, compared with the unit-Haar mean 1.5.
+These are exact finite observations before decimal
+rounding. The program evaluates the finite stationary
+row rather than estimating the integer canonical trace.
+[Exact cut residue calibration](verification/check_cut_residue_calibration.py)

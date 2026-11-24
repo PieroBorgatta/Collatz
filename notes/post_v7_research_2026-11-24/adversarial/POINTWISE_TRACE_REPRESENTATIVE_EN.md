@@ -5,6 +5,15 @@
 [Exact stationary saturation](ASYMPTOTIC_BAND_SATURATION_EN.md) ·
 [Valbuena, Identification of the cylinder and Green limits](https://doi.org/10.5281/zenodo.23025885)
 
+Valbuena's theorem on the positive stationary envelope
+already identifies the greatest lower-semicontinuous Haar
+representative with the actual trace at every positive
+integer. Its full-Haar normalization agrees here at odd
+roots by summing their dyadic lifts. The construction
+below gives an explicit finite antichain representative
+and the equality at its actual integer roots.
+[Valbuena, stationary envelope theorem, pinned text](https://github.com/x1xhlol/collatz-two-coordinate-obstruction/blob/a7275d5a73814d3d9a400c6fe6577de9542b03a3/paper/positive-stationary-envelope.tex#L99-L122)
+
 ## An everywhere-defined inverse value
 
 At \(r\in\mathbb Z_3^\times\) let \(g_m(r)\) be the maximum raw homogeneous gain over inverse-prefix-free families of integral words with unit endpoints, at most \(m\) odd steps and shortcut total at most \(m\). The empty word is available and has gain one. Set \(g_m=0\) on nonunits. Each finite value is locally constant in \(r\), determined by precision at most \(3^{m+1}\). Define \(g=\sup_m g_m\in[0,\infty]\). It is lower semicontinuous, vanishes on nonunits, and takes values at least one on units.

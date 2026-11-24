@@ -27,6 +27,32 @@ coverage or mathematical priority.
 [Opening metadata](../../../work/post_v7_research_2026-11-24/literature/primary_refresh_071859_UTC.json) ·
 [Opening source receipts](../../../work/post_v7_research_2026-11-24/literature/source_file_receipts_opening.json)
 
+The coordinator separately queried the 37 identifiers in
+the original 17 November index. All 37 returned at least
+one successful primary endpoint after recording retries
+and alternate DOI or repository endpoints. The checks use
+version histories, DOI relations, exact file identities,
+or path-specific commits according to the archive.
+Successful retrieval of a pinned version records that
+version's availability. Partial errors on other endpoints
+are retained explicitly.
+[Original 37-source metadata and exact-payload receipts](INDEX_37_RECHECK.json)
+
+The Hexagon alias for Elias De Jesús's first-coefficient
+crossing paper resolves to a distinct v2 file. The landing
+page dates v2 to 15 November, with a manuscript date of
+14 November. Its abstract still lists the v1 bound of 75
+odd runs. Theorem 8 and Corollary 9 of the v2 PDF exclude at most
+81 runs and isolate the least eligible realizer, using
+Rozier–Terracol's verified floor, Rhin's bound in the
+tail, exact logarithms and the new run-splitting argument.
+The v1 theorem appears at number 5. This pre-window
+version difference matters to first-coefficient-crossing
+comparators, separate from the weighted marked optimum.
+[Hexagon version page](https://hexagonmath.org/2611.00459v2) ·
+[Pinned v1 PDF](https://hexagonmath.org/pdf/2611.00459v1) ·
+[Pinned v2 PDF](https://hexagonmath.org/pdf/2611.00459v2)
+
 ## New sources closest to the current work
 
 | Primary source | Result read | Comparison |
@@ -262,8 +288,8 @@ gain ratio there is bounded. The present
 sequential construction keeps an arbitrary supplied
 prefix, uses equal shortcut clock with more
 actual odd departures, and uses a common fast
-terminal program to make the unbounded catalogue
-actual. Separately, Paper 202 v1, §3 already rounds
+terminal program to realize arbitrarily many finite
+attachments on actual convergent trajectories. Separately, Paper 202 v1, §3 already rounds
 nominal radii using \(3^{-N}2^{D_N}\) and retains
 a positive fraction of octave rows. The
 small-band application uses controlled
@@ -273,3 +299,13 @@ bottom witnesses.
 [Discussion 98, pinned comment 21 Nov 00:34 UTC](https://rstation.ai/api/v1/comments/6chSjEM4HVI7ij8N/history?revision=1) ·
 [Sequential actual marks](../exits/SEQUENTIAL_OFF_PARENT_GAINS_EN.md) ·
 [Paper 202 v1, §3](https://rstation.ai/problems/collatz/papers/202/v1)
+
+## Exact prior for the pointwise trace and inverse path law
+
+Lucas Valbuena's *A positive semicontinuous density for the Syracuse stationary law*, at the 8 October author commit, Theorem \(\mathrm{thm{:}envelope}\), constructs the greatest extended nonnegative lower-semicontinuous representative \(E\) of the stationary density. It uses full additive Haar probability, \(\int E=1\), gives \(E=0\) on \(3\mathbb Z_3\) and a uniform positive floor on the units, and proves \(E(N)=g(N)\) at every positive integer. The trace formula is \(g(N)=\tfrac12\ln(4/3)G_N N D_N\), with \(D_N\) the all-integer shortcut first-hit survival mean and \(G_N\) the geometric return factor, equal to one at nonperiodic targets. At odd targets dyadic lifts preserve the survival weight, so their all-integer mean equals the odd-relative mean used here. Its canonical lower models are the infima of the integer trace over residue classes. The finite inverse-antichain lower models here are a distinct constructive representation and give new high-source laws when combined with marked transfer. Equality of the two representatives off the positive integers is not used.
+[Valbuena, exact theorem and source revision](https://github.com/x1xhlol/collatz-two-coordinate-obstruction/blob/a7275d5a73814d3d9a400c6fe6577de9542b03a3/paper/positive-stationary-envelope.tex#L99-L122) ·
+[Integer trace on the high band and cut](../INTEGER_TRACE_DISTRIBUTION_EN.md)
+
+Valbuena's companion basin paper at the same commit gives the same canonical reverse Markov kernel and proves \(\ln(Y_k)/k\to\ln(4/3)\) almost surely at a fixed positive odd nonperiodic unit target. Its theorem identifies fixed-depth prefix probabilities by actual weighted source averages in total variation and controls last visits to multiplicative ladders. It expressly leaves expected occupation at moving height unresolved. Valbuena's raw occupation lower and conditional divergent-excess results also concern summation over targets up to a moving cutoff, while the present bounded test gives the entire fixed-ratio visit-count law under a fixed marked canonical ray. Its untruncated mean remains open. The two pinned written proofs and their normalization were read. Their reported Lean replay was not independently rebuilt in this session.
+[Valbuena, exact inverse height-clock theorem](https://github.com/x1xhlol/collatz-two-coordinate-obstruction/blob/a7275d5a73814d3d9a400c6fe6577de9542b03a3/paper/tao-basin-densities.tex#L2560-L2701) ·
+[Canonical marked band occupation](CANONICAL_BAND_OCCUPATION_EN.md)

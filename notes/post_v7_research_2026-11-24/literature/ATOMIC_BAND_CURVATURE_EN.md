@@ -138,6 +138,87 @@ weights are computable by exact finite ternary
 arithmetic, with atom positions represented by
 their two integer log coefficients.
 
+The finite replay integrates these atoms and checks
+the resulting log coefficients against the original
+backward-charge integration on nine rational bands
+at each of four shortcut horizons. The octave atoms
+at horizons 4, 6, 8 and 10 are respectively
+\(1/96,\ 1/288,\ 151/62208,\ 3689/1492992\).
+These are finite truncation values.
+[Exact finite curvature replay](verification/check_atomic_band_curvature.py)
+
+## An explicit octave atom from root 71
+
+The conditional good shape around the actual
+reference root \(71\) gives the rigorous bound
+\[
+                     F''(\{\ln2\})\ge \frac{13}{8957952}.
+\]
+Use the multiplier ceiling \(B_*=128/81\).
+A positive integer inverse source for that ceiling
+is at most \(71 B_*\), by the nonnegative affine
+offset. The complete finite test finds precisely
+eight proper unit candidate sources. The four
+smaller multipliers have gains \(9/4,27/16,3/2,81/64\)
+at \(31,41,47,55\) respectively. The nearest left
+threshold therefore has exponential \(81/64\).
+On the right, the sources \(83,73,97\) form a chain
+with largest gain \(243/256\), at \(73\).
+The source \(109\) has gain \(81/128\) and is
+incomparable with that chain. It occurs exactly at
+the ceiling \(B_*\), and adding it makes the optimum
+greater than one. Thus the right charge drops by
+\(13/256\) at \(u=\ln(128/81)\), and the translated
+atom lands at \(\ln((81/64)(128/81))=\ln2\).
+
+For a Haar root, the probability that any
+legal unit word has gain at least \(g>0\)
+is at most \((2/3)g^{-2}\), counting the empty
+word for \(g\le1\). For \(g>1\), retain first
+gain-crossing words. Legality and the unit
+test cost \((2/3)3^{-j}\) for a word of odd
+depth \(j\). Summing over this prefix-free
+event is \((2/3)\mathbb E[G_\tau^{-1};\tau<\infty]\)
+under the geometric valuation law. The
+positive mean-one gain martingale gives the
+bound. A possible continuation to a unit
+cannot pass through a nonunit odd state.
+[First gain-crossing precedent, Weaver Paper 177 v1](https://rstation.ai/problems/collatz/papers/177/v1)
+
+Now condition the root to be \(71\bmod3^8\).
+All relevant words at depth less than eight
+have the same legality and unit status as at the
+reference root. At depth eight each integral word
+maps the conditional Haar ball bijectively to a
+fresh unrestricted Haar residual. A later word of
+multiplier at most \(B_*\) would have continuation
+gain at least \(1/(B_*G_w)\) after such a prefix of
+gain \(G_w\). The conditional bad probability is
+at most \((2/3)B_*^2\sum_w G_w^2\) over integral
+depth-eight prefixes. The reference is
+nonperiodic, and its prefixes give distinct actual
+odd sources \(v\) with \(U^8(v)=71\). For those
+beyond the finite search limit \(L=200000\), use
+\(G_w\le 71/v\) and the reciprocal-square odd
+tail bound \(1/(2(L-1))\).
+
+The finite exact replay checks 100,000 odd
+sources through this limit and finds 324
+depth-eight approaches. The weighted partial
+bound is \(5086120005/8589934592\), and the tail
+bound is \(82591744/3936580317\). Their sum is
+less than \(5/8\). Thus the stated shape holds
+on a subset of Haar mass at least
+\((3/8)3^{-8}\). Equation (2) gives the atom
+above by multiplying this mass by
+\((1/2)(13/256)\), since no negative atom can
+occur at a dyadic log width. The finite
+shape and bounded-source proofs are checked
+with integer and rational arithmetic. The
+embedding and curvature transfer are written
+proofs.
+[Exact root-71 replay](verification/check_octave_atom_71.py)
+
 ## A charge identity at saturation
 
 The pointwise stationary saturation proof already
@@ -226,7 +307,7 @@ whose Haar expectation is finite by the
 same generation count. It follows that
 the capped curvature has finite variation
 and is purely atomic on \((0,T)\).
-Its support is in \(\mathcal S_0\cup(T+\mathcal
+All its atoms lie in \(\mathcal S_0\cup(T+\mathcal
 S_0)\), where
 \(\mathcal S_0=\{m\ln3-n\ln2:m,n\in\mathbb Z\}\).
 Indeed the cell endpoints and the cap-mask

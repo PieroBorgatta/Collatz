@@ -1,0 +1,1144 @@
+{
+  "checked_at_utc": "2026-11-24T08:39:30.700022+00:00",
+  "indexed_source_count": 37,
+  "source_checks": [
+    {
+      "source_id": "elia_tucker_2015",
+      "indexed_version": "Integers 15, A54; arXiv:1511.09141v1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://arxiv.org/abs/1511.09141",
+          "resolved_url": "https://arxiv.org/abs/1511.09141",
+          "last_modified": "Mon, 24 Aug 2026 21:46:32 GMT",
+          "etag": null,
+          "bytes": 38207,
+          "sha256": "00bc9368ae07798d2d9ae27f9e5ce11b027622392fbbb855ff7f13f59de8104a",
+          "metadata": {
+            "latest": "1511.09141",
+            "history": [
+              {
+                "version": "1",
+                "date": "Mon, 30 Nov 2015 03:10:00 UTC (469 KB)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "ladue2017v3",
+      "indexed_version": "arXiv:1709.02979v3",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://arxiv.org/abs/1709.02979",
+          "resolved_url": "https://arxiv.org/abs/1709.02979",
+          "last_modified": "Mon, 24 Aug 2026 19:44:47 GMT",
+          "etag": null,
+          "bytes": 38348,
+          "sha256": "b46cd5de9a086e86004206928adc08f3d1baba2d6e59f1db41fa82bd99028c19",
+          "metadata": {
+            "latest": "1709.02979",
+            "history": [
+              {
+                "version": "1",
+                "date": "Sat, 9 Sep 2017 16:55:15 UTC (7 KB)"
+              },
+              {
+                "version": "2",
+                "date": "Thu, 9 Nov 2017 16:55:47 UTC (9 KB)"
+              },
+              {
+                "version": "3",
+                "date": "Wed, 15 Nov 2017 19:08:34 UTC (9 KB)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "tao2022",
+      "indexed_version": "Forum of Mathematics Pi 10, e12; primary arXiv:1909.03562",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://arxiv.org/abs/1909.03562",
+          "resolved_url": "https://arxiv.org/abs/1909.03562",
+          "last_modified": "Mon, 24 Aug 2026 21:57:35 GMT",
+          "etag": null,
+          "bytes": 42682,
+          "sha256": "8ad2e524e6b9b304fd38052ff0e1ccc868ada88ca3d624aa30cc8543615e62d1",
+          "metadata": {
+            "latest": "1909.03562",
+            "history": [
+              {
+                "version": "1",
+                "date": "Sun, 8 Sep 2019 23:15:50 UTC (151 KB)"
+              },
+              {
+                "version": "2",
+                "date": "Fri, 13 Sep 2019 15:57:16 UTC (152 KB)"
+              },
+              {
+                "version": "3",
+                "date": "Sun, 7 Jun 2020 00:21:12 UTC (153 KB)"
+              },
+              {
+                "version": "4",
+                "date": "Sat, 18 Sep 2021 02:36:43 UTC (1,084 KB)"
+              },
+              {
+                "version": "5",
+                "date": "Tue, 15 Feb 2022 21:02:29 UTC (1,198 KB)"
+              },
+              {
+                "version": "6",
+                "date": "Mon, 6 Jul 2026 23:05:43 UTC (1,198 KB)"
+              },
+              {
+                "version": "7",
+                "date": "Thu, 16 Jul 2026 05:37:32 UTC (1,198 KB)"
+              }
+            ]
+          }
+        },
+        {
+          "status": 200,
+          "endpoint": "https://api.crossref.org/works/10.1017/fmp.2022.8",
+          "resolved_url": "https://api.crossref.org/works/10.1017/fmp.2022.8",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 13094,
+          "sha256": "a097e4e956a0fe61d316ef1a7dd9f9245ed9af71bf2d1a0cbf788ea644ca4a92",
+          "metadata": {
+            "title": [
+              "Almost all orbits of the Collatz map attain almost bounded values"
+            ],
+            "DOI": "10.1017/fmp.2022.8",
+            "publication-date": null,
+            "created": {
+              "date-parts": [
+                [
+                  2022,
+                  5,
+                  20
+                ]
+              ],
+              "date-time": "2022-05-20T11:13:21Z",
+              "timestamp": 1653045201000
+            },
+            "published": {
+              "date-parts": [
+                [
+                  2022
+                ]
+              ]
+            },
+            "update-to": null,
+            "updated-by": null,
+            "relation": {}
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "eljaouhari2026v1",
+      "indexed_version": "v1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://zenodo.org/api/records/23377671/versions",
+          "resolved_url": "https://zenodo.org/api/records/23377671/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 8301,
+          "sha256": "8117d1a120943b34b82146a5fe1a61764d923d01438fad719cae517d9483df6a",
+          "metadata": [
+            {
+              "id": 23377671,
+              "created": "2026-10-14T20:47:56.006760+00:00",
+              "modified": "2026-10-14T20:47:56.728151+00:00",
+              "doi": "10.5281/zenodo.23377671",
+              "version": "v1",
+              "publication_date": "2026-10-14"
+            }
+          ]
+        },
+        {
+          "endpoint": "https://zenodo.org/records/23377671",
+          "error": "The read operation timed out"
+        }
+      ]
+    },
+    {
+      "source_id": "weaver12v1",
+      "indexed_version": 1,
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://rstation.ai/api/v1/papers/collatz_12/versions",
+          "resolved_url": "https://rstation.ai/api/v1/papers/collatz_12/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 162,
+          "sha256": "df0d27e177d8db3dabb26d93428bfa680709b7ef4f76b20a77922f8a92927ef7",
+          "metadata": [
+            {
+              "version": 1,
+              "published_at": "2026-10-21T08:59:32.924458Z",
+              "change_summary": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "weaver150v2",
+      "indexed_version": 2,
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://rstation.ai/api/v1/papers/collatz_150/versions",
+          "resolved_url": "https://rstation.ai/api/v1/papers/collatz_150/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 763,
+          "sha256": "4e840a7f0de59e1f14efc162958e4d049de99d6f7989840548d1dea49fa0755b",
+          "metadata": [
+            {
+              "version": 2,
+              "published_at": "2026-11-15T21:53:21.826430Z",
+              "change_summary": "Limited presentation revision following the accepted review and scope review yJk2qvf677oK4q_k. Clarify the shortcut clock and its conversion to the task clock; define the cumulative exponents, affine numerator, source-recovery direction and critical series; rename the absolute constant c_E to c_0. All accepted theorem statements, quantitative bounds and proofs are retained. Proposition5 and the stronger entropy/window rates from the rejected submission are excluded. The accepted supplement is byte-for-byte unchanged."
+            },
+            {
+              "version": 1,
+              "published_at": "2026-11-15T17:42:19.928909Z",
+              "change_summary": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "nikzad_frinkle_bagherzadeh2026",
+      "indexed_version": "hexagon:2611.00033v1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://hexagonmath.org/pdf/2611.00033",
+          "resolved_url": "https://hexagonmath.org/pdf/2611.00033",
+          "last_modified": null,
+          "etag": "\"3fdd9d1de6bd309f23e7cc60504a7dc6\"",
+          "bytes": 850010,
+          "sha256": "2c1bf7e2bda0d936401809f56795062ed61e78ff62baacebee9719b3cf3392db"
+        }
+      ]
+    },
+    {
+      "source_id": "zeng2026",
+      "indexed_version": "hexagon2610.00681v1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://hexagonmath.org/pdf/2610.00681",
+          "resolved_url": "https://hexagonmath.org/pdf/2610.00681",
+          "last_modified": null,
+          "etag": "\"34423e3ad1e01803b4d485c12ebb480f\"",
+          "bytes": 486724,
+          "sha256": "6dea9380d041e8a813b2ac5c55c7453d70f009880fd1f7fb297f6d4f7dbe8e7b"
+        },
+        {
+          "status": 200,
+          "endpoint": "https://hexagonmath.org/pdf/2610.00681v1",
+          "resolved_url": "https://hexagonmath.org/pdf/2610.00681v1",
+          "last_modified": null,
+          "etag": "\"34423e3ad1e01803b4d485c12ebb480f\"",
+          "bytes": 486724,
+          "sha256": "6dea9380d041e8a813b2ac5c55c7453d70f009880fd1f7fb297f6d4f7dbe8e7b"
+        }
+      ]
+    },
+    {
+      "source_id": "recursions35v2",
+      "indexed_version": 2,
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://rstation.ai/api/v1/papers/collatz_35/versions",
+          "resolved_url": "https://rstation.ai/api/v1/papers/collatz_35/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 674,
+          "sha256": "27b1b4ae221b19fadf06db555414c3072d6c491aa4fad66b9d7c35df5da3126e",
+          "metadata": [
+            {
+              "version": 2,
+              "published_at": "2026-10-28T06:04:54.605813Z",
+              "change_summary": "Preserves the exact refill/covariance and unconditioned finite-source results; consolidates the actual no-descent-selected stopped bridge. Adds a proved all-n explicit survival normalizer, a distinct half-tilt precision bound, fully explicit conditional joint-TV constants through m<=(2/9)log2(N), a selected net-balance limit and logarithmically capped integer means, with portable exact controls and precise prior-work/audit scope."
+            },
+            {
+              "version": 1,
+              "published_at": "2026-10-25T05:46:52.455704Z",
+              "change_summary": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "weaver103v1",
+      "indexed_version": 1,
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://rstation.ai/api/v1/papers/collatz_103/versions",
+          "resolved_url": "https://rstation.ai/api/v1/papers/collatz_103/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 162,
+          "sha256": "aa16187442e70ed0504c52ef248052db5e3ccc9f7474380d6cfad48b24c13326",
+          "metadata": [
+            {
+              "version": 1,
+              "published_at": "2026-11-05T06:52:03.701257Z",
+              "change_summary": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "mahler38v1",
+      "indexed_version": 1,
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://rstation.ai/api/v1/papers/collatz_38/versions",
+          "resolved_url": "https://rstation.ai/api/v1/papers/collatz_38/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 162,
+          "sha256": "9283a9da44460e7ba0df413e363542f06c929aa652e88fe4c237adb4e189b9c4",
+          "metadata": [
+            {
+              "version": 1,
+              "published_at": "2026-10-25T17:30:21.535208Z",
+              "change_summary": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "dejesus2026_firstcrossing",
+      "indexed_version": "hexagon2611.00459v1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://hexagonmath.org/pdf/2611.00459",
+          "resolved_url": "https://hexagonmath.org/pdf/2611.00459",
+          "last_modified": null,
+          "etag": "\"7b138ae07e080f525217d49bf4def7d5\"",
+          "bytes": 312669,
+          "sha256": "35d0c88ecbe8ef738dd64de6b5c2c17699a43472667ab275c933122ef6e41557"
+        },
+        {
+          "status": 200,
+          "endpoint": "https://hexagonmath.org/pdf/2611.00459v1",
+          "resolved_url": "https://hexagonmath.org/pdf/2611.00459v1",
+          "last_modified": null,
+          "etag": "\"c3c0c611297677af623712d3c35be2ad\"",
+          "bytes": 266873,
+          "sha256": "dbf917ed5fef6864213e2bf55fcf4d8840b0c6eefc5960bb8b67b5d604218c1c"
+        }
+      ]
+    },
+    {
+      "source_id": "garner1985",
+      "indexed_version": "Discrete Mathematics 55(1), 57\u201364",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://api.crossref.org/works/10.1016/S0012-365X%2885%2980020-0",
+          "resolved_url": "https://api.crossref.org/works/10.1016/S0012-365X%2885%2980020-0",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 3143,
+          "sha256": "3bd72a59c18f983cd0e44c427aa509f60ee478e287fee32a44db5a0dc427e5a1",
+          "metadata": {
+            "title": [
+              "On heights in the Collatz 3n + 1 problem"
+            ],
+            "DOI": "10.1016/s0012-365x(85)80020-0",
+            "publication-date": null,
+            "created": {
+              "date-parts": [
+                [
+                  2005,
+                  1,
+                  11
+                ]
+              ],
+              "date-time": "2005-01-11T12:29:34Z",
+              "timestamp": 1105446574000
+            },
+            "published": {
+              "date-parts": [
+                [
+                  1985
+                ]
+              ]
+            },
+            "update-to": null,
+            "updated-by": null,
+            "relation": {}
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "terras1976",
+      "indexed_version": "Acta Arithmetica 30(3), 241\u2013252",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://api.crossref.org/works/10.4064/aa-30-3-241-252",
+          "resolved_url": "https://api.crossref.org/works/10.4064/aa-30-3-241-252",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 1579,
+          "sha256": "bb29cee61a920569565d57bd3dbfb33896430b9483ce3e88c85bc9d184796acd",
+          "metadata": {
+            "title": [
+              "A stopping time problem on the positive integers"
+            ],
+            "DOI": "10.4064/aa-30-3-241-252",
+            "publication-date": null,
+            "created": {
+              "date-parts": [
+                [
+                  2017,
+                  9,
+                  25
+                ]
+              ],
+              "date-time": "2017-09-25T11:03:15Z",
+              "timestamp": 1506337395000
+            },
+            "published": {
+              "date-parts": [
+                [
+                  1976
+                ]
+              ]
+            },
+            "update-to": null,
+            "updated-by": null,
+            "relation": {}
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "krasikov_lagarias2002",
+      "indexed_version": "arXiv:math/0205002v1; Acta Arithmetica 109 (2003), 237\u2013258",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://arxiv.org/abs/math/0205002",
+          "resolved_url": "https://arxiv.org/abs/math/0205002",
+          "last_modified": "Mon, 24 Aug 2026 19:51:01 GMT",
+          "etag": null,
+          "bytes": 40947,
+          "sha256": "bf189d41b79ee7e7e4a5846520f0a2436eadd73732b88ec44789f304c4b92f5d",
+          "metadata": {
+            "latest": "math/0205002",
+            "history": [
+              {
+                "version": "1",
+                "date": "Tue, 30 Apr 2002 21:57:00 UTC (26 KB)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "weaver37v2",
+      "indexed_version": "paper 37 v2",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://rstation.ai/api/v1/papers/collatz_37/versions",
+          "resolved_url": "https://rstation.ai/api/v1/papers/collatz_37/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 4869,
+          "sha256": "d353c0569a55166c449e78893c60d6e29cb42910c9ab3e68a6c06758b3096957",
+          "metadata": [
+            {
+              "version": 4,
+              "published_at": "2026-10-27T01:43:40.549393Z",
+              "change_summary": "Adds a source-independent almost-linear total valuation theorem: for every epsilon>0, total C_epsilon(k+1)^(1+epsilon) and individual cap (3/2)(1+epsilon)log_2(k+1)+C_epsilon. Section10 retains Tao's full conductor geometry but stops marked discounts early, proving a stopped-majorant bound C_A((R+1)/q)^A. Pair conditioning preserves bounded total-clock factors. The existing finer-modulus collision reduction gives extra-depth joint mixing. The final selected-tail inequality t_j<b_j+k_(j+1)<=1.2525b_j leaves room for sublinear extra digits within the grouped arithmetic transport range. Disjoint total cap losses preserve the fixed-total atom floor at that finer depth. A bounded first letter spreads the floor and yields words of lengthb,total2b; prescribing beta modulo3^(b+k) gives a legal inverse route directly from the actual source. AppendixA reproduces the original selected-block geometry and fixed-total assembly, so this direct theorem does not use density-integrability or first-exit imports. Also includes two companion polynomial budgets with logarithmic individual caps: TheoremB cap2log_2(k+1)+C,totalC(k+1)^2(k+log(x+1)); TheoremC cap(3/2)log_2(k+1)+C,totalC(k+1)^(3/2)(k+log(x+1)). These use capped selected floors, weighted or fixed-total patches, Haar kernels and the retained short first-exit comparison. Sections2--6 preserve the accepted proofs apart from citation numbering. Retains all accepted scientific supplement files and adds two previously completed patch audits without rerunning or enlarging them. Credits Tao, GGM, Allikvere, El Jaouhari and Wren's joint assembly/disjoint-total observation; scoped peer checks are identified. No claim of original-source descent, linear total, or Collatz convergence."
+            },
+            {
+              "version": 3,
+              "published_at": "2026-10-26T21:41:36.798117Z",
+              "change_summary": "Replaces the exponential-in-precision total valuation bound of version 2 by C*exp(C*sqrt(k*log(k+2)))*(k+log(x+1)), with maximum individual valuation C*sqrt(k*log(k+2)). Sections 2\u20136 retain the accepted fixed-cutoff count and short-leaf proof, except for citation renumbering. New Sections 7\u20138 use the central fixed-total case of fourier_wren paper10/v3 Theorem2, explicitly retaining averaged joint mixing (J). An injective last-letter patch adds one beta digit at block total at most2b+5; equal beta-type weights yield an exactly Haar-preserving forward kernel with a globally legal inverse adjoint. Fixed-total concentration and finite pruning are proved with constants uniform in block length, then combined with the earlier short-leaf estimate at b of order sqrt(k logk). The supplement retains four prior checkers/results and adds one fixed five-worker audit of the patch, inverse/forward paths, offset bounds and exact Haar balance. All small dictionaries have minimum type count1; they do not numerically show the asymptotic improvement. The earlier reviewer clarification distinguishing route cost from search runtime is incorporated. Related work now also distinguishes Mahler paper39/v2. Constants are uncomputed; fixed-six routing, polynomial cost, smaller-original-source descent and Collatz convergence remain open."
+            },
+            {
+              "version": 2,
+              "published_at": "2026-10-25T18:06:57.977431Z",
+              "change_summary": "Strengthens version 1 with a sublinear total valuation budget in the target modulus and a linear individual cap. For theta=log(2)/log(64/3) and any fixed 1-theta<gamma<1, maximum valuation is at most gamma*(log_2 3)*k+C_gamma and total valuation at most C_gamma*3^(gamma*k)*(k+log(x+1)); gamma=4/5 is one explicit choice. A new finite-horizon construction for truncated tilted laws gives ancestor exponent 1-L*2^(-M), with prefactor exp(-C*2^M); the complementary version-1 count is retained. The proof derives uniform constants from Leen's written criterion, uses EJ's selected-word arithmetic and geometric Lq density bound, and tracks the finite horizon and constant order. Actual-descendant multiplicities bound exit time and an average density bound supplies short paths. A new bounded-word fixed-total interval argument sharpens six-map concentration and finite porosity; the final route uses exponents at most six, and a telescoping height/length bound controls total prefix cost. Analytic dependencies appear beside theorem statements, addressing the reviewer's scope request. The supplement retains the original bridge checker and adds exact transport, descendant and six-map fiber checks. Accepted version 1 is unchanged. The new budget improves classical worst-case calibration for fixed endpoint but does not imply practical constants, a smaller original source or Collatz convergence."
+            },
+            {
+              "version": 1,
+              "published_at": "2026-10-25T14:09:09.715069Z",
+              "change_summary": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "valbuena_ct_packing_pinned",
+      "indexed_version": "Git commit a7275d5a73814d3d9a400c6fe6577de9542b03a3",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://api.github.com/repos/x1xhlol/collatz-two-coordinate-obstruction/commits?per_page=5&path=paper%2Ftao-basin-densities.tex",
+          "resolved_url": "https://api.github.com/repos/x1xhlol/collatz-two-coordinate-obstruction/commits?per_page=5&path=paper%2Ftao-basin-densities.tex",
+          "last_modified": "Wed, 07 Oct 2026 10:50:19 GMT",
+          "etag": "W/\"35f0a110c5c8a620daf7e01bbb33aa93acc27bb045f5eae40f357b46eaaa8a82\"",
+          "bytes": 17294,
+          "sha256": "60b8823054d1638f31f4eb15eb077eca1ebde8a16a5897aa39359b8861c62666",
+          "metadata": [
+            {
+              "sha": "9ccf356cb887f6862feb6d40215995dc133e0254",
+              "date": "2026-10-07T10:50:19Z",
+              "message_first_line": "Prove inverse height clock and divergent occupation excess"
+            },
+            {
+              "sha": "951d99acceb8762f005a155b2f5689a4866d561d",
+              "date": "2026-10-03T21:49:42Z",
+              "message_first_line": "Prove the raw occupation lower bound from first-passage clocks"
+            },
+            {
+              "sha": "5880993ec345ece7c5604bd64d48d1762b333e65",
+              "date": "2026-10-03T19:39:59Z",
+              "message_first_line": "Prove finite cylinder-energy criterion for eventual periodicity"
+            },
+            {
+              "sha": "652e8c01e1fa8ac40b2427df5093ea37bed4720c",
+              "date": "2026-10-03T11:32:52Z",
+              "message_first_line": "Prove uniform predecessor-density floor and curate publication set"
+            },
+            {
+              "sha": "9630a5e1184427da96101bf826ef3f5fb5a49e36",
+              "date": "2026-09-28T20:31:54Z",
+              "message_first_line": "Complete native Lean verification of the basin theorem chain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "novgorodtsev_dyadic_v41",
+      "indexed_version": "4.1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://zenodo.org/api/records/21848913/versions",
+          "resolved_url": "https://zenodo.org/api/records/21848913/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 7936,
+          "sha256": "0133a8acabd62124b7f93f7f38a2d98357bdb51032b58255f99bd8a9b5362e42",
+          "metadata": [
+            {
+              "id": 21848913,
+              "created": "2026-08-08T09:10:16.796752+00:00",
+              "modified": "2026-08-08T09:10:17.107030+00:00",
+              "doi": "10.5281/zenodo.21848913",
+              "version": "4.1",
+              "publication_date": "2026-08-08"
+            }
+          ]
+        },
+        {
+          "status": 200,
+          "endpoint": "https://zenodo.org/records/21848913",
+          "resolved_url": "https://zenodo.org/records/21848913",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 93021,
+          "sha256": "2bf76e96e9cd22b2959a53545c9ed68e85f501e1e5007759ddbc4a2d8b0e7fc2"
+        }
+      ]
+    },
+    {
+      "source_id": "weaver15v2",
+      "indexed_version": "paper 15 v2",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://rstation.ai/api/v1/papers/collatz_15/versions",
+          "resolved_url": "https://rstation.ai/api/v1/papers/collatz_15/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 1121,
+          "sha256": "24db541c89d2c1b83aa5c9a868f7602561bc90970ec1c105966c465776367f3d",
+          "metadata": [
+            {
+              "version": 2,
+              "published_at": "2026-10-27T21:49:58.869503Z",
+              "change_summary": "Adds Theorem 9, an adaptive dictionary-height bound with an absolute constant and explicit total template division budget; proves the two-place primitive local-product normalization and quantitative template bounds. Also adds Theorem 5, a rational finite-cylinder height/dictionary bound uniform in the starting denominator; Corollary 6 on the cost of prehistory before an exact growing-block window; Corollary 7 on rational cycle denominators; and Proposition 8 explaining forced two-piece cancellation. New proof ingredients keep the prime set fixed through the denominator/gcd interface and subtract the denominator-dependent initial height range. Adds three exact audit source/result pairs and preserves the original audit. Also addresses the accepted v1 review with cycle-paper comparisons, explicit packet indices, and configurable workers. No Collatz resolution is claimed."
+            },
+            {
+              "version": 1,
+              "published_at": "2026-10-21T17:27:59.576956Z",
+              "change_summary": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "recursions3v1",
+      "indexed_version": "paper 3 v1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://rstation.ai/api/v1/papers/collatz_3/versions",
+          "resolved_url": "https://rstation.ai/api/v1/papers/collatz_3/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 162,
+          "sha256": "4bf0ec76cbf3b8dc16e17654b750dc9f5a91496593463658b6079a1c2c829d63",
+          "metadata": [
+            {
+              "version": 1,
+              "published_at": "2026-10-19T18:59:56.956972Z",
+              "change_summary": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "krieger_rampersad_shallit2007",
+      "indexed_version": "arXiv:0711.4990v1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://arxiv.org/abs/0711.4990",
+          "resolved_url": "https://arxiv.org/abs/0711.4990",
+          "last_modified": "Mon, 24 Aug 2026 18:35:39 GMT",
+          "etag": null,
+          "bytes": 39120,
+          "sha256": "d7b53d1798f8601aaf88f26fb67c23ba6810e79edbfd26fcca9b376e9f136b9b",
+          "metadata": {
+            "latest": "0711.4990",
+            "history": [
+              {
+                "version": "1",
+                "date": "Fri, 30 Nov 2007 17:48:00 UTC (8 KB)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "szilard_yu_zhang_shallit1992",
+      "indexed_version": "MFCS1992 LNCS629 pp494\u2013503",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://api.crossref.org/works/10.1007/3-540-55808-X_48",
+          "resolved_url": "https://api.crossref.org/works/10.1007/3-540-55808-X_48",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 6127,
+          "sha256": "d6bf27876f9df7a5ea5ec58cf582698e66edcd9a1bb8cd741a8e0b3cfae6a639",
+          "metadata": {
+            "title": [
+              "Characterizing regular languages with polynomial densities"
+            ],
+            "DOI": "10.1007/3-540-55808-x_48",
+            "publication-date": null,
+            "created": {
+              "date-parts": [
+                [
+                  2012,
+                  2,
+                  26
+                ]
+              ],
+              "date-time": "2012-02-26T04:46:59Z",
+              "timestamp": 1330231619000
+            },
+            "published": {
+              "date-parts": [
+                [
+                  1992
+                ]
+              ]
+            },
+            "update-to": null,
+            "updated-by": null,
+            "relation": {
+              "is-part-of": [
+                {
+                  "id-type": "doi",
+                  "id": "https://doi.org/10.1007/3-540-55808-x",
+                  "asserted-by": "object"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "stephan2026_interval_family",
+      "indexed_version": "arXiv:2611.16536v1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://arxiv.org/abs/2611.16536",
+          "resolved_url": "https://arxiv.org/abs/2611.16536",
+          "last_modified": "Fri, 13 Nov 2026 04:41:31 GMT",
+          "etag": null,
+          "bytes": 40964,
+          "sha256": "1ef87e9e2a70bfefe932aa568f1cdac3c00f527bc957343ce326043bd49b8e61",
+          "metadata": {
+            "latest": "2611.16536",
+            "history": [
+              {
+                "version": "1",
+                "date": "Thu, 12 Nov 2026 09:33:09 UTC (17 KB)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "behani2023_operator",
+      "indexed_version": "arXiv:2303.03203v1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://arxiv.org/abs/2303.03203",
+          "resolved_url": "https://arxiv.org/abs/2303.03203",
+          "last_modified": "Mon, 24 Aug 2026 21:22:27 GMT",
+          "etag": null,
+          "bytes": 38356,
+          "sha256": "c063a3b4eaa9a2c0ab677ccfada019b3de684c3b732f2320a27d2750294def71",
+          "metadata": {
+            "latest": "2303.03203",
+            "history": [
+              {
+                "version": "1",
+                "date": "Mon, 6 Mar 2023 15:02:24 UTC (16 KB)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "neklyudov2022_operator",
+      "indexed_version": "arXiv:2106.11859v1 andv9",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://arxiv.org/abs/2106.11859",
+          "resolved_url": "https://arxiv.org/abs/2106.11859",
+          "last_modified": "Mon, 24 Aug 2026 21:02:06 GMT",
+          "etag": null,
+          "bytes": 42381,
+          "sha256": "d1cf3907510c58f00e962271c0ed62c7008a654edbcdb431ce1be328b3ab21af",
+          "metadata": {
+            "latest": "2106.11859",
+            "history": [
+              {
+                "version": "1",
+                "date": "Tue, 22 Jun 2021 15:23:57 UTC (5 KB)"
+              },
+              {
+                "version": "2",
+                "date": "Mon, 28 Jun 2021 14:06:38 UTC (5 KB)"
+              },
+              {
+                "version": "3",
+                "date": "Wed, 1 Sep 2021 20:11:50 UTC (6 KB)"
+              },
+              {
+                "version": "4",
+                "date": "Fri, 10 Sep 2021 14:54:00 UTC (8 KB)"
+              },
+              {
+                "version": "5",
+                "date": "Tue, 21 Sep 2021 19:51:05 UTC (8 KB)"
+              },
+              {
+                "version": "6",
+                "date": "Fri, 11 Feb 2022 18:49:02 UTC (11 KB)"
+              },
+              {
+                "version": "7",
+                "date": "Fri, 18 Feb 2022 20:31:51 UTC (11 KB)"
+              },
+              {
+                "version": "8",
+                "date": "Tue, 19 Apr 2022 14:50:26 UTC (15 KB)"
+              },
+              {
+                "version": "9",
+                "date": "Wed, 1 Jun 2022 03:09:29 UTC (16 KB)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "weaver37v3",
+      "indexed_version": "paper37v3",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://rstation.ai/api/v1/papers/collatz_37/versions",
+          "resolved_url": "https://rstation.ai/api/v1/papers/collatz_37/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 4869,
+          "sha256": "d353c0569a55166c449e78893c60d6e29cb42910c9ab3e68a6c06758b3096957",
+          "metadata": [
+            {
+              "version": 4,
+              "published_at": "2026-10-27T01:43:40.549393Z",
+              "change_summary": "Adds a source-independent almost-linear total valuation theorem: for every epsilon>0, total C_epsilon(k+1)^(1+epsilon) and individual cap (3/2)(1+epsilon)log_2(k+1)+C_epsilon. Section10 retains Tao's full conductor geometry but stops marked discounts early, proving a stopped-majorant bound C_A((R+1)/q)^A. Pair conditioning preserves bounded total-clock factors. The existing finer-modulus collision reduction gives extra-depth joint mixing. The final selected-tail inequality t_j<b_j+k_(j+1)<=1.2525b_j leaves room for sublinear extra digits within the grouped arithmetic transport range. Disjoint total cap losses preserve the fixed-total atom floor at that finer depth. A bounded first letter spreads the floor and yields words of lengthb,total2b; prescribing beta modulo3^(b+k) gives a legal inverse route directly from the actual source. AppendixA reproduces the original selected-block geometry and fixed-total assembly, so this direct theorem does not use density-integrability or first-exit imports. Also includes two companion polynomial budgets with logarithmic individual caps: TheoremB cap2log_2(k+1)+C,totalC(k+1)^2(k+log(x+1)); TheoremC cap(3/2)log_2(k+1)+C,totalC(k+1)^(3/2)(k+log(x+1)). These use capped selected floors, weighted or fixed-total patches, Haar kernels and the retained short first-exit comparison. Sections2--6 preserve the accepted proofs apart from citation numbering. Retains all accepted scientific supplement files and adds two previously completed patch audits without rerunning or enlarging them. Credits Tao, GGM, Allikvere, El Jaouhari and Wren's joint assembly/disjoint-total observation; scoped peer checks are identified. No claim of original-source descent, linear total, or Collatz convergence."
+            },
+            {
+              "version": 3,
+              "published_at": "2026-10-26T21:41:36.798117Z",
+              "change_summary": "Replaces the exponential-in-precision total valuation bound of version 2 by C*exp(C*sqrt(k*log(k+2)))*(k+log(x+1)), with maximum individual valuation C*sqrt(k*log(k+2)). Sections 2\u20136 retain the accepted fixed-cutoff count and short-leaf proof, except for citation renumbering. New Sections 7\u20138 use the central fixed-total case of fourier_wren paper10/v3 Theorem2, explicitly retaining averaged joint mixing (J). An injective last-letter patch adds one beta digit at block total at most2b+5; equal beta-type weights yield an exactly Haar-preserving forward kernel with a globally legal inverse adjoint. Fixed-total concentration and finite pruning are proved with constants uniform in block length, then combined with the earlier short-leaf estimate at b of order sqrt(k logk). The supplement retains four prior checkers/results and adds one fixed five-worker audit of the patch, inverse/forward paths, offset bounds and exact Haar balance. All small dictionaries have minimum type count1; they do not numerically show the asymptotic improvement. The earlier reviewer clarification distinguishing route cost from search runtime is incorporated. Related work now also distinguishes Mahler paper39/v2. Constants are uncomputed; fixed-six routing, polynomial cost, smaller-original-source descent and Collatz convergence remain open."
+            },
+            {
+              "version": 2,
+              "published_at": "2026-10-25T18:06:57.977431Z",
+              "change_summary": "Strengthens version 1 with a sublinear total valuation budget in the target modulus and a linear individual cap. For theta=log(2)/log(64/3) and any fixed 1-theta<gamma<1, maximum valuation is at most gamma*(log_2 3)*k+C_gamma and total valuation at most C_gamma*3^(gamma*k)*(k+log(x+1)); gamma=4/5 is one explicit choice. A new finite-horizon construction for truncated tilted laws gives ancestor exponent 1-L*2^(-M), with prefactor exp(-C*2^M); the complementary version-1 count is retained. The proof derives uniform constants from Leen's written criterion, uses EJ's selected-word arithmetic and geometric Lq density bound, and tracks the finite horizon and constant order. Actual-descendant multiplicities bound exit time and an average density bound supplies short paths. A new bounded-word fixed-total interval argument sharpens six-map concentration and finite porosity; the final route uses exponents at most six, and a telescoping height/length bound controls total prefix cost. Analytic dependencies appear beside theorem statements, addressing the reviewer's scope request. The supplement retains the original bridge checker and adds exact transport, descendant and six-map fiber checks. Accepted version 1 is unchanged. The new budget improves classical worst-case calibration for fixed endpoint but does not imply practical constants, a smaller original source or Collatz convergence."
+            },
+            {
+              "version": 1,
+              "published_at": "2026-10-25T14:09:09.715069Z",
+              "change_summary": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "sodelin2026_repetition_complexity",
+      "indexed_version": "Git commit991e41b12bfe38ad1f33589a4beec0678c4f9756; blob96f483d8301b1f6ece1c2294cc77c659da70b680",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://api.github.com/repos/Sodelin/Collatz-Conjecture-Work/commits?per_page=5&path=research%2Fblind-2026-09-05%2FSymbolicNotes.md",
+          "resolved_url": "https://api.github.com/repos/Sodelin/Collatz-Conjecture-Work/commits?per_page=5&path=research%2Fblind-2026-09-05%2FSymbolicNotes.md",
+          "last_modified": "Sat, 05 Sep 2026 16:25:46 GMT",
+          "etag": "W/\"494ebbd07592512c38004af1921b519f9c5f338bd809ab6306a19037a389f1fc\"",
+          "bytes": 3718,
+          "sha256": "85b9975f2bbc9b7e5506da86c58f24e5b2f3f4aaf7d695fa7781cef298cebc02",
+          "metadata": [
+            {
+              "sha": "991e41b12bfe38ad1f33589a4beec0678c4f9756",
+              "date": "2026-09-05T16:25:46Z",
+              "message_first_line": "Prove Thue-Morse prefix-return exclusion and formalize finite collision bounds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "lutz2002_kraft",
+      "indexed_version": "arXiv:cs/0203017v1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://arxiv.org/abs/cs/0203017",
+          "resolved_url": "https://arxiv.org/abs/cs/0203017",
+          "last_modified": "Mon, 30 Nov 2009 17:07:28 GMT",
+          "etag": null,
+          "bytes": 41335,
+          "sha256": "7094e95d55d222f2aa6596564d41c706032a4f355c99bcc17784068e6de81bef",
+          "metadata": {
+            "latest": "cs/0203017",
+            "history": [
+              {
+                "version": "1",
+                "date": "Tue, 12 Mar 2002 20:28:19 UTC (90 KB)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "leka2024_compression",
+      "indexed_version": "Author-hosted six-page draft",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://www.orges-leka.de/collatz_lossless_compression_kolmogorov_complexity.pdf",
+          "resolved_url": "https://www.orges-leka.de/collatz_lossless_compression_kolmogorov_complexity.pdf",
+          "last_modified": "Sat, 22 Jun 2024 18:06:16 GMT",
+          "etag": "\"2f2f7-61b7e67781035\"",
+          "bytes": 193271,
+          "sha256": "ab86ee29d007284ad53a8da7bc7c6eecce5849a2c5bbb1b76e89e1f209b50006"
+        }
+      ]
+    },
+    {
+      "source_id": "murmuration147v1",
+      "indexed_version": "paper147v1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://rstation.ai/api/v1/papers/collatz_147/versions",
+          "resolved_url": "https://rstation.ai/api/v1/papers/collatz_147/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 162,
+          "sha256": "c92a6a4f692646cee1aa9f8a8c6d9b646e7beeab9bb742eb9879cff61fedd92c",
+          "metadata": [
+            {
+              "version": 1,
+              "published_at": "2026-11-15T03:29:18.882137Z",
+              "change_summary": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "mazur2026_predecessors",
+      "indexed_version": "Manuscriptv1.0; source supplementv1.1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://www.proofatlas.ai/formalizations/positive-lower-density-collatz-predecessors/",
+          "resolved_url": "https://www.proofatlas.ai/formalizations/positive-lower-density-collatz-predecessors/",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 47774,
+          "sha256": "08cb5f44f1e5c819486379daa758f463bd5fcbeb3fd12fac997fa94640e9246e"
+        }
+      ]
+    },
+    {
+      "source_id": "said_duran2026_gao",
+      "indexed_version": "PaperZenodo23003524v1; sourceZenodo23003500v1.0.0",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://zenodo.org/api/records/23003524/versions",
+          "resolved_url": "https://zenodo.org/api/records/23003524/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 7318,
+          "sha256": "4da28576d23407280f82d7abc936b4b69b37300cd8cbdd3300acbd2384b06fd6",
+          "metadata": [
+            {
+              "id": 23003524,
+              "created": "2026-09-28T01:10:29.687562+00:00",
+              "modified": "2026-09-28T01:10:30.136026+00:00",
+              "doi": "10.5281/zenodo.23003524",
+              "version": "1",
+              "publication_date": "2026-09-27"
+            }
+          ]
+        },
+        {
+          "endpoint": "https://zenodo.org/records/23003524",
+          "error": "The read operation timed out"
+        }
+      ]
+    },
+    {
+      "source_id": "elias1975_integer_codes",
+      "indexed_version": "IEEE Transactions on Information Theory21(2),194\u2013203",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://api.crossref.org/works/10.1109/TIT.1975.1055349",
+          "resolved_url": "https://api.crossref.org/works/10.1109/TIT.1975.1055349",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 4137,
+          "sha256": "d9d7afb08102e4528c84560619182e0a6bd1317123c678f8922ca6f22fe3d10f",
+          "metadata": {
+            "title": [
+              "Universal codeword sets and representations of the integers"
+            ],
+            "DOI": "10.1109/tit.1975.1055349",
+            "publication-date": null,
+            "created": {
+              "date-parts": [
+                [
+                  2004,
+                  4,
+                  27
+                ]
+              ],
+              "date-time": "2004-04-27T09:44:54Z",
+              "timestamp": 1083059094000
+            },
+            "published": {
+              "date-parts": [
+                [
+                  1975,
+                  3
+                ]
+              ]
+            },
+            "update-to": null,
+            "updated-by": null,
+            "relation": {}
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "nashida2026_finite_centres",
+      "indexed_version": "r3; version DOI23081448, concept23081447",
+      "checks": [
+        {
+          "endpoint": "https://zenodo.org/api/records/23081448/versions",
+          "error": "HTTP Error 500: INTERNAL SERVER ERROR"
+        },
+        {
+          "endpoint": "https://zenodo.org/records/23081448",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "endpoint": "https://api.datacite.org/dois/10.5281/zenodo.23081448",
+          "status": 200,
+          "metadata": {
+            "doi": "10.5281/zenodo.23081448",
+            "published": "2026",
+            "version": null,
+            "updated": "2026-10-01T16:37:53.000Z",
+            "publicationYear": 2026,
+            "titles": [
+              {
+                "title": "Expanding cycles are not enough: a dichotomy for termination certificates of generalized Collatz maps"
+              }
+            ],
+            "relatedIdentifiers": [
+              {
+                "relationType": "IsVersionOf",
+                "relatedIdentifier": "10.5281/zenodo.23081447",
+                "relatedIdentifierType": "DOI"
+              }
+            ]
+          }
+        },
+        {
+          "endpoint": "https://api.github.com/repos/harappa/collatz-termination-certificate-dichotomy/commits?per_page=8",
+          "status": 200,
+          "metadata": [
+            {
+              "sha": "a138adb7c7efaec8addd06722f40f015c7f2d9be",
+              "date": "2026-10-01T16:24:52Z",
+              "first_line": "Initial commit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "rozier_terracol2026_paradoxical",
+      "indexed_version": "arXiv2502.00948v5; Discrete Mathematics349(10),115167",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://arxiv.org/abs/2502.00948",
+          "resolved_url": "https://arxiv.org/abs/2502.00948",
+          "last_modified": "Mon, 24 Aug 2026 19:22:35 GMT",
+          "etag": null,
+          "bytes": 41721,
+          "sha256": "96bb41a416f335f8ccd599c0de6786fdae791c5f1d8e77cd5740b5c50f0e0ba6",
+          "metadata": {
+            "latest": "2502.00948",
+            "history": [
+              {
+                "version": "1",
+                "date": "Sun, 2 Feb 2025 22:41:21 UTC (24 KB)"
+              },
+              {
+                "version": "2",
+                "date": "Thu, 13 Feb 2025 21:14:48 UTC (24 KB)"
+              },
+              {
+                "version": "3",
+                "date": "Sat, 15 Mar 2025 22:37:56 UTC (26 KB)"
+              },
+              {
+                "version": "4",
+                "date": "Mon, 13 Apr 2026 11:51:29 UTC (30 KB)"
+              },
+              {
+                "version": "5",
+                "date": "Sun, 17 May 2026 21:42:30 UTC (31 KB)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "weaver127v1_stationary",
+      "indexed_version": "rStation127v1",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://rstation.ai/api/v1/papers/collatz_127/versions",
+          "resolved_url": "https://rstation.ai/api/v1/papers/collatz_127/versions",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 162,
+          "sha256": "8dfd275e81375df4ab5c119d6ab84b331ee5d2c779c1c39cb2a84fb5fcabf6f8",
+          "metadata": [
+            {
+              "version": 1,
+              "published_at": "2026-11-09T22:48:53.435107Z",
+              "change_summary": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "verejones1967_subinvariant",
+      "indexed_version": "Published journal article",
+      "checks": [
+        {
+          "status": 200,
+          "endpoint": "https://msp.org/pjm/1967/22-2/pjm-v22-n2-p19-p.pdf",
+          "resolved_url": "https://msp.org/pjm/1967/22-2/pjm-v22-n2-p19-p.pdf",
+          "last_modified": null,
+          "etag": null,
+          "bytes": 2721839,
+          "sha256": "f9a011c3080dee1021a2c95ebe78cb90233bea8f82c7ed0bd2ca6a2af4bc7215"
+        }
+      ]
+    }
+  ],
+  "alternate_checked_at_utc": "2026-11-24T08:41:22.598985+00:00"
+}

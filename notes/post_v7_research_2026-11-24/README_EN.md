@@ -81,7 +81,17 @@ ordinary trajectory may have a physical peak ceiling.
   predecessor density and survival law, uniform
   integrability there would exclude divergent components.
   Additional cycles remain possible.
-  [Signed flux and trace tails](adversarial/TRACE_FLUX_AND_INTEGRABILITY_EN.md)
+  [Signed flux and trace tails](adversarial/TRACE_FLUX_AND_INTEGRABILITY_EN.md) ·
+  [Exact fixed-mark flux](FIXED_MARK_TRACE_FLUX_EN.md)
+
+- Within a fixed finite observed cylinder, positive
+  refinements can have distinct smaller original units
+  attaching at successive observed odd targets with exact
+  off-parent gains. The dyadic variant permits prescribed
+  scale exponents and several attachments from one narrow
+  source band. [Sequential attachment](exits/SEQUENTIAL_OFF_PARENT_GAINS_EN.md) ·
+  [Prescribed dyadic gains](exits/DYADIC_SCALE_OFF_PARENT_GAINS_EN.md) ·
+  [Attachments before descent in expanding cylinders](exits/PREDESCENT_ATTACHMENT_CATALOGUES_EN.md)
 
 ## Evidence and next questions
 
@@ -102,4 +112,5 @@ for the imported constants. The open analytic issues include
 the full-band trace tail and the exact incoming contribution
 to the first-order optimal peak loss.
 [Primary-source refresh and precedence](literature/RECENT_PRIMARY_EN.md) ·
+[Research audit](AUDIT_EN.md) ·
 [Verification guide](VERIFICATION_EN.md)

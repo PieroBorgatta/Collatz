@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-24T08:44:02Z",
+  "recorded_git_head": "d652769410dccde73ec5c5d446202800758b63b7",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "mathlib_checkout": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "source": {
+    "path": "notes/post_v7_research_2026-11-24/exits/verification/DyadicScaleGuards.lean",
+    "sha256": "64415d52f68b7c2ee3630b876b02f9eaca5eebb50066c6aef03df8aa2c529983"
+  },
+  "compiled_object": {
+    "path": "work/post_v7_research_2026-11-24/exits/DyadicScaleGuards.olean",
+    "sha256": "6fc74ab8b9e5e45721a89f698ec9e2a5abd9ba4579fec0667f09c9c991ac6f8d"
+  },
+  "log": {
+    "path": "work/post_v7_research_2026-11-24/exits/dyadic_scale_guards.log",
+    "sha256": "99e34807dfd29b4e8318c2b55b38d21debe96bbd5500a2118da46969a2eb2eba"
+  },
+  "command": "LEAN_PATH=<compiled formal shift guards plus pinned cached package lib/lean directories> lean --threads=1 --tstack=65536 --root=<exits/verification> -o <work/exits/DyadicScaleGuards.olean> <exits/verification/DyadicScaleGuards.lean>",
+  "exit_code": 0,
+  "successful_elapsed_seconds": 13.35,
+  "audited_roots": {
+    "PostV7.DyadicScaleGuards.normalized_offset_by_odd_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.DyadicScaleGuards.first_departure_companion_offset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.DyadicScaleGuards.clock_shift_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "compiled_import_sha256": {
+    "FormalShiftGuards": "df88a2fd493f736796c8716b53abb0e7f614a18b2fec2eb6c49e22ddbc7f64c2"
+  },
+  "trust_boundary": "Checks the odd-count-only additive correction bound, the canonical offset after the alternate first departure, and exact homogeneous gain under the raw clock shift. The simultaneous chosen steering, CRT terminal selection, growing-list argument, first-contact proof, and inverse antichain property are paper deductions."
+}

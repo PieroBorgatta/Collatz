@@ -15,6 +15,7 @@ python3 "$n/check_antichain_optima.py" --bits 9 11 13 15 17 --cap 6
 python3 "$n/check_bottom_calibration.py"
 python3 "$n/check_partial_optima.py" --bits 9 11 13 15 17 --horizons 8 16 32 --cap 6
 python3 "$n/check_broad_capped_optima.py"
+python3 "$n/check_cut_residue_calibration.py"
 ```
 
 The first two commands build a matching primal antichain
@@ -28,6 +29,18 @@ The `--pair PARENT TARGET` option requires the stated
 parent edge and certifies the target's nonperiodicity by
 its finite actual path to one. The broad capped verifier
 exhausts its finite physical state space.
+
+The local exit constructions have independent ordinary
+path replays. These commands cover the sequential,
+dyadic-scale, target-window and bridge witnesses.
+
+```sh
+n=notes/post_v7_research_2026-11-24/exits/verification
+python3 "$n/check_sequential_off_parent_gains.py"
+python3 "$n/check_dyadic_scale_off_parent_gains.py"
+python3 "$n/check_target_window_exclusion.py"
+python3 "$n/check_near_neutral_band_bridges.py"
+```
 
 ## Stationary model and rigorous numerical enclosures
 
@@ -75,16 +88,17 @@ export LEAN_PATH="$w:$base_lean_path"
 lean --threads=1 "$n/verification/AntichainCharges.lean"
 lean --threads=1 "$n/verification/LocalFiniteCertificates.lean"
 lean --threads=1 "$n/adversarial/verification/BandMixedIncrement.lean"
-for module in FormalShiftGuards FiniteEvenResiduals TargetWindowGuards; do
+for module in FormalShiftGuards FiniteEvenResiduals TargetWindowGuards DyadicScaleGuards; do
   lean --threads=1 --tstack=65536 --root="$n/exits/verification" \
     -o "$w/$module.olean" "$n/exits/verification/$module.lean"
 done
 ```
 
-The replay checks 21 designated declarations in six
+The replay checks 24 designated declarations in seven
 source files, including the rational-band cover,
 first-arrival gain scaling, modular no-tie argument,
-mixed increments and elementary clock guards. Their
+mixed increments and elementary clock guards, including
+the odd-count offset and shifted-clock gain. Their
 axiom reports contain at most `propext`,
 `Classical.choice`, and `Quot.sound`. These checks
 cover the specified finite statements. The analytic
@@ -97,3 +111,4 @@ From the repository root run `python3 scripts/check_published_pdfs.py`.
 The current session verified all seven published PDF
 hashes. The standalone checkout was inspected at its
 opening commit `8960565` and stayed clean.
+[Exact output and Lean receipt](verification/REPLAY_RECEIPTS.json)

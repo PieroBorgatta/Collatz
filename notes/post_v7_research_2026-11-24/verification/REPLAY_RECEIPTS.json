@@ -1,0 +1,199 @@
+{
+  "baseline": "3f97b65",
+  "stationary_and_actual_replays_with_matching_output": [
+    {
+      "path": "work/post_v7_research_2026-11-24/exact_optima_full.json",
+      "bytes": 46441,
+      "sha256": "b751fd73dc81b3cd4b2c9150d2076c4f6a77c615328e7b81aca0baf6d053594e",
+      "matched_path": "work/post_v7_research_2026-11-24/final_exact_full_same_horizons.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/exact_optima_cap6.json",
+      "bytes": 28243,
+      "sha256": "f081f6c25013b888f1277d173fc254c2aeebbacfa64fb46471b614041752d761",
+      "matched_path": "work/post_v7_research_2026-11-24/final_exact_cap6_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/partial_optima.json",
+      "bytes": 67404,
+      "sha256": "4b0ff6a47452c97b825bfcdfaf066f9dc82507e2847451ae41221f26202bd4fc",
+      "matched_path": "work/post_v7_research_2026-11-24/final_partial_unrestricted_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/partial_optima_cap6.json",
+      "bytes": 62329,
+      "sha256": "65daa4c4dcb580d451d70b24398cabb8ca99269a28475168000d23d571c220af",
+      "matched_path": "work/post_v7_research_2026-11-24/final_partial_cap6_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/bottom_calibration_with_peaks.json",
+      "bytes": 15464,
+      "sha256": "90514ad802c295165717b24a907b0dd7a7970737283acf3aa76d3dd8e1481c5e",
+      "matched_path": "work/post_v7_research_2026-11-24/final_bottom_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/single_resonance.json",
+      "bytes": 810,
+      "sha256": "03074fdd4672aa67f53e778643095cfa1f79c043fcb11a53fe945f506cbf8025",
+      "matched_path": "work/post_v7_research_2026-11-24/final_single_resonance_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/thin_band_resonances.json",
+      "bytes": 1937,
+      "sha256": "d42243322854266f1fc0602580dc36528ff47cab0226677ac27fb7f4f39bc5e4",
+      "matched_path": "work/post_v7_research_2026-11-24/final_thin_resonance_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/peak_ladder_constant.json",
+      "bytes": 3848,
+      "sha256": "38d7b7a80c3e8359b1335765a2264977206a540d2402a08e41f864fc9e2f7d71",
+      "matched_path": "work/post_v7_research_2026-11-24/final_peak_ladder_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/broad_capped_optima.json",
+      "bytes": 6513,
+      "sha256": "00e49907d8a6f8c475a95d1535e8958a534dd46e0bfb64b9062eeb314745c4a2",
+      "matched_path": "work/post_v7_research_2026-11-24/final_broad_optima_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/cut_residue_calibration.json",
+      "bytes": 22790,
+      "sha256": "5ec48b257ff4ae59b9023e086e72a1a8ffe96cce49786b7647025e3e1b2de92d",
+      "matched_path": "work/post_v7_research_2026-11-24/final_cut_residue_optimized.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/stationary_floor_intervals15.log",
+      "bytes": 927,
+      "sha256": "86500022d26fa44abbdab515cdba8aba2b3f9ee2f20471016148e89c3fa1621f",
+      "matched_path": "work/post_v7_research_2026-11-24/final_stationary_floor_intervals15.log"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/saturation_bounds.json",
+      "bytes": 1717,
+      "sha256": "c213f0bbe1a6c4c23b9a82cd5303931528705173dd7b5bd194ca32869f47d5e4",
+      "matched_path": "work/post_v7_research_2026-11-24/final_saturation_bounds.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/capped_cells_2_depth16.log",
+      "bytes": 1508,
+      "sha256": "97feb32c106195b76669779eae2db3902bb9640a46d77e85b9032b046447560d",
+      "matched_path": "work/post_v7_research_2026-11-24/final_capped_cells_2_depth16.log"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/capped_charge_2_depth16_independent.json",
+      "bytes": 225,
+      "sha256": "dede9f581e2f3cde3c5068378ef9ffa4105e1762dabd1b1060327622ead561ec",
+      "matched_path": "work/post_v7_research_2026-11-24/final_capped_charge_2_depth16_independent.json"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/final_capped_frontier.log",
+      "bytes": 568,
+      "sha256": "3bb91ea6ca9863364d0c01c49e2723f69c03c884aa9bbacb357011e4ec34273e",
+      "matched_path": "work/post_v7_research_2026-11-24/final_capped_frontier_optimized.log"
+    }
+  ],
+  "retained_deeper_outputs": [
+    {
+      "path": "work/post_v7_research_2026-11-24/capped_charge_2_depth24_cpp.json",
+      "bytes": 229,
+      "sha256": "e93e04be0cbdb1fb98856e5df1b12fc1a67d3a74ac87a9ab4b1c4badd6c32581"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/capped_charge_16_depth14_cpp.json",
+      "bytes": 231,
+      "sha256": "11d6dea0a908ed1fd9062a77e5c62f2e2862e12441dbdd5de90b1a52b2fdea32"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/capped_charge_32_depth16_cpp.json",
+      "bytes": 232,
+      "sha256": "93aff6d59db928354e3315763eeef97e8f004855a8cc393b4d014873d715894d"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/stationary_floor_crosschecked9.json",
+      "bytes": 4011,
+      "sha256": "8dbd12e081ef9fc521e9711db3358cc28f8232048ca7098de69acfb5870687f4"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/two_digit_stopping.json",
+      "bytes": 865,
+      "sha256": "bff2dc4b166588bc3032c500ebc8e6b2652219fed5b005a87dd695fedbcecadc"
+    },
+    {
+      "path": "work/post_v7_research_2026-11-24/ternary_stopping_4_replay.jsonl",
+      "bytes": 251,
+      "sha256": "4fb8009effd3be933712eeef1a54727adff9ff339e2de6cb63dc10e26cf181fc"
+    }
+  ],
+  "lean": {
+    "version": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)",
+    "paths": [
+      {
+        "path": "notes/post_v7_research_2026-11-24/adversarial/verification/BandMixedIncrement.lean",
+        "bytes": 2771,
+        "sha256": "316e551867c960d33c36bbc150e3dd7bae2a425628a1b95cea5dfc0caf6fb770"
+      },
+      {
+        "path": "notes/post_v7_research_2026-11-24/exits/verification/DyadicScaleGuards.lean",
+        "bytes": 2634,
+        "sha256": "64415d52f68b7c2ee3630b876b02f9eaca5eebb50066c6aef03df8aa2c529983"
+      },
+      {
+        "path": "notes/post_v7_research_2026-11-24/exits/verification/FiniteEvenResiduals.lean",
+        "bytes": 4751,
+        "sha256": "bf1d1f58716ed0a837fce0c99fde6ac07346c8c0a49486e30fe8aa2b71f20f3b"
+      },
+      {
+        "path": "notes/post_v7_research_2026-11-24/exits/verification/FormalShiftGuards.lean",
+        "bytes": 3685,
+        "sha256": "4ce76e96cc2d0a63260861f4e0700d403174d683c9dfeaae2a3e7da1ffee1527"
+      },
+      {
+        "path": "notes/post_v7_research_2026-11-24/exits/verification/TargetWindowGuards.lean",
+        "bytes": 5068,
+        "sha256": "ce292e829cfde404229255f6020010b065ae07e0ae053604ccbf3738593d58b5"
+      },
+      {
+        "path": "notes/post_v7_research_2026-11-24/verification/AntichainCharges.lean",
+        "bytes": 1778,
+        "sha256": "42568d68c5491c401c8dc911cbebd77e22ba183f3e5352f319b16d58fd4b2bbb"
+      },
+      {
+        "path": "notes/post_v7_research_2026-11-24/verification/LocalFiniteCertificates.lean",
+        "bytes": 2393,
+        "sha256": "c93bd1603fc85f2894c12c966113598fcb4002f88174a6196bb848660c808f5d"
+      }
+    ],
+    "verified_roots": [
+      "PostV7.Nov24.AntichainCharges.antichain_weight_le_charge",
+      "PostV7.Nov24.AntichainCharges.truncated_charge_antitone",
+      "PostV7.Nov24.AntichainCharges.positive_charge_identity",
+      "PostV7.Nov24.LocalFiniteCertificates.grouped_gain_upper",
+      "PostV7.Nov24.LocalFiniteCertificates.conflict_cover_card",
+      "PostV7.Nov24.LocalFiniteCertificates.no_dyadic_gain_tie",
+      "PostV7.Nov24.BandMixedIncrement.mixed_add",
+      "PostV7.Nov24.BandMixedIncrement.max_mixed",
+      "PostV7.Nov24.BandMixedIncrement.mixed_raise",
+      "PostV7.Nov24.BandMixedIncrement.split_child_increment",
+      "PostV7.Nov24.BandMixedIncrement.finite_reference_increment",
+      "PostV7.FormalShiftGuards.negative_even_budget",
+      "PostV7.FormalShiftGuards.gain_bound",
+      "PostV7.FormalShiftGuards.isolated_integer_root_bound",
+      "PostV7.FiniteEvenResiduals.formal_offset_upper",
+      "PostV7.FiniteEvenResiduals.even_budget_gain_lower",
+      "PostV7.FiniteEvenResiduals.large_residual_avoids_minus_one",
+      "PostV7.FiniteEvenResiduals.small_residual_exits",
+      "PostV7.TargetWindowGuards.run_sub",
+      "PostV7.TargetWindowGuards.large_shift_outside_interval",
+      "PostV7.TargetWindowGuards.critical_mark_margins",
+      "PostV7.DyadicScaleGuards.normalized_offset_by_odd_count",
+      "PostV7.DyadicScaleGuards.first_departure_companion_offset",
+      "PostV7.DyadicScaleGuards.clock_shift_gain"
+    ],
+    "axiom_log": {
+      "path": "work/post_v7_research_2026-11-24/lean_verified_24.log",
+      "bytes": 2645,
+      "sha256": "9f3f31890157e222dfd8bc35610c7eb12ba7a8a398a8e2748938a77c25a0d0e1"
+    }
+  },
+  "published_pdfs_hash_count": 7
+}

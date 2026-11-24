@@ -241,10 +241,9 @@ starting dyadic precision among the covering bands.
 
 Compute the provisional groups by homogeneous heights
 and exact finite residues. In each group choose the
-optimal antichain with a fixed deterministic tie rule,
-preferring the current vertex at equality. Remove any
-zero-weight ineligible vertices from the reported
-selection. For each source \(v\), the indicator of
+unique optimum on the positive-weight candidates.
+Zero-weight ineligible vertices contribute no selected
+sources. For each source \(v\), the indicator of
 remaining selection is bounded by one. To determine it,
 follow the source through \(J\)
 shortcut steps, find its unique provisional sink if one
@@ -266,8 +265,10 @@ candidates, and cost \(O_R((H+J+1)^2 C_R^{H+J+1}/X)\)
 in unconditional mass. Away from these seams the
 graph is exactly the finite model. The optimal choice
 uses exact weights \(3^m2^{-s}\) relative to the common
-sink, so a tie needs no floating-point tolerance or
-limiting weight argument.
+sink. Positive ties are excluded by comparing a power
+of two with the divisible-by-three sum from proper
+earlier candidates.
+[Raw uniqueness](adversarial/RAW_OPTIMIZER_TRACE_RIGIDITY_EN.md)
 
 Let \(K_{J,H}(R)\) be the integral of this zero-one
 selector against uniform residues and \(dz/z\) on

@@ -64,3 +64,72 @@ For a positive actual odd unit \(u\ge17\), these words give a larger actual unit
 Every such larger ancestor inherits the mark of \(u\). In the capped version it also meets the cap \(3cV\), \(c\ge1\), since the newly attached prefix has peak at most \(3V\) and the suffix of \(u\) already met the cap. Consequently every leaf of the full actual marked candidate set below \(V\) lies above \(3V/16\) for sufficiently large \(V\). The leaf antichain is therefore contained in \([V/R,V)\) whenever \(R\ge16/3\). For every such \(R\), the finite restricted and full cardinality maxima are exactly equal, and \(W(R)/R=W_\infty\). The capped analogue has the same exact saturation ratio.
 
 For sharpness, use the nonperiodic reference root 7. The only nonempty legal unit word with inverse multiplier at most \(16/3\) comes from 37 and has multiplier exactly \(16/3\). Indeed its physical source must be at most \(7(16/3)<38\), and the same finite replay checks all such odd units. Embed the reference shape on a positive ternary set. For any \(1<R<16/3\), take a fixed subinterval of scaled heights \(x\in(3/16,1/R)\) at those residues. It has a positive model density of lower sources with no inverse candidate below \(V\). Also require that every later odd state before the target remain below \(V/R\). The fair odd walk gives positive conditional probability to this requirement, for example at least \(1-Rx\) by Doob's bound. Finite dyadic and ternary transfer, with the same late-source and backward-leaf truncations, gives a positive natural density of these actual marked low sources. For the backward test one can use any common lower cutoff below the chosen interval and require genuine leaf status in that entire comparable band. This is sufficient to exclude all comparabilities with the upper catalogue. The added lower leaves are pairwise incomparable and have no forward visits to the upper band. They can therefore be added to every upper-band optimizer, proving strict inequality from full width for \(R<16/3\). Their future is also beneath the peak cap \(3cV\). Choosing the interval between any two distinct lower boundaries above \(3/16\) proves strict increase of the upper-normalized cardinality coefficient until saturation, for capped as well as uncapped width.
+
+## Certified numerical interval
+
+Let \(G_J(r)\) be the largest nonempty unit-ending inverse gain through odd depth \(J\), zero if there is no such word. Let \(S_{J+1}(r)\) be the sum of squares of gains of all legal inverse words at depth \(J+1\), allowing nonunit endpoints in this sum. Both functions are constant on classes modulo \(3^{J+1}\). Conditional on one full ternary class at that precision, the affine endpoint of each legal depth-\((J+1)\) word is Haar-uniform on all of \(\mathbb Z_3\). The inverse first-crossing bound from Weaver #177 has a factor \(2/3\) when the endpoint must be a unit. In fact each first crossing word has a unit endpoint on two thirds of its integral root cylinder. The geometric-product mean-one martingale gives the remaining squared inverse-threshold bound. The inclusion of the empty continuation when its gain qualifies also costs only its unit probability \(2/3\). Thus for a word of gain \(G_w\) the conditional probability of achieving gain at least \(x\), including any extension, is at most \((2/3)(G_w/x)^2\). For \(G_J(r)<x\le1\), a union bound controls the chance of a later crossing by \(B(r)/x^2\), with \(B=(2/3)S_{J+1}\). Integrating the positive lower estimate for avoidance gives
+\[
+ \tfrac12\int_{\mathbb Z_3^\times}
+       \int_{G_J(r)}^1 (1-B(r)/x^2)_+\,dx\,d\lambda_3(r)
+ \le W_\infty
+ \le\tfrac12\int_{\mathbb Z_3^\times}(1-G_J(r))_+\,d\lambda_3(r).
+\]
+Interpret the inner integral as zero if its lower endpoint exceeds one. For \(a=\max(G_J,\sqrt B)<1\), this integral equals \(1+B-a-B/a\), with value one when \(a=0\).
+
+The finite calculation encloses each ternary row outward on the integer lattice of mesh \(2^{-38}\). For the squared row, separate the first exponent \(1\), when legal, from the sequence of exponents \(e\ge2\). This gives the exact recursion \(4S_{j+1}(r)=9\,1_{2r\equiv1(3)}S_j((2r-1)/3)+S_{j+1}(2r)\). Apply the corresponding maximum recursion \(2G_{j+1}(r)=\max(3H_j((2r-1)/3)1_{2r\equiv1(3)},G_{j+1}(2r))\) with \(H_j=\max(1,G_j)\) on units and \(0\) elsewhere. Start with \(S_0=1\) and \(G_0=0\). A term with a false indicator is absent. On unit classes the map \(r\mapsto2r\) forms one finite cycle, and a bounded interval can be rolled backward repeatedly along it. The squared row is bounded by its modulus, since its full Haar mean is one. The largest gain at depth \(j\) is at most \(2^j\). These bounds initialize the interval iteration. The replay also verifies positivity, nonunit support and the squared row mean enclosure. For the lower integral it uses the outward upper bounds on both \(B\) and \(G\), an upward integer square root for the lower integration boundary, and upward rounding for \(B/a\).
+
+At \(J=12\), with \(3^{13}=1{,}594{,}323\) ternary classes, exact outward arithmetic gives
+\[
+          0.088369454442\ \le W_\infty\le\ 0.090285237102 .
+\]
+The finite arithmetic source SHA-256 is e8312d55c672ddcae77a53842d2522cb61175e3dbdd588012425c2df5f8e771d. The complete rows from \(J=0\) to \(12\) have output SHA-256 1a6c1a503e438d54f2ba86a5f48b06111a9b7a5fcc593298cdfff455bb6af139. The limiting statement uses the paper transfer and the cited crossing bound, while the numerical enclosure uses this exact finite replay. A separate direct rational evaluation of every residue and exponent period through depth four agrees with the outward intervals.
+[Outward interval replay](verification/cardinality_limit_intervals.cpp)
+
+## Nearest inverse ratios and the two curvature signs
+
+For a ternary unit root \(r\), let \(L(r)>1\) be the reciprocal of the largest proper inverse multiplier below one, with \(L(r)=\infty\) when there is none. Let \(C(r)>1\) be the smallest proper inverse multiplier above one. The expansion certificate gives \(C(r)\le16/3\). Both finite extrema are attained almost everywhere. For a compact positive multiplier interval the expected number of eligible words of depth \(j\) decays exponentially in \(j\), since the ternary integrality weight \(3^{-j}\) is the fair word probability \(2^{-D(w)}\) divided by the forward multiplier, which is bounded away from zero on the interval. Bounded depth and bounded multiplier also bound the valuation total. There is no nonempty multiplier equal to one.
+
+For each root, absence of a smaller predecessor in \([1,R)\) at scaled height \(z\) is equivalent up to boundaries to \(z<L(r)\). Absence of a larger predecessor is equivalent to \(z>R/C(r)\). Thus (1) is exactly
+\[
+ W(R)=\tfrac12\int_{\mathbb Z_3^\times}
+       \bigl(\min(R,L(r))-\max(1,R/C(r))\bigr)_+\,d\lambda_3(r).
+                                                                         \tag{3}
+\]
+When \(L(r)<\infty\), use a nearest smaller predecessor with multiplier \(1/L(r)\). The universal expansion certificate from its unit residual gives a proper new multiplier above \(1/L(r)\) and at most \(16/(3L(r))\). By maximality of the smaller multiplier this one must exceed one. Therefore \(L(r)C(r)\le16/3\). This also proves the finite ratio saturation directly in the uncapped limiting model. Contributions with finite \(L\) vanish past the saturation ratio, while those with \(L=\infty\) become exactly linear in \(R\).
+
+Every integrand in (3) is piecewise linear in \(R\), with distributional second derivative
+\[
+ -\delta_L-C^{-1}\delta_C+C^{-1}\delta_{LC}
+\]
+when \(L<\infty\), and \(-C^{-1}\delta_C\) otherwise. Their total variation is at most three. Thus \(W''\) is a finite signed purely atomic measure, since all thresholds belong to the countable multiplicative group generated by two and three. All dyadic thresholds \(2^k>1\) have nonnegative atoms. Indeed neither \(L\) nor \(C\) can be dyadic because their finite values have a nonzero power of three.
+
+The atom at \(R=2\) is strictly positive. At the reference root 449, the only legal proper unit words with multiplier in \([64/81,128/81]\) come from sources 353 and 707 and have multipliers at the respective endpoints. They have common odd depth four and respective valuation totals six and seven. Their completeness is a finite check since a physical source for this multiplier range is at most \(449(128/81)\). The reference orbit reaches one without returning to 449. Condition the ternary root on \(449\bmod 3^{15}\). Words of depth below 15 retain their unit status, while each integral word of depth 15 maps the class onto full Haar measure. By the conditional first-crossing argument the probability of any unit inverse word of depth at least 15 with multiplier at most \(128/81\) is bounded by
+\[
+  \tfrac23(128/81)^2\sum_{|w|=15}G_w^2 .
+\]
+The sum is over integral prefixes, without restricting their endpoint to be a unit. The factor \(2/3\) also applies when a unit residual could make the empty continuation, since this costs its Haar unit probability. The exact replay finds 117 prefixes at physical sources at most 200,000. For larger sources use \(G_w\le449/v\) and the reciprocal-square odd tail. The resulting conditional probability bound is
+\[
+ \frac{999517257795596939404249}{1108048853047201813757952}<\frac{15}{16}.
+\]
+Therefore \(L=81/64\) and \(C=128/81\) on a set of Haar mass at least \(3^{-15}/16\). Its contribution is a positive slope jump at \(LC=2\), giving
+\[
+                      W''(\{2\})\ge\frac1{725594112}.
+\]
+The normal and optimized finite runs give identical output SHA-256 bbb3aac68ab4da60d15c90f818c7aaf0734d6911650db6422d42376086d9ce03. The source SHA-256 is e0f5d4d8a712aa18e907cd1a4849fe5c76fee0ddd565446ad8f68410cdc87d5d.
+[Exact nearest-neighbor replay](verification/check_cardinality_kink.py) ·
+[Independent atomic curvature law for reciprocal weights](../literature/ATOMIC_BAND_CURVATURE_EN.md)
+
+There is also a strictly negative slope jump at \(R_*=16/3\). On \(r\equiv7\bmod9\), the exponent-two inverse endpoint is a nonunit and the exponent-four endpoint is a unit. The least proper unit multiplier at odd depth one is therefore \(16/3\). The squared-gain sum over integral words of depth one is \(3/5\) at roots of class one modulo three, \(12/5\) at class two, and zero on nonunits. For a root \(7\bmod9\) the legal first exponents have classes \(2,4,6\bmod6\), whose inverse residuals are respectively \(0,1,2\bmod3\). The depth-two squared sum is consequently
+\[
+ S_2(7)=\frac{9}{1-4^{-6}}\left(\frac35\,4^{-4}+
+                              \frac{12}{5}\,4^{-6}\right)=\frac{12}{455}.
+\]
+Conditioning modulo nine and using the conditional first crossing as above, the probability of any depth-\(\ge2\) unit word of multiplier at most \(16/3\) is at most \((2/3)(16/3)^2S_2(7)=2048/4095\). Thus \(G_{\rm prop}=3/16\) on a fixed set of Haar mass at least \(m_*=2047/36855\).
+
+For any \(1<R_1<R_2\le R_*\), apply the lower-leaf addition argument to scaled heights \(x\in(1/R_2,1/R_1)\) on that ternary set. For each first valuation \(e\ge2\), Doob's bound gives conditional probability at least \(1-3/2^e\) that all positive-time multipliers remain below one. Summing over these first valuations gives probability at least \(1/4\). At a scaled source \(x\le1/R_1\) this requires all later odd states to remain below \(V/R_1\), with the actual late-height estimate handling the finite-to-infinite passage. The addition argument and the upper bound from deleting only those unit sources give
+\[
+ \frac{m_*}{8}\left(\frac1{R_1}-\frac1{R_2}\right)
+ \le \frac{W(R_2)}{R_2}-\frac{W(R_1)}{R_1}
+ \le \frac13\left(\frac1{R_1}-\frac1{R_2}\right).
+\]
+The same bounds hold for every fixed ordinary cap \(3cV\) with \(c\ge1\). At \(R_*\), the uncapped normalized function has right slope zero and strictly positive left slope. Its unnormalized derivative therefore jumps down by at least \(m_*/(8R_*)=2047/1572480\). In particular neither the cardinality width nor its upper-height-normalized version is convex or concave on the whole interval \(R>1\).

@@ -14,12 +14,16 @@ is needed.
 Tao identifies the stationary Syracuse law. El Jaouhari
 establishes its Haar density and uniform positive unit
 floor. Valbuena identifies the integer Cesàro trace.
-Weaver's ordinary-depth result strengthens that pointwise
-integer limit. The statement below concerns trace values
+Valbuena's stationary envelope theorem already gives
+the pointwise equality for its greatest lower-semicontinuous
+representative. The construction here uses finite inverse
+antichains. Weaver's ordinary-depth result strengthens
+the fixed-root row limit. The statement below concerns trace values
 at sources tending to infinity in moving bands.
 [Tao, Proposition 1.14 and stationary law](https://doi.org/10.1017/fmp.2022.8) ·
 [El Jaouhari, Theorems A–B](https://doi.org/10.5281/zenodo.23377671) ·
 [Valbuena, canonical trace](https://doi.org/10.5281/zenodo.23025885) ·
+[Valbuena, pointwise stationary envelope](https://github.com/x1xhlol/collatz-two-coordinate-obstruction/blob/a7275d5a73814d3d9a400c6fe6577de9542b03a3/paper/positive-stationary-envelope.tex#L99-L122) ·
 [Weaver, Paper 176, Theorem 2](https://rstation.ai/problems/collatz/papers/176/v1)
 
 ## Local lower models at every positive unit
