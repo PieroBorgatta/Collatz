@@ -2,7 +2,8 @@
 Finite counting reductions for the separate low-count deletions. The upper
 sets may include repeated sources or meetings after an earlier intersection.
 -/
-import R4Pairs
+import R4ExitCompression
+import Mathlib.Data.Finset.Prod
 
 namespace CollatzShadowing.R4PairLoss
 
@@ -18,17 +19,6 @@ structure ClockedArms (cap clock x y m d e : ℕ) : Prop where
   leftClock : d ≤ clock
   rightClock : e ≤ clock
   future : Escapes cap m
-
-theorem escapes_at_capped_visit {cap w x m d : ℕ}
-    (firstExit : FirstExitBy cap w x) (atMeeting : T^[d] x = m)
-    (capped : ForwardUnderCap cap x d) : Escapes cap m := by
-  obtain ⟨e, _, _, outside⟩ := firstExit
-  have d_before_exit : d ≤ e := by
-    by_contra! bad
-    exact (not_lt_of_ge (capped (e + 1) (by omega)).2) outside
-  refine ⟨e + 1 - d, ?_⟩
-  rw [← atMeeting, ← Function.iterate_add_apply, show e + 1 - d + d = e + 1 by omega]
-  exact outside
 
 noncomputable def escapingVertices (cap : ℕ) : Finset ℕ := by
   classical
@@ -128,7 +118,6 @@ theorem card_smallTotal_le (cap clock q : ℕ) :
     _ ≤ ∑ slot ∈ slots, (totalRow cap q slot).card := Finset.card_biUnion_le
     _ = _ := by simp [slots, totalRow]
 
-#print axioms escapes_at_capped_visit
 #print axioms card_poorLeft_le
 #print axioms card_smallTotal_le
 

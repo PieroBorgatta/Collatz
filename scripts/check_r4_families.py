@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Replay the arithmetic R4 family and explicit witnesses reaching 5."""
 
+from math import isqrt
+
 
 def step(n):
     return (3 * n + 1) // 2 if n % 2 else n // 2
@@ -179,6 +181,51 @@ def check_convergent_graft():
     )
 
 
+def check_balanced_label_peaks():
+    for depth in (64, 128, 512):
+        height_factor = 1 + isqrt(depth - 1)
+        ascent = 0
+        while 3**ascent < (128 * height_factor) << ascent:
+            ascent += 1
+        ternary = 3**depth
+        dyadic = 2**ascent
+        totals = [(3**i - 1).bit_length() for i in range(depth + 1)]
+        residue = sum(
+            3 ** (i - 1) * pow(2, -totals[i], ternary)
+            for i in range(1, depth + 1)
+        ) % ternary
+        lift = (residue - (dyadic - 1)) * pow(dyadic, -1, ternary) % ternary
+        label = depth * ternary * dyadic + dyadic - 1 + dyadic * lift
+        ceiling = 16 * height_factor * label
+        wall = label + 1
+        tail = trajectory(label, lambda v: v > 4 * ceiling, ascent)
+        exit_root = tail[next(i for i, v in enumerate(tail) if v > ceiling) - 1]
+        require(step(exit_root) > ceiling and max(tail) > 4 * ceiling, "balanced label gate")
+        seeds = set()
+        root = label
+        for i in range(depth):
+            departure = next(
+                (2**exponent * root - 1) // 3
+                for exponent in range(3, 7)
+                if (2**exponent * root - 1) % 3 == 0
+            )
+            seed = departure
+            while 2 * seed <= ceiling:
+                seed *= 2
+            path = trajectory(seed, lambda v: v < wall, (ceiling - 1).bit_length() ** 2)
+            require(ceiling < 2 * seed <= 2 * ceiling, "balanced label seed outside shell")
+            require(path[-1] == label and max(path) <= ceiling, "balanced label route")
+            seeds.add(seed)
+            numerator = 2 ** (totals[i + 1] - totals[i]) * root - 1
+            require(numerator % 3 == 0, "balanced inverse not integral")
+            root = numerator // 3
+            require(label < root < 2 * label, "balanced inverse left its band")
+        require(len(seeds) == depth, "balanced label seeds collided")
+        if depth == 512:
+            require(len(seeds) * wall > ceiling, "balanced weight does not exceed X/Y")
+        print(f"balanced label depth={depth} seeds={len(seeds)} X/Y<{16 * height_factor}")
+
+
 def main():
     ceiling = 2**32
     seeds = (2174386144, 2899181440)
@@ -233,6 +280,7 @@ def main():
     print(f"  longest tail={longest_tail}, largest peak bit length={largest_peak_bits}")
     check_convergent_graft()
     check_convergent_cover()
+    check_balanced_label_peaks()
 
 
 if __name__ == "__main__":

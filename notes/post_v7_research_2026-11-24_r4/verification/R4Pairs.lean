@@ -68,14 +68,36 @@ theorem firstMeeting_of_disjoint_parents {x y m d e : ℕ}
       _ = T^[after] (T^[j] y) := by rw [common]
       _ = _ := by rw [← Function.iterate_add_apply, q]
 
-private theorem append_exit {cap w m x d : ℕ}
-    (atMeeting : T^[d] x = m) (branch : ForwardUnderCap cap x d)
-    (tail : FirstExitBy cap w m) : FirstExitBy cap w x := by
-  obtain ⟨e, atRoot, capped, exits⟩ := tail
-  refine ⟨d + e, ?_, concat_forward_under_cap atMeeting branch capped, ?_⟩
-  · rw [Nat.add_comm d e, Function.iterate_add_apply, atMeeting, atRoot]
-  · rw [show d + e + 1 = (e + 1) + d by omega, Function.iterate_add_apply, atMeeting]
-    exact exits
+/-- A pair of different incoming branches keeps its first meeting when
+capped prefixes are attached to both starts. -/
+theorem extend_firstMeeting {cap a b m d e x y r s : ℕ}
+    (meet : FirstMeeting a b m d e) (dPositive : 0 < d) (ePositive : 0 < e)
+    (startsLeft : T^[r] x = a) (startsRight : T^[s] y = b)
+    (leftCapped : ForwardUnderCap cap x (r + d))
+    (rightCapped : ForwardUnderCap cap y (s + e))
+    (escape : Escapes cap m) :
+    FirstMeeting x y m (r + d) (s + e) := by
+  have left : T^[r + d] x = m := by
+    rw [Nat.add_comm r d, Function.iterate_add_apply, startsLeft, meet.1]
+  have right : T^[s + e] y = m := by
+    rw [Nat.add_comm s e, Function.iterate_add_apply, startsRight, meet.2.1]
+  have leftSimple := forward_simple_if_escape leftCapped (escapes_predecessor left escape)
+  have rightSimple := forward_simple_if_escape rightCapped (escapes_predecessor right escape)
+  refine firstMeeting_of_disjoint_parents left right ?_ ?_ ?_
+  · intro i early hit
+    exact (Nat.ne_of_lt early)
+      (leftSimple (Set.mem_Iic.mpr (Nat.le_of_lt early)) (Set.mem_Iic.mpr le_rfl)
+        (hit.trans left.symm))
+  · intro j early hit
+    exact (Nat.ne_of_lt early)
+      (rightSimple (Set.mem_Iic.mpr (Nat.le_of_lt early)) (Set.mem_Iic.mpr le_rfl)
+        (hit.trans right.symm))
+  · rw [show r + d - 1 = (d - 1) + r by omega,
+      show s + e - 1 = (e - 1) + s by omega,
+      Function.iterate_add_apply, Function.iterate_add_apply, startsLeft, startsRight]
+    intro same
+    exact (by omega : d - 1 ≠ d)
+      (meet.2.2 (d - 1) (by omega) (e - 1) (by omega) same).1
 
 def RichArm (cap m parent minimum x : ℕ) : Prop :=
   ∃ d, 0 < d ∧ UpperSeed cap x ∧ T^[d] x = m ∧
@@ -113,7 +135,8 @@ private theorem arm_pair_member {cap w m a b x y p q : ℕ}
   refine ⟨Finset.mem_product.mpr ⟨Finset.mem_range.mpr (Nat.lt_succ_of_le upperX.2),
     Finset.mem_range.mpr (Nat.lt_succ_of_le upperY.2)⟩, ?_⟩
   change RichPair cap w x y
-  refine ⟨different, upperX, upperY, append_exit atX safeX tail, append_exit atY safeY tail,
+  refine ⟨different, upperX, upperY,
+    prepend_to_first_exit atX safeX tail, prepend_to_first_exit atY safeY tail,
     m, d, e, meeting, safeX, safeY, clockX, clockY, ?_, ?_, ?_⟩ <;> omega
 
 /-- Two rich incoming seed sets give twice their cross product as distinct
@@ -185,6 +208,7 @@ theorem given_pair_R4_ge_two : 2 ≤ R4 (2 ^ 32) := by
   simpa using h
 
 #print axioms firstMeeting_of_disjoint_parents
+#print axioms extend_firstMeeting
 #print axioms two_arm_lower_bound
 #print axioms given_pair_R4_ge_two
 end CollatzShadowing.R4Pairs

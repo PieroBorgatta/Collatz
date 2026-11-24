@@ -71,7 +71,7 @@ low odd count is at least
 \left[\frac{69}{100}\tau+
       \frac{1-\tau}{\log_2(64/3)}\right]h-O_b(1).
 \]
-At either \(\tau=0.183\) or \(\tau=0.194\) the bracket exceeds
+At \(\tau=0.173\), \(0.183\), or \(0.194\), the bracket exceeds
 \(0.30\), using \(\log_2(64/3)<9/2\).
 Every cross pair then passes both individual
 tests and the sum test. An earlier intersection across the arms
@@ -115,4 +115,4 @@ steps, and the dyadic segment has the required first entry.
 The known strict excursion from this \(m\) gives admissibility.
 This larger low band admits polynomially many qualifying label
 pairs at every large cap. It leaves open the unconditional
-label count at \(Y=X^{0.183}\).
+label count at \(Y=X^{0.173}\).

@@ -11,7 +11,7 @@ export LEAN_PATH
 
 for module in R4FreeTrunk R4IntervalCells R4ExitCompression R4DyadicPrefix \
     R4WeightedRows R4BranchPointWeights R4Correction R4PredecessorBound \
-    R4Witness R4MarkedTree R4Pairs R4HighMeetings R4PairLoss
+    R4Witness R4MarkedTree R4Pairs R4HighMeetings R4PairLoss R4CrossCap
 do
     lean --threads=1 --root="$verification" -o "$build/$module.olean" \
         "$verification/$module.lean"

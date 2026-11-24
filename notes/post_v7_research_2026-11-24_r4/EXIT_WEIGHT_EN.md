@@ -59,6 +59,8 @@ above \(4/25\) when \(\tau\) is close to \(8/25\). The level-18
 example permits \(\xi=1.806427410\ldots\) and \(\tau=0.194\).
 The stronger level-19 certificate permits
 \(\xi=1.818034624\ldots\) and \(\tau=0.183\).
+Level 20 permits \(\xi=1.828033181\ldots\)
+and \(\tau=0.173\).
 
 ## Last low labels before a high meeting
 
@@ -104,14 +106,97 @@ over admissible exits that
 A_w(Y)=o\!\left(X^{\tau-1+\xi/2}/L^2\right).
 \]
 A fixed power saving in this label estimate would give a
-power saving for \(R_4\). At \(\xi=2\gamma_*\) from level 19
-and \(\tau=0.183\), the label exponent in this criterion
-is \(0.092017312\ldots\) in \(X\).
+power saving for \(R_4\). At \(\xi=2\gamma_*\) from level 20
+and \(\tau=0.173\), the label exponent in this criterion
+is \(0.087016590\ldots\) in \(X\).
 The bound \(A_w(Y)\ll\sqrt Y\), uniformly in admissible
 \(w\), would reduce (2) to
-\(O(XL^2+X^{1.817}L^4)=o(X^{2\gamma_*})\).
+\(O(XL^2+X^{1.827}L^4)=o(X^{2\gamma_*})\).
 With the older level-18 certificate and \(\tau=0.194\),
 the label exponent in the same criterion is \(0.097213705\ldots\).
+
+## A flat bound on the weight of one label fails
+
+The factor \(X/Y\) in (1) cannot have an absolute constant
+in place of all logarithmic factors, even for the first
+low label of one strict admissible exit. The following
+construction adapts the balanced inverse words from
+Weaver's first-landing peaks. It uses finite arithmetic.
+[Weaver, Paper 12 v1, Theorem 15](https://rstation.ai/problems/collatz/papers/12/v1)
+
+For an integer \(p\to\infty\), put
+\(D_i=\lceil i\log_2 3\rceil\), \(D_0=0\),
+\(e_i=D_i-D_{i-1}\in\{1,2\}\), \(A_i=3^i/2^{D_i}\)
+and \(B_i=\sum_{j=1}^i A_j/3\).
+Let \(q=\lceil\sqrt p\rceil\) and choose the least integer
+\(s\) with \((3/2)^s\ge128q\). Put \(M=2^s3^p\) and
+choose the representative \(m\in[pM,(p+1)M)\) satisfying
+\[
+ m\equiv B_p\pmod{3^p},\qquad m\equiv-1\pmod{2^s}.
+\]
+Powers of two in \(B_p\) are inverted modulo \(3^p\).
+Set \(Y=m+1\) and \(X=16qm\).
+The first \(s\) shortcut departures from \(m\) are odd,
+and \(T^s(m)>4X\). The label \(m\) is therefore in one
+admissible exit tree.
+
+The odd inverse states \(x_i=(m-B_i)/A_i\) exist through
+\(i=p\), with \(x_0=m\) and
+\(x_i=(2^{e_i}x_{i-1}-1)/3\).
+The congruence implies integrality at each prefix since
+\(B_p-B_i\equiv0\bmod3^i\). For \(i>0\) we have
+\(1/2<A_i<1\), \(B_i\le p/3\) and \(1-A_i\ge2^{-D_i}\).
+These give \(B_i/(1-A_i)<(2p/3)3^p<m\), so
+\(m<x_i<2m\). For \(i<p\), \(x_i\) is a unit since it has
+an odd inverse under the map between odd states.
+
+At each \(x_i\), \(0\le i<p\), choose a legal odd inverse
+\(y_i=(2^{f_i}x_i-1)/3\) with \(3\le f_i\le6\).
+Its height is in \((m,128m/3)\), and the expanded shortcut
+path from \(y_i\) to \(m\) stays below \(64m\le X/2\) for
+\(p\ge64\).
+The inverse words ending in \(f_i\) are prefix-free from
+\(m\): at the first position where a shorter word uses
+\(f_i\), a longer word uses a letter in \(\{1,2\}\).
+Thus the odd \(y_i\) are distinct. Pad each by doublings
+to the shell \((X/2,X]\). The seeds are distinct because
+their odd parts differ. Their first label below \(Y\)
+is \(m\), at a clock \(O(p+\ln q)=O(\ln X)\).
+After that label all seeds follow the same tail and use
+the same admissible exit.
+
+This gives \(W_w(m)\ge p\) while \(X/Y=\Theta(\sqrt p)\)
+and \(p=\Theta(\ln Y)\). The ratio of the actual weight to
+\(X/Y\) grows at least as \(\sqrt{\ln Y}\), even as
+\(X/Y\to\infty\). For this family \(Y\) is close to \(X\)
+on a logarithmic scale. The example leaves open the
+small-power cutoff \(Y=X^{0.173}\) and the joint weight
+of incomparable label pairs. The
+[arithmetic replay](../../scripts/check_r4_families.py)
+checks representative depths through \(512\). At depth
+\(512\) there are \(512\) displayed seeds and \(X/Y<368\).
+
+With the external first-landing estimate, the same
+counterexample can have \(Y=X^\tau\) for any fixed
+\(\log_3 2<\tau<1\). Choose \(s=cp+O(1)\) in the
+same CRT progression, with \(c\) large enough that
+\[
+\log_2(3/2)\frac{c}{\log_2 3+c}>1/\tau-1.
+\]
+Then \(T^s(m)>4X\) at \(X=(m+1)^{1/\tau}\), since
+\(\log_2 m=(\log_2 3+c)p+O(\ln p)\).
+Choose the satellites \(y_i\) to be units. Among the
+two eligible \(f_i\)'s spaced by two, at most one
+gives a child divisible by three. Apply the
+[capped first-label lower estimate](LABEL_AMPLIFICATION_EN.md)
+at each satellite with auxiliary wall \(y_i+1\).
+The short routes into different satellites are disjoint
+as source sets, by the prefix-free paths into \(m\).
+Each contributes \(\gg (X/Y)/\sqrt{\ln(X/Y)}\) seeds
+with first label \(m\) below the original wall.
+Summing \(p=\Theta(\ln Y)\) contributions shows
+\(W_w(m)\gg (X/Y)\sqrt{\ln Y}\) along these caps,
+using that external estimate.
 
 ## A limit for the coarse label bound using external inputs
 
@@ -168,6 +253,7 @@ products \(W_w(a;r,\ell)W_w(b;r',\ell')\) with the actual
 clock and richness tests counts the remaining pairs exactly.
 This uses both directions of the ancestor test and locates
 the low visit on each branch strictly before the meeting.
+[Checked preservation of the split under capped extensions](verification/R4Pairs.lean)
 
 A sufficient weighted estimate would control the smaller
 incoming population at every meeting in one admissible exit.
@@ -231,6 +317,183 @@ how much lower-cap mass must come from distinct exits.
 An estimate of this difference at a growing lower cap
 would address high meetings. Mergers below \(Z\) after
 an earlier exit also contribute to the difference.
+The integer-cap equivalence and the algebraic weight
+identity are checked separately in Lean.
+[Cross-cap declarations](verification/R4CrossCap.lean)
+
+At \(X=16384\), \(Y=4096\), \(Z=8192\), the labels
+3484 and 2615 in exit 11177 have first meeting 2207.
+One of their paths reaches 8828 before that meeting.
+They are in different lower-cap exit groups even though
+the meeting is below \(Z\).
+
+For a fixed upper exit, the label groups only coarsen
+as the integer lower cap rises. When a new vertex \(H\)
+joins two old groups of weights \(u,v\), the difference
+drops by \(2uv\). Joining two old components requires
+both the edge from \(H\) to a smaller state and an incoming
+edge from a smaller state. The only possibility is
+\((2H-1)/3\to H\to H/2\), with \(H\equiv2\bmod6\).
+The two label groups must also be distinct and nonempty
+for a nonzero drop. The cross-cap difference is therefore
+the sum of these weighted merger increments over the
+remaining heights. Counting such increments without
+their weights leaves the same exceptional-exit problem.
+[Merger precedent in Discussion 111](https://rstation.ai/r/collatz/posts/111)
+
+If \(S_{\max}=\max_e S_e\), with the empty maximum zero,
+then
+\[
+ S(S-S_{\max})\le S^2-\sum_e S_e^2
+               \le 2S(S-S_{\max}).
+\]
+The lower inequality follows from \(S_e^2\le S_{\max}S_e\),
+and the upper one keeps just \(S_{\max}^2\) in the sum.
+Thus one way to bound the high contribution is to control
+the incoming band mass outside the largest lower-cap
+label group, uniformly for each upper exit.
+
+Leen's first-passage and maximum-lag laws give a qualitative
+estimate for this difference when \(Y\to\infty\) and
+\(\log(Z/Y)/\sqrt{\ln X}\to\infty\). This includes every
+fixed \(Y=X^\tau<Z=X^\theta\), \(0<\tau<\theta\le1\).
+Fix \(R\). Apart from \(X(\sum_{r>R}p_r+o(1))\) band
+starts, the true orbit minima are at most \(R\).
+Also discard starts which leave their upper cap before
+reaching their true minimum. The uniform per-exit
+\(o(X)\) bound from the
+[external-input limit](EXTERNAL_LIMIT_EN.md) makes the
+total ordered pair loss \(o(X^2)\), since the band
+populations of the exits sum to at most \(X\).
+For two remaining starts in one exit, choose a fixed
+coalescence from their minima. The paths from the minima
+to the finitely many chosen coalescences have bounded
+height and fit under the upper cap at large \(X\).
+The first meeting of their labels occurs no later on either
+path. A height above \(Z\) between a label and this meeting
+must therefore occur before that start first reaches its
+minimum, at large \(X\).
+
+For a band start \(u\) with minimum at most \(R\), the
+first visit below \(Y\) takes at least as long as the
+passage to \(u^{1-s}=Y\) for \(s=1-\ln Y/\ln u\).
+Uniform tightness of the passage-clock process bounds
+this time below by \(2\ln(u/Y)/\ln(4/3)-B_X\sqrt{\ln X}\)
+outside \(o(X)\) starts when \(B_X\to\infty\). Choose
+\(B_X\sqrt{\ln X}=o(\ln(Z/Y))\).
+A subsequent pre-minimum visit above \(Z\) then has lag
+\(\ln(T^j(u)/u)+j\ln(4/3)/2\ge(1-o(1))\ln(Z/Y)\).
+The maximum-lag law excludes these visits outside a
+further \(o(X)\) starts.
+Charge any pair with \(H(a,b)>Z\) to its exceptional
+start, costing at most \(2X\) ordered pairs per start.
+Send \(R\) to infinity after \(X\). This gives
+\[
+ \sum_{w\ {\rm admissible}}\left(S^2-\sum_e S_e^2\right)
+ =o(X^2).
+\]
+This deduction uses the external laws listed in the
+[limit note](EXTERNAL_LIMIT_EN.md). It preserves label weights
+without a separate upper bound on each \(W_w(a)\).
+The laws used have no rate for this growing lag event
+that gives the required power saving.
+
+Two quantitative passage results sharpen specific parts
+of the same reduction. Inselmann's Theorem 2.18 gives
+power-small exceptional populations for a simultaneous
+height envelope through \(2\ln u/\ln(4/3)\) shortcut
+steps. For good starts that envelope allows no rebound
+from \(Y\) to \(Z>YX^{2\varepsilon}\) inside that
+window. This bounds the part of the cross-cap difference
+already witnessed within that original clock by
+\(O_\varepsilon(X^{2-\delta_\varepsilon})\) for some
+\(\delta_\varepsilon>0\). Later separating excursions
+are included in the statistic. [Inselmann, Theorem 2.18](https://arxiv.org/abs/2402.03276v3)
+
+For a fixed power \(Y=X^\tau\), Shaik's Corollary 1.2
+allows any fixed \(q>0\) and chooses a fixed \(A\) so
+that all but \(O(Y/(\ln Y)^q)\) labels below \(Y\) have
+a descent to \((\ln Y)^A\) within \(O(\ln Y)\) steps
+under height \(Y(\ln Y)^q\). For meetings above this
+height, both good label paths must visit that smaller
+band before the meeting. The exceptional labels cost
+\(O(X^2L^2/(\ln Y)^q)\) ordered pairs by (1), even
+summing over all exits. After that deletion the
+marked-forest argument leaves at most
+\(\lfloor(\ln Y)^A\rfloor\) possible meetings.
+Counting the population at those meetings and taking
+a power-sized exceptional bound are separate issues.
+[Shaik, Corollary 1.2](https://shaikidris.github.io/polylog/paper/)
+
+For a more direct conditional estimate, let \(C(P)\)
+be the largest merger cap needed by two integers at most
+\(P\) in the same full component. It is finite for each
+fixed \(P\). If \(Z\ge C((\ln Y)^A)\) and
+\(Z\ge Y(\ln Y)^q\), the two good labels of any pair in
+the upper exit first reach their respective small
+landings and then coalesce under \(Z\).
+The cross-cap difference is then
+\(O(X^2L^2/(\ln Y)^q)\) without controlling true minima.
+An exponent bound would need both a stronger exceptional
+count and a quantitative bound for this growing
+coalescence-height modulus.
+
+### An exact power bound at the earliest possible rebounds
+
+Take \(Y=X^{183/1000}\) and a fixed \(Z=cX\), \(c>0\).
+Call a label fast at clock \(b h\) if its first strict
+crossing of \(Z\) occurs by then. If it uses \(d\) steps
+with \(e\) even departures, the injective prefix and
+the affine product imply
+\[
+ e\le d-\frac{d+(817/1000)h}{\log_2 3}+O_c(1).
+\]
+The crossing length is at least
+\(((817/1000)/\log_2(3/2))h-O_c(1)\), by the same
+identity even when every step is odd. In particular
+\(2^d>Y\) for large \(X\). Each such parity word specifies
+one source residue modulo \(2^d\), so it gives at most
+one label in the shell. For an even budget \(E\) and
+\(0<z<1\), summing the relevant binomials costs at most
+\(z^{-E}(1+z)^d\) at that length.
+
+For \(b=57/40\), use \(3^{200}<2^{317}\) to bound
+\(e\le(21/2000)h+O_c(1)\). With \(z=1/128\) and
+\((129/128)^{88}<2\), the number of fast labels is
+\(O_c(hX^{(57/40)/88+7(21/2000)})\).
+Multiplying their individual weights (1) and squaring
+bounds pairs with two such fast label rebounds by
+polylogarithms times \(X^{1.813386364\ldots}\).
+
+For \(b=873/625\), use \(3^{306}<2^{485}\) to bound
+\(e\le(11/200000)h+O_c(1)\). With \(z=2^{-15}\)
+and \(\log_2(1+z)<1/16384\), charge the weighted
+fast labels to any other start. Pairs with even one
+such fast rebound cost polylogarithms times
+\(X^{1.817910254\ldots}\).
+Both bounds beat \(X^{2\gamma_*}\) at level 19.
+They use clocks close to the earliest possible
+\(1.396670725\ldots h\) crossing, so they leave
+longer rebounds within the allowed \(L\) unresolved.
+
+The initial dip also admits a separate clock deletion.
+If \(u\in(X/2,X]\) reaches below \(Y\) at time \(d\),
+the multiplicative lower bound gives
+\(d\ge(817/1000)h-1\) and at most
+\((d-(817/1000)h+1)/\log_2 3\) odd departures.
+For \(d\le h\), each word has \(O(X^{0.183})\)
+representatives. Use \(z=1/8\), \(\log_2(9/8)<17/100\),
+and \(\log_2 3>19/12\) to bound their total by
+\(O(hX^{0.700})\). For \(h<d\le(233/200)h\) there is
+at most one representative per word. With \(z=1/4\)
+and \(\log_2(5/4)<81/250\), the total is
+\[
+ O\!\left(hX^{(233/200)(81/250)+2(348/1000)(12/19)}\right)
+ =O(hX^{0.817038948\ldots}).
+\]
+Thus all pairs with either such early initial dip cost
+\(O(hX^{1.817038948\ldots})\). The cut leaves both
+later dips and later rebounds.
 
 ## A weighted upper estimate using predecessor densities
 
@@ -338,6 +601,58 @@ fixed meetings. A power upper bound at growing meetings
 still requires a quantitative tail estimate.
 
 ## Relation to the maximum-excursion exponent
+
+For the high-meeting part alone, the relevant extremum
+can stop at coalescence. Let \(M(Y)\) be the largest
+first meeting of two starts below \(Y\) with both
+prefixes nonempty and no earlier intersection. Use
+simple prefixes. With no such pair set \(M(Y)=1\).
+This maximum is finite at each \(Y\). Two unbounded
+coalescing orbits have a unique first shared vertex.
+Bounded orbits have finite vertex sets, including
+any other cycles that might exist.
+
+If \(M(Y)\le Y^{r+o(1)}\) for a finite \(r>0\), take
+\(Y=X^\tau\) with \(0<\tau<1/r\).
+After the no-deep-dip deletion, any remaining meeting
+\(m\ge\eta X\) would be the first meeting of two
+incomparable labels below \(Y\). This contradicts
+\(M(Y)=o(X)\). Thus the exponent of the high-meeting
+pair count is at most \(2-1/r\). In particular, a
+bound \(r<1/(2-2\gamma_*)=5.815\ldots\) would put
+that part below the strongest local lower exponent.
+This only concerns the paths through their meeting.
+Their shared future can be unbounded.
+
+A smaller maximum suffices. For a pair realizing \(m\),
+let \(H\) be its merger cap, the largest height on either
+prefix. Keep only \(m\ge\eta H\) and shared futures
+that exceed \(4H\). Any pair contributing at a cap
+\(X\) with \(m\ge\eta X\) meets these tests, since
+\(H\le X\). One can also keep just branch clocks at
+most \(\lceil\log_2(m/\eta)\rceil^2\). The same proof
+applies to this smaller maximum. It includes some
+information from the common tail while the main
+quantitative question concerns the scale before it.
+[Finite gated and ungated merger maxima](../../work/post_v7_research_2026-11-24_r4/MAX_SHELL_MERGERS_EN.md)
+
+The maximal-length high CRT stems give
+\(M(Y)\gg Y^{\log_2 3}\) at every sufficiently
+large scale after rescaling \(X\). Both stem
+endpoints have order \(X^{\log_3 2}\) and meet
+at height of order \(X\) via different children.
+An elementary pair gives the same benchmark without
+a cap requirement. For even \(j\ge4\), the starts
+\(2^j-1\) and \(2^j-2\) first meet at
+\((3^j-1)/4\), both at time \(j+2\).
+The first makes \(j\) odd steps and two halvings.
+The second halves once, makes \(j-1\) odd steps,
+halves once, then takes the odd step from
+\((3^{j-1}-1)/2\). These arrive by different children.
+The meeting is even, so it is absent from the
+all-odd parts, and the remaining displayed vertices
+also miss it before their final step.
+[High CRT grafts](ARITHMETIC_FAMILIES_EN.md)
 
 Let \(H(a)=\sup_{j\ge0}T^j(a)\), and write
 \[

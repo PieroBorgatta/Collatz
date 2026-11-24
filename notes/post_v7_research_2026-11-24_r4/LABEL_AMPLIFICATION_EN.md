@@ -235,12 +235,138 @@ All pairs involving such a start cost \(O(XY)\).
 The remaining label pairs are incomparable and
 have suffix clocks at most \(L\). [Clocked label reduction](EXIT_WEIGHT_EN.md)
 
-At \(\tau=0.183\) with the level-19 certificate, every
+At \(\tau=0.173\) with the level-20 certificate, every
 error term in this upper bound has smaller order than
 \(X^{2\gamma_*}\).
 The label threshold that would obstruct a power
-saving is then \(X^{2\tau-2+2\gamma_*}=X^{0.184034624\ldots}\)
+saving is then \(X^{2\tau-2+2\gamma_*}=X^{0.174033181\ldots}\)
 up to logarithmic factors and the displayed clock slack.
+An additional external joint mixing result removes the
+logarithm from the lower weight in (2b).
+[Constant-loss capped first landing](LABEL_CONSTANT_CUT_EN.md)
+
+## A common exit with many heavy incomparable labels
+
+Fix \(\log_3 2<\tau<1-\log_2(4/3)/4\).
+For every sufficiently large cap with \(Y=X^\tau\),
+there is an admissible exit with
+\(\gg_\tau X^{\delta_\tau}/\sqrt{\ln X}\) incomparable
+unit labels for some \(\delta_\tau>0\). Every ordered pair
+of distinct labels in this family supplies
+\(\gg_\tau (X/Y)^2\ln X\) qualifying cross pairs.
+Only the source amplification (2a) uses analytic
+inputs. The labels and the strict future gate
+come from finite words and congruences.
+
+Put \(\sigma=\log_2 3\) and \(\alpha=\sigma-1\).
+Choose \(c\) large and a fixed \(\lambda>0\) such that
+\[
+ \frac{1-\tau}{\alpha c-4+\sigma}
+ <\lambda<
+ \min\left(\frac{\tau}{c+\sigma+4},
+           \frac{1-\tau}{\sigma}\right).
+\]
+This is possible since \((1-\tau)/\alpha<\tau\).
+Let \(p=\lfloor\lambda h\rfloor\),
+\(s=\lceil cp\rceil\), and \(G=(16/3)^p\).
+Use the balanced prefix
+of length \(p\) from the
+[single-label construction](EXIT_WEIGHT_EN.md#a-flat-bound-on-the-weight-of-one-label-fails),
+with cumulative totals \(D_i=\lceil i\sigma\rceil\)
+and inverse offset \(B_p=\sum_{i=1}^p3^{i-1}2^{-D_i}\).
+Set \(R_0=(3B_p+1)2^{-4}\bmod3^{p+1}\).
+
+Among the inverse shortcut words of length \(4p\)
+with \(p\) odd inverses and an odd inverse at the
+last tick, one group of at least
+\[
+ A_p\gg (256/243)^p/\sqrt p
+\]
+has the same affine constant \(C\) modulo
+\(3^{2p+1}\), by pigeonholing
+\(\binom{4p-1}{p-1}\) words into \(3^{2p+1}\)
+classes and using the central factorial estimate.
+The convention is \(3^p a=2^{4p}m-C\) for
+the word taking \(m\) to \(a\).
+Choose an integer \(m\in[3Y/(5G),4Y/(5G)]\)
+satisfying
+\[
+ m\equiv 2^{-4p}(C+3^p R_0)\pmod{3^{2p+1}},
+ \qquad m\equiv-1\pmod{2^s}.
+\]
+The two classes define one progression of period
+\(2^s3^{2p+1}=o(Y/G)\) by the upper bound on
+\(\lambda\), so the interval contains a root at
+every sufficiently large \(X\).
+All chosen words give integral endpoints
+\(a\equiv R_0\bmod3^{p+1}\).
+Full integrality forces each inverse prefix to
+be integral, by reducing at the first odd inverse
+modulo three and repeating. The real offset divided
+by \(2^{4p}\) is bounded by \((3/2)^p\), since its
+\(j\)-th odd term is at most \(3^{j-1}2^{-j}\).
+The same calculation works at every prefix.
+Thus the chosen paths are positive, and their
+endpoints are odd units of height
+\((16/3)^p(m-O((3/2)^p))\).
+
+The labels all lie in \([Y/2,Y)\).
+The first \(s\) odd departures from \(m\) give a
+future value \(\asymp Y2^{(\alpha c-4+\sigma)p}\), which
+exceeds \(4X\) by the lower bound on \(\lambda\).
+Each route from a label to \(m\) stays below
+\(2^{4p}m=O(Y3^p)=o(X)\), by the other upper bound
+on \(\lambda\), so they lie in one admissible exit.
+Distinct words give distinct
+labels, since \(T\) fixes each forward path of
+length \(4p\). Their clocks to \(m\) are equal, so
+there can be no ancestor relation between them
+without a repetition before the first exit. One
+can take \(\delta_\tau=\lambda\log_2(256/243)\).
+
+Above each label \(a\) in inverse order take three
+doublings followed by the odd inverse to
+\(v=(16a-1)/3\). Every bridge vertex other
+than \(a\) is at least \(Y\).
+The root \(v\) has residue \(B_p\bmod3^p\).
+The bound \(\lambda\sigma<\tau\) gives \(v\gg p3^p\),
+so the whole balanced spine lies in \([v,2v)\).
+At the \(i\)-th spine position,
+replace the next valuation \(e_{i+1}\) by
+\(e_{i+1}+2\). This gives a side vertex
+\(y_i=4x_{i+1}+1\), where \(x_{i+1}\) is the
+next spine vertex. These odd vertices form an
+antichain. For \(i\le p-2\) the side vertex is a
+unit exactly when \(e_{i+2}=2\), giving
+\(\Theta(p)\) unit side vertices.
+
+Apply (2a) to each unit side vertex with its
+individual wall \(y_i+1=\Theta(Y)\). The resulting
+source populations are disjoint. From their side
+vertex to \(a\), every prior vertex is still at
+least \(Y\), so \(a\) is their actual first
+label for the common wall. Each source has more
+than \(h/4\) low departures in its outer prefix
+by (2), and the entire arm into \(m\) has
+length \(O(\ln X)\). Thus each label supplies
+\(\gg_\tau p(X/Y)/\sqrt{\ln X}\) eligible starts.
+Since \(p\asymp_\tau\ln X\), the product has the
+stated logarithmic excess for each pair from the
+chosen family. Their first meeting can precede
+\(m\). This disproves a flat upper bound of
+order \((X/Y)^2\) for each incomparable label
+pair. An aggregate bound in terms of all
+incomparable pairs in the exit would require
+additional control.
+
+The binary subtree connecting the \(A_p\) chosen
+labels to \(m\) has \(A_p-1\) binary forks, since
+its leaves are the chosen labels. Each fork is a
+first meeting of labels from its two branches and
+supports the same lower weight of order
+\((X/Y)^2\ln X\). All these distinct meetings
+belong to the single exit and have height
+\(O(Y3^p)=o(X)\).
 
 ## More high meetings across different exits
 
@@ -336,14 +462,14 @@ Conversely, a uniform record lower bound
 for (3) at every sufficiently large cap, by choosing a
 record source scale of order \(X^{1/r}\).
 
-For the local power comparison at \(\tau=0.183\) and
-\(\xi=2\gamma_*\) from level 19, the requirement for even one label
+For the local power comparison at \(\tau=0.173\) and
+\(\xi=2\gamma_*\) from level 20, the requirement for even one label
 is a convergent peak exponent of at least \(1/\tau\),
-about \(5.46\). The exponent in (3) exceeds \(\xi\) only
+about \(5.78\). The exponent in (3) exceeds \(\xi\) only
 when
 \[
  r>\frac{\gamma_*}{(1-\gamma_*)(1-\tau)}
-     =12.229\ldots .
+     =12.853\ldots .
 \]
 Thus mere finite convergence of the CRT examples at current
 caps is far below the global high-excursion requirement for
@@ -359,4 +485,4 @@ T^s(m)+1=(3/2)^s(m+1)\le(m+1)^{\log_2 3}.
 \]
 The same bound applies up to a constant to these grafts
 with \(m=O(Y)\). A strict overshoot above \(4X\) at
-\(Y=X^{0.194}\) would need a different later ascent.
+\(Y=X^{0.173}\) would need a different later ascent.

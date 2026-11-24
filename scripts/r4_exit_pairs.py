@@ -163,6 +163,23 @@ def inverse_counts(x):
     return counts, gates
 
 
+def inverse_admission(candidates, x):
+    """Find the exit successors in the inverse forest at the higher cap."""
+    upper = 4 * x
+    by_successor = {step(w): w for w in candidates}
+    admitted = set()
+    for root in range(1, upper + 1, 2):
+        if 3 * root + 1 <= 2 * upper:
+            continue
+        pending = [root]
+        while pending:
+            n = pending.pop()
+            if n in by_successor:
+                admitted.add(by_successor[n])
+            pending.extend(child for child, _ in predecessors(n, upper))
+    return admitted
+
+
 def path_to(seed, target, cap=None):
     result = []
     seen = set()
@@ -185,6 +202,13 @@ def scan(x):
     forward, forward_gates = forward_counts(x)
     inverse, inverse_gates = inverse_counts(x)
     require(forward == inverse and forward_gates == inverse_gates, f"forward/inverse mismatch at X={x}")
+    require(inverse_admission(forward_gates, x) == set(forward),
+            f"strict gate mismatch with the inverse forest at 4X={4 * x}")
+    meetings = {m for counts in forward.values() for m in counts.by_meeting}
+    require(all(4 * m <= x for m in meetings), "rich meeting above the quarter cap")
+    if x >= 2**8:
+        require(all(m % 9 in (2, 8) and (16 * m <= x or m % 9 == 2) for m in meetings),
+                "rich meeting violates the capped two-child residue test")
     raw = maximum({w: counts.residents for w, counts in forward.items()})
     raw_pairs = maximum({w: counts.upper_seeds * (counts.upper_seeds - 1) for w, counts in forward.items()})
     filtered = maximum({w: sum(counts.by_meeting.values()) for w, counts in forward.items()})
@@ -229,6 +253,18 @@ def witness():
               f"first_5_index={orbit.index(5)} first_1_index={len(orbit) - 1} peak_to_1={max(orbit)}")
 
 
+def check_cross_cap_merger():
+    labels = 3484, 2615
+    paths = [exit_prefix(a, 16384) for a in labels]
+    require(all(path is not None and path[-1] == 11177 for path in paths), "wrong upper exit")
+    i, j = first_meeting_indices(*paths)
+    require(paths[0][i] == 2207 and max(max(paths[0][:i + 1]), max(paths[1][:j + 1])) == 8828,
+            "wrong merger height")
+    lower_roots = [exit_prefix(a, 8192)[-1] for a in labels]
+    require(lower_roots[0] != lower_roots[1], "expected distinct lower exits")
+    print(f"labels={labels} lower_roots={tuple(lower_roots)} meeting=2207 merger_cap=8828")
+
+
 def target_five(x):
     # The tail 5 -> 8 -> 4 -> 2 -> 1 -> 2 ... never returns to 5.
     # Hence the capped inverse tree of 5 contains no repeated vertex.
@@ -270,6 +306,7 @@ def main():
                 "strictly above threshold reference mismatch")
         require(result_b == ((128, [23327]), (2352, [23327]), (330, [23327]), 1313, 72),
                 "threshold equality reference mismatch")
+        check_cross_cap_merger()
         witness()
         target_five(2 ** 14)
     elif args.mode == "scan":

@@ -127,7 +127,7 @@ one meeting below every fixed positive fraction of \(X\).
 
 ## A meeting of order \(X^{\log_3 2}\)
 
-The level-18 short-clock cut can supply the odd counts even
+The local short-clock cut at level 18 or higher can supply the odd counts even
 when both forced inverse odd runs are deleted. Let \(s\) be
 the least even nonnegative integer with \(3^s\ge2X\), and put
 \(m=3\cdot2^s-1\). This gives
@@ -211,6 +211,35 @@ At fixed cut roots the same calculation permits
 to the fixed convergent meeting at 20 with its branches
 towards 5.
 
+## A tighter sparse-odd certificate
+
+An independent check at level 11 gives an upper row at
+\(p=1/2\), \(K=1411/1000\), using 59,049 positive weights.
+The coast inequality is
+\[
+ c(z)\ \ge\ \tfrac12 c(4z)+\frac{w(z)}K
+                   \max_{\text{three lifts}} c(\operatorname{side}(z)).
+\]
+Here \(w(z)=\sqrt{3/4}\) for \(z\equiv2\bmod9\)
+and \(\sqrt{3/2}\) for \(z\equiv8\bmod9\); the side
+term is zero for residue 5. The verifier rounds both
+coefficients upward and checks every row over the integers.
+Iterating along the principal coast and telescoping
+\(c(z)-(1/2)^n c(4^n z)\) gives the compressed upper row
+\(Kc(z)\) for all side arms with any preceding coast length.
+
+Since \(K^{500}<2^{249}\), the sparse cut with threshold
+\(\lfloor(82/100)\log_2(X/z)\rfloor\) loses at most
+\(O((X/z)^{0.90836})\) leaves from a graft root \(z\).
+This is a smaller power than the level-19 lower cut.
+For any fixed root the remaining branches have more than
+\(0.82h-O(1)\) low odd departures. The moving meeting
+\(m=\Theta(X^{\log_3 2})\) still gives the same pair count
+with both low counts exceeding \(\lfloor0.30h\rfloor\),
+since \(0.82(1-\log_3 2)>0.30\).
+The earlier 81-row certificate suffices for the original
+filter. [Exact level-11 upper-row check](verification/check_tight_graft.py)
+
 ## A height and exit-count tradeoff
 
 Write \(a=\log_2(3/2)\), \(\sigma=\log_2 3\), and
@@ -254,7 +283,11 @@ The inequalities \(\log_2(3/2)>29/50\) and
 \((5/28)(1+(69/100)(29/50))>1/4\) give
 \(\Theta_\eta(X^{1-(5/28)\log_2 3})\) distinct high
 meetings and exits, each with polynomially many qualifying
-pairs. The support exponent is about 0.717. For any
+pairs. The support exponent is about 0.717.
+With the tighter upper row, replace \(69/100\) in the
+richness condition by \(82/100\). The choice \(c=17/100\)
+gives the support exponent \(1-(17/100)\log_2 3
+=0.730556\ldots\). For any
 \(\lambda<\beta\le1\), the endpoint \(c=(\beta-\lambda)/a\)
 gives \(g=1-\lambda\) and meets the richness requirement.
 The all-scale pair exponent \(2\gamma_*(1-\lambda)\)

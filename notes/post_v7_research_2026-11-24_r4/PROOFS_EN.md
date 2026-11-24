@@ -106,7 +106,7 @@ python3 -OB ../notes/post_v7_research_2026-11-22/literature/verification/check_k
 python3 -OB ../notes/post_v7_research_2026-11-22/literature/verification/check_kl_feasibility.py --level 14 --numerator 872 --denominator 1000 --certificate ../work/post_v7_research_2026-11-22/literature/kl_level14_872_1000_weights.bin
 ```
 
-The same deductions apply at the larger exponent supplied by the local level-18 replays. Their row counts, checked constants and reproduction commands are recorded separately. All subsequent appearances of \(\gamma_*\) use the exponent and strict slack of whichever checked certificate is selected. [Local level-18 replays](KL_LEVEL18_EN.md)
+The same deductions apply at the larger exponents supplied by the local replays through level 20. Their row counts, checked constants and reproduction commands are recorded separately. All subsequent appearances of \(\gamma_*\) use the exponent and strict slack of the selected certificate. [Local row replays through level 20](KL_LEVEL18_EN.md)
 
 Strict slack in a supplied coefficient vector is convenient but can also be supplied by lowering the exponent. Suppose positive periodic coefficients \(c\) satisfy a feasible row \(\sum_v g(z,v)^\gamma c(v)\ge c(z)\) at every retained state \(z\). Fix \(0<\theta<1\), and put \(\widetilde c=c^\theta\), \(\widetilde\gamma=\theta\gamma\). Then
 \[
@@ -143,6 +143,18 @@ enter \(m\) via different immediate predecessors, \(2m\) and \((2m-1)/3\). Their
 The cross pairs belong to the single admissible exit reached from \(b\). Taking \(m=20\), \(U=80\), \(V=26\) gives the same local abundance and clocks for the common convergent target \(20\to10\to5\). The suffix after 5 has peak 8. At large caps this construction concerns capped pairs leading to a common target.
 
 ## High meetings and bounds on their pair weights
+
+Both rich branches must enter \(m\) through different
+children. Once \(h\ge8\), this excludes \(m\equiv5\bmod9\),
+since its odd child is a multiple of three, so that entire
+arm has at most one odd departure. If \(m>X/16\), it also
+excludes \(m\equiv8\bmod9\). On the even arm the first
+two inverse states must be \(2m,4m\). The odd child of
+\(4m\) is a multiple of three, while the even child \(8m\)
+has residue one modulo three. Its only possible child
+would be \(16m>X\). Thus this arm also has at most one
+odd departure. These restrictions leave the high CRT class
+\(m\equiv2\bmod9\), and they do not change the support exponent.
 
 Write \(a=\log_2 3\), \(H_2\) for binary entropy, and \(\alpha=aH_2(1/a)=1.505644\ldots\). If \(m\ge\eta X\) supports a retained pair, one of its two branches has more than \(h/4\) low odd departures. Stop that inverse word at its \(r\)-th total odd step, with \(r=\lceil h/4\rceil\), at a vertex \(u\le X\). Its length \(d\) obeys
 \[

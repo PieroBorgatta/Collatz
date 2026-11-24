@@ -1,4 +1,4 @@
-"""Independent exact, chunked replay of a level-18 or level-19 KL row file."""
+"""Independent exact, chunked replay of a level-18 through level-20 KL file."""
 
 import argparse
 from pathlib import Path
@@ -9,13 +9,17 @@ import numpy as np
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("path", type=Path)
-    parser.add_argument("--gamma", choices=("0.903", "0.9032", "0.909"),
+    parser.add_argument("--gamma", choices=("0.903", "0.9032", "0.909", "0.914"),
                         default="0.9032")
     args = parser.parse_args()
-    level = 19 if args.gamma == "0.909" else 18
+    level = {"0.909": 19, "0.914": 20}.get(args.gamma, 18)
     modulus = 3**level
     denominator = 2**32
-    if args.gamma == "0.909":
+    if args.gamma == "0.914":
+        even, side2, side8 = 1209698185, 3301914747, 6221674294
+        numerator, root = 914, 1000
+        slack_num, slack_den = 23, 1_000_000
+    elif args.gamma == "0.909":
         even, side2, side8 = 1218112301, 3306667673, 6209073712
         numerator, root = 909, 1000
         slack_num, slack_den = 24, 1_000_000

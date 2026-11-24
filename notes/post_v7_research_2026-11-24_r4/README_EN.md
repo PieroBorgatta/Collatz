@@ -18,6 +18,14 @@ have both \(d_i\le L\), both \(k_i>\lfloor h/8\rfloor\), and
 count in a single admissible exit tree, with empty maximum zero.
 There is no clock restriction on the common suffix.
 
+The asymptotic statements allow real \(X\). With
+\(N=\lfloor X\rfloor\), capped membership, the integer
+upper-half test and the low odd test use \(N\). The two
+richness floors also agree with those at \(N\). The
+clock can increase just to the right of a dyadic cap,
+and the future test uses \(4X\) itself. The Lean
+statistic and the main finite census use integer caps.
+
 ## What the proofs give
 
 - The proposed predecessor bound holds with an absolute constant,
@@ -35,7 +43,7 @@ There is no clock restriction on the common suffix.
   small sum of counts cost, respectively, at most polylogarithms
   times \(X^{1.661561\ldots}\) and \(X^{1.646241\ldots}\).
   The exact [local row replays](KL_LEVEL18_EN.md) improve
-  the exponent to \(2\gamma_*=1.818034624\ldots\) at level 19.
+  the exponent to \(2\gamma_*=1.828033181\ldots\) at level 20.
   A fixed
   meeting \(m=2^j b\equiv2\bmod9\), \(0\le j\le5\), already
   supplies this lower bound in one admissible exit. The two arms
@@ -51,7 +59,7 @@ There is no clock restriction on the common suffix.
   departures at or above \(Y\) cost
   \(O(XL^2+X^2L^3/Y)\), even across all exits. For the requested
   lower exponent one can choose \(Y=X^\tau\) for any
-  \(\tau>8/25\). With the level-19 lower exponent, \(\tau=0.183\)
+  \(\tau>8/25\). With the level-20 lower exponent, \(\tau=0.173\)
   suffices. The remaining first meetings are branching vertices
   of the forest spanned by marks below \(Y\) and their exit roots,
   so there are at most \(\lfloor Y\rfloor\) of them globally.
@@ -64,15 +72,23 @@ admissible exit. An exceptional exit can carry two large
 incoming populations at one small meeting. The next target
 is a uniform bound on jointly compatible first entries
 into \([1,Y)\) feeding the same admissible exit.
-At \(Y=X^{0.183}\), a bound of order \(\sqrt Y\) for the label
+At \(Y=X^{0.173}\), a bound of order \(\sqrt Y\) for the label
 count, or order \(Y\) for short incomparable label pairs,
-would give a power saving against the level-19 lower bound.
+would give a power saving against the level-20 lower bound.
 The paper reduction bounds the weight of each entry label and
 counts possible last low vertices on each branch to a high
 meeting. [Paper proofs](PROOFS_EN.md)
 [Reduction to low entry labels](EXIT_WEIGHT_EN.md)
 [Qualifying first labels at a fixed meeting](CLOCKED_LABELS_EN.md)
 [Amplification using external passage estimates](LABEL_AMPLIFICATION_EN.md)
+
+For the high-meeting part, a sufficient target is a
+bound \(Y^r\) with \(r<5.815\ldots\) on the largest
+first meeting of two incomparable starts below \(Y\).
+Only pairs with a merger under a comparable cap and a
+strict shared overshoot need to enter this bound.
+This separates the early two-branch merger problem
+from the potentially long future of a fixed small meeting.
 
 There is a stronger deduction **using external analytic
 inputs**. With the cited minimum, peak and clock laws,
@@ -82,6 +98,11 @@ of an unbounded forward-coalescence class. With the separate
 positive predecessor-density input, that limit is positive
 if an unbounded positive orbit exists. See
 [external-input limit](EXTERNAL_LIMIT_EN.md).
+
+A different external passage and mixing argument gives
+\(R_4(X)\gg X^{2(1-\log_3 2)}\) unconditionally at all
+sufficiently large caps by amplifying the strict arithmetic
+witnesses. [Linear first-label construction](LABEL_CONSTANT_CUT_EN.md)
 
 ## Arithmetic stress tests
 
@@ -96,10 +117,20 @@ The arithmetic note gives low-band variants and a polynomial
 weight in one admissible exit by amplifying the two branch
 prefixes with capped Krasikov cuts. In particular,
 \(R_4(X)\gg X^{2\gamma_*(1-\log_3 2)}\) unconditionally at
-every large cap, with exponent \(0.670982486\ldots>2/3\).
+every large cap, with exponent \(0.674672656\ldots>2/3\).
 It can occur at a meeting of order \(X^{\log_3 2}\), or
 at any fixed higher power scale through the high band.
 [Construction and exact checks](ARITHMETIC_FAMILIES_EN.md)
+
+With the cited first-landing estimates, a separate family
+puts polynomially many incomparable labels in one admissible
+exit at every large cap for a fixed wider band
+\(Y=X^\tau\), \(\log_3 2<\tau<1-\log_2(4/3)/4\).
+Each ordered pair of those labels contributes at least
+a constant times \((X/Y)^2\ln X\) qualifying pairs.
+This rules out a flat per-label-pair bound in that range.
+The smaller cutoff \(Y=X^{0.173}\) remains open.
+[Common exit with many weighted labels](LABEL_AMPLIFICATION_EN.md#a-common-exit-with-many-heavy-incomparable-labels)
 
 At \(X=2^{32}\), the supplied starts \(2174386144,2899181440\)
 first meet at \(979578623\). Their branch lengths are \((17,19)\),
@@ -121,6 +152,7 @@ tree, so the exit-admissibility test does not enter this
 count. At every large cap, the two class-two roots 80 and 26
 produce polynomially many rich capped pairs meeting first
 at 20, then following \(20\to10\to5\to8\to4\to2\to1\).
+[Optional fixed-target clock census](../../work/post_v7_research_2026-11-24_r4/FIXED_TARGET_RICH_CLOCKS_EN.md)
 
 ## Exact finite census
 
@@ -148,6 +180,17 @@ optional sweep also checks a strict gate change at the
 half-integer cap \(1{,}019{,}202.5\).
 [Optional finite sweep and low-label transport report](../../work/post_v7_research_2026-11-24_r4/NUMERIC_EXPERIMENT_EN.md)
 [Optional fixed-meeting window around an exact peak](../../work/post_v7_research_2026-11-24_r4/FIXED_MEETING_WINDOW_EN.md)
+[Optional low-label peak and comparability audits](../../work/post_v7_research_2026-11-24_r4/LOW_LABEL_PEAK_SEARCH_EN.md)
+[Optional finite gated merger maxima](../../work/post_v7_research_2026-11-24_r4/MAX_SHELL_MERGERS_EN.md)
+
+At a separate larger cap with \(4X=707118223359971239\),
+only eleven labels in the \(Y=X^{0.52}\) band enter the
+eligible exit in the finite audit. Two of them supply
+266,276,058 verified ordered pairs at meeting \(639609662\).
+The shared peak is one above \(4X\), and the eventual tail
+reaches 1. Raising the cap to exact peak equality rejects
+the entire group. This example measures weights at a wider
+band than the open \(Y=X^{0.173}\) cutoff.
 
 The forward census traces each in-cap starting integer and
 matches each pair's first common vertex by stripping the common
@@ -157,7 +200,9 @@ different child subtrees. The two computations agree on the
 per-meeting counts, all exit gates, and the listed extrema.
 The gate always terminates for a finite cap since it either
 finds a state greater than \(4X\), or repeats an integer in
-\([1,4X]\).
+\([1,4X]\). An additional inverse pass grows every exit tree
+at cap \(4X\) and independently checks the admission of
+the original exit successors in that higher forest.
 
 ## Sources and scope
 
@@ -202,6 +247,8 @@ python3 -B scripts/r4_exit_pairs.py check
 python3 -OB scripts/r4_exit_pairs.py check
 python3 -B scripts/check_r4_families.py
 python3 -OB scripts/check_r4_families.py
+python3 -OB notes/post_v7_research_2026-11-24_r4/verification/check_kl_graft_counts.py
+.venv/bin/python -OB notes/post_v7_research_2026-11-24_r4/verification/check_tight_graft.py
 sh notes/post_v7_research_2026-11-24_r4/verification/check_lean.sh
 ~~~
 
@@ -209,7 +256,8 @@ The new Lean files establish the unclocked predecessor inequality,
 the finite two-arm lower bound for the integer-cap statistic, the
 particular \(2^{32}\) pair, the equality witness at 31,313, the
 word-congruence identity and finite high-meeting count, the two
-finite low-count loss bounds, branch arithmetic identities, and
+finite low-count loss bounds, the cross-cap weight identity,
+branch arithmetic identities, and
 the abstract marked-tree count. The reciprocal
 budget is an existing v7 Lean declaration. The asymptotic
 stopped-flow, entropy, family and exceptional-exit arguments are
@@ -226,4 +274,5 @@ computations.
 [Finite ordered-pair statistic](verification/R4Pairs.lean)
 [Finite inverse-word count](verification/R4HighMeetings.lean)
 [Separate finite counting losses](verification/R4PairLoss.lean)
+[Cross-cap weight identity](verification/R4CrossCap.lean)
 [Session log](SESSION_LOG_EN.md)

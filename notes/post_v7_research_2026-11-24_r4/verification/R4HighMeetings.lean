@@ -398,17 +398,6 @@ theorem card_high_roots_of_rich_low_arms_le (cap r : Nat) (roots : Finset Nat) {
   obtain ⟨source, d, arrives, capped, escapes, enough⟩ := richArm m member
   exact ⟨source, d, arrives, capped, escapes, enough.trans (lowCount_le_total_odd cap source d)⟩
 
-private theorem capped_prefix_target_escapes {cap w source m d : Nat}
-    (arrives : T^[d] source = m) (safe : R4ExitCompression.ForwardUnderCap cap source d)
-    (firstExit : R4ExitCompression.FirstExitBy cap w source) : R4ExitCompression.Escapes cap m := by
-  obtain ⟨e, _, _, outside⟩ := firstExit
-  have beforeExit : d ≤ e := by
-    by_contra! after
-    exact (not_lt_of_ge (safe (e + 1) (by omega)).2) outside
-  refine ⟨e + 1 - d, ?_⟩
-  rw [← arrives, ← Function.iterate_add_apply, show e + 1 - d + d = e + 1 by omega]
-  exact outside
-
 /-- Choose the meeting certified by the definition of a capped rich pair. -/
 noncomputable def richPairMeeting {cap w x y : Nat} (pair : R4Pairs.RichPair cap w x y) : Nat :=
   Classical.choose pair.2.2.2.2.2
@@ -436,8 +425,10 @@ theorem card_high_roots_of_rich_pairs_le (cap : Nat) (roots : Finset Nat) {eta :
     have yAt : T^[e] y = richPairMeeting pair := meeting.2.1
     have oneRich := one_branch_has_enough_low_odds (r := r) combined (by dsimp [r]; omega)
     rcases oneRich with enoughX | enoughY
-    · exact ⟨x, d, xAt, cappedX, capped_prefix_target_escapes xAt cappedX pair.2.2.2.1, enoughX⟩
-    · exact ⟨y, e, yAt, cappedY, capped_prefix_target_escapes yAt cappedY pair.2.2.2.2.1, enoughY⟩
+    · exact ⟨x, d, xAt, cappedX,
+        R4ExitCompression.escapes_at_capped_visit pair.2.2.2.1 xAt cappedX, enoughX⟩
+    · exact ⟨y, e, yAt, cappedY,
+        R4ExitCompression.escapes_at_capped_visit pair.2.2.2.2.1 yAt cappedY, enoughY⟩
   apply card_high_roots_of_rich_low_arms_le cap r roots etaPositive (by dsimp [r]; omega) _ armData
   intro m member
   obtain ⟨source, d, arrives, capped, _, _⟩ := armData m member

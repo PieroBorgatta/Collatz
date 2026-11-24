@@ -43,6 +43,12 @@ modular proofs, arithmetic counterexamples, and forward/inverse counts.
 | 13:00 | Verified the finite real-cap cover through 2^512 with convergent CRT witnesses. Audited the uniform moving-root stopping argument. |
 | 13:04 | Independently replayed all 387,420,489 level-19 rows at exponent 0.909. |
 | 13:07 | Confirmed exact slack 24/1,000,000 and the kernel-checked high meeting exponent 51/52. |
+| 13:08 | Saved local checkpoint 6332be3 with the English note, finite replays and Lean declarations. |
+| 13:15 | The independent peak census completed through 2^34. Ran the balanced-spine counterexample and the higher-cap inverse gate. |
+| 13:24 | Kernel-checked the cross-cap meeting equivalence and weight identity. Quantified restricted early dips and rebounds and documented the remaining merger-height estimate. |
+| 13:30 | Replayed the 59,049 exact sparse-odd upper rows. |
+| 13:34 | Generated a compact level-20 vector with 1,162,261,467 rows. Counted the fixed target-5 arm clocks through cap 2^30. |
+| 13:38 | Two independent exact row scans agreed at exponent 0.914. Adopted the smaller low entry cutoff 0.173 for the strongest local comparison. |
 
 The live research block is in progress. The reserved final verification
 block starts at 14:21:11 CET.

@@ -509,6 +509,27 @@ theorem mem_predecessorsAtMost_iff_forward {cap root source k : Nat} (rootInCap 
 def FirstExitBy (cap root source : Nat) : Prop :=
   ∃ d, T^[d] source = root ∧ ForwardUnderCap cap source d ∧ cap < T^[d + 1] source
 
+theorem escapes_at_capped_visit {cap w x m d : ℕ}
+    (firstExit : FirstExitBy cap w x) (arrives : T^[d] x = m)
+    (capped : ForwardUnderCap cap x d) : Escapes cap m := by
+  obtain ⟨e, _, _, outside⟩ := firstExit
+  have beforeExit : d ≤ e := by
+    by_contra! after
+    exact (not_lt_of_ge (capped (e + 1) (by omega)).2) outside
+  refine ⟨e + 1 - d, ?_⟩
+  rw [← arrives, ← Function.iterate_add_apply, show e + 1 - d + d = e + 1 by omega]
+  exact outside
+
+theorem prepend_to_first_exit {cap source m root d : ℕ}
+    (arrives : T^[d] source = m) (capped : ForwardUnderCap cap source d)
+    (tail : FirstExitBy cap root m) : FirstExitBy cap root source := by
+  obtain ⟨e, atRoot, stays, out⟩ := tail
+  refine ⟨e + d, ?_, ?_, ?_⟩
+  · rwa [Function.iterate_add_apply, arrives]
+  · simpa only [Nat.add_comm e d] using concat_forward_under_cap arrives capped stays
+  · rw [show e + d + 1 = (e + 1) + d by omega, Function.iterate_add_apply, arrives]
+    exact out
+
 theorem firstExitBy_iff_route_for_exit_root {cap root source : Nat} (rootInCap : InCap cap root)
     (exits : cap < T root) : FirstExitBy cap root source ↔ ∃ k, Route cap root source k := by
   constructor
@@ -638,5 +659,7 @@ end CollatzShadowing.R4ExitCompression
 #print axioms CollatzShadowing.R4ExitCompression.lowJump_arrivalDepth
 #print axioms CollatzShadowing.R4ExitCompression.mem_predecessorsAtMost_iff_forward
 #print axioms CollatzShadowing.R4ExitCompression.firstExitBy_iff_route_for_exit_root
+#print axioms CollatzShadowing.R4ExitCompression.escapes_at_capped_visit
+#print axioms CollatzShadowing.R4ExitCompression.prepend_to_first_exit
 #print axioms CollatzShadowing.R4ExitCompression.card_predecessorsAtMost_le_generation
 #print axioms CollatzShadowing.R4ExitCompression.card_predecessorsAtMost_le_weighted

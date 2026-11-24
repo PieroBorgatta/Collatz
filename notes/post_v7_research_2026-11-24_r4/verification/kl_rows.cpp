@@ -9,6 +9,10 @@
 #include <stdexcept>
 #include <string>
 #include <vector>
+#include <fcntl.h>
+#include <sys/mman.h>
+#include <sys/stat.h>
+#include <unistd.h>
 
 using U128 = unsigned __int128;
 using U64 = std::uint64_t;
@@ -90,23 +94,36 @@ void generate(std::size_t n, Coefficients c, std::ostream &out) {
     throw std::runtime_error("power iteration did not find a positive margin");
 }
 
-std::vector<U32> readVector(std::istream &in, std::size_t n) {
-    std::vector<U32> weights(n);
-    char bytes[4];
-    for (U32 &weight : weights) {
-        if (!in.read(bytes, sizeof(bytes)))
-            throw std::runtime_error("certificate has too few weights");
-        for (char byte : bytes)
-            weight = 256 * weight + static_cast<unsigned char>(byte);
-        if (weight == 0)
-            throw std::runtime_error("certificate contains a zero weight");
-    }
-    if (in.peek() != std::istream::traits_type::eof())
-        throw std::runtime_error("certificate has extra weights");
-    return weights;
-}
+class MappedCertificate {
+    const unsigned char *data;
+    std::size_t bytes;
 
-void verify(std::size_t n, Coefficients c, const std::vector<U32> &weights) {
+public:
+    MappedCertificate(const char *path, std::size_t n) : bytes(4 * n) {
+        const int fd = open(path, O_RDONLY);
+        if (fd == -1)
+            throw std::runtime_error("cannot open certificate");
+        struct stat info {};
+        const bool exactSize = fstat(fd, &info) == 0 && U64(info.st_size) == bytes;
+        void *address = exactSize ? mmap(nullptr, bytes, PROT_READ, MAP_PRIVATE, fd, 0)
+                                  : MAP_FAILED;
+        close(fd);
+        if (address == MAP_FAILED)
+            throw std::runtime_error("cannot map exact-sized certificate");
+        data = static_cast<const unsigned char *>(address);
+    }
+
+    ~MappedCertificate() { munmap(const_cast<unsigned char *>(data), bytes); }
+    MappedCertificate(const MappedCertificate &) = delete;
+    MappedCertificate &operator=(const MappedCertificate &) = delete;
+
+    U32 operator[](std::size_t row) const {
+        const auto *at = data + 4 * row;
+        return (U32(at[0]) << 24) | (U32(at[1]) << 16) | (U32(at[2]) << 8) | at[3];
+    }
+};
+
+void verify(std::size_t n, Coefficients c, const MappedCertificate &weights) {
     const std::size_t modulus = 3 * n;
     const auto weight = [&](std::size_t literalResidue) {
         return weights[(literalResidue % modulus - 2) / 3];
@@ -118,8 +135,14 @@ void verify(std::size_t n, Coefficients c, const std::vector<U32> &weights) {
     U64 minimum = std::numeric_limits<U64>::max();
     U64 relativeNumerator = 1, relativeDenominator = 1;
     std::size_t minimizer = 0, relativeMinimizer = 0;
+    U32 least = std::numeric_limits<U32>::max(), greatest = 0;
     for (std::size_t m = 2; m < modulus; m += 3) {
-        const U64 left = denominator * weight(m);
+        const U32 current = weight(m);
+        if (current == 0)
+            throw std::runtime_error("certificate contains a zero weight");
+        least = std::min(least, current);
+        greatest = std::max(greatest, current);
+        const U64 left = denominator * current;
         U128 right = U128{c.even} * weight(4 * m);
         if (m % 9 == 2)
             right += U128{c.residueTwo} * leastLift((4 * m - 2) / 3);
@@ -138,8 +161,7 @@ void verify(std::size_t n, Coefficients c, const std::vector<U32> &weights) {
             relativeMinimizer = m;
         }
     }
-    const auto [least, greatest] = std::minmax_element(weights.begin(), weights.end());
-    std::cout << "rows=" << n << " min_weight=" << *least << " max_weight=" << *greatest
+    std::cout << "rows=" << n << " min_weight=" << least << " max_weight=" << greatest
               << " min_margin=" << minimum << " residue=" << minimizer
               << " min_relative_margin=" << relativeNumerator << '/' << relativeDenominator
               << " residue=" << relativeMinimizer << " PASS\n";
@@ -150,20 +172,21 @@ int main(int argc, char **argv) {
         if (argc != 7)
             throw std::runtime_error("usage: kl_rows gen|verify level even side2 side8 file");
         const unsigned level = std::stoul(argv[2]);
-        if (level < 4 || level > 19)
-            throw std::runtime_error("supported levels are 4 to 19");
+        if (level < 4 || level > 20)
+            throw std::runtime_error("supported levels are 4 to 20");
         const std::size_t n = powerOfThree(level - 1);
         const Coefficients c{std::stoull(argv[3]), std::stoull(argv[4]), std::stoull(argv[5])};
         const std::string mode = argv[1];
         if (mode == "gen") {
+            if (level == 20)
+                throw std::runtime_error("use kl_level20 to generate a level-20 certificate");
             std::ofstream out(argv[6], std::ios::binary);
             if (level < 19)
                 generate<double>(n, c, out);
             else
                 generate<float>(n, c, out);
         } else if (mode == "verify") {
-            std::ifstream in(argv[6], std::ios::binary);
-            verify(n, c, readVector(in, n));
+            verify(n, c, MappedCertificate(argv[6], n));
         } else {
             throw std::runtime_error("unknown mode");
         }
