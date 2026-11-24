@@ -8,6 +8,8 @@ only when its current inequality misses the prescribed margin, and
 recovers the one-arm rows at export. The generator reported no
 remaining updates after 54 passes. The integer replays, using the
 full vector including the one-arm class, establish feasibility.
+A fresh run of the retained generator also stopped after 54 passes
+and reproduced the certificate byte for byte.
 
 The coefficient numerators over \(2^{32}\) are \(1208357330\),
 \(3301154913\), and \(6223692759\) for the even, class-two odd,
@@ -24,18 +26,18 @@ three-lift minima and checks its 64-bit arithmetic bounds.
 | Minimum and maximum weights | 257,303 and 1,073,741,823 |
 | Least integer margin and residue | 13,425,649,326 at residue 643,427,708 |
 | Minimum relative margin and residue | \(25616850834/3112880626991104\) at residue 2,486,436,299 |
-| Independently replayed relative lower bound | \(5/10^6\) |
+| Independently replayed relative lower bound | \(8/10^6\) |
 | SHA-256 | `450cacc803df18dd988acf1b25c20717fa7172a971ed06d794c06b97743d9424` |
 
-Use \(\rho=1+5/10^6\) in the stopped-flow capacity estimate of the
+Use \(\rho=1+8/10^6\) in the stopped-flow capacity estimate of the
 [previous paper proof](../post_v7_research_2026-11-24_r4/PROOFS_EN.md#capped-starts-from-the-krasikov-rows)
 and use the [clocked cut](CLOCKED_KL_EN.md) for the uniform
 logarithmic time bound. For an unbounded positive orbit the
 same fixed-unit construction and low-count deletions give
 \[
 R_4(X)\gg_b X^{\xi_{\rm loc}}, \qquad
-\xi_{\rm loc}=\frac{2287}{1250}+\log_2(1+5/10^6)
- = 1.829607213457\ldots
+\xi_{\rm loc}=\frac{2287}{1250}+\log_2(1+8/10^6)
+ = 1.829611541514\ldots
 \]
 for every sufficiently large real cap, with one fixed first
 meeting whose future follows the unbounded orbit.
@@ -69,7 +71,7 @@ c++ -std=c++17 -O3 -Wall -Wextra "$current/kl_followup_warm.cpp" -o "$work/kl_fo
   105 "$work/kl_level20_09148.replayed.bin" "$old/kl_level20_0914.bin"
 c++ -std=c++17 -O3 -Wall -Wextra "$previous/kl_rows.cpp" -o "$work/kl_rows"
 "$work/kl_rows" verify 20 1208357330 3301154913 6223692759 "$work/kl_level20_09148.replayed.bin"
-.venv/bin/python -OB "$current/check_kl_followup.py" --slack 5 "$work/kl_level20_09148.replayed.bin"
+.venv/bin/python -OB "$current/check_kl_followup.py" --slack 8 "$work/kl_level20_09148.replayed.bin"
 shasum -a 256 "$work/kl_level20_09148.replayed.bin"
 ~~~
 

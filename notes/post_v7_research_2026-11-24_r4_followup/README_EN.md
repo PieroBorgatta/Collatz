@@ -17,7 +17,7 @@ gives the reference exponent \(\xi=1.828033181604\ldots\)
 used in several deletions below and the auxiliary wall \(Y=X^{0.173}\).
 The [new level-20 certificate](LOCAL_KL_EN.md), replayed with two
 integer implementations, improves the local conditional exponent
-to \(\xi_{\rm loc}=1.829607213457\ldots\).
+to \(\xi_{\rm loc}=1.829611541514\ldots\).
 An unbounded positive orbit supplies this power in one admissible
 exit, with all selected pairs first meeting at one fixed vertex
 with that unbounded future.

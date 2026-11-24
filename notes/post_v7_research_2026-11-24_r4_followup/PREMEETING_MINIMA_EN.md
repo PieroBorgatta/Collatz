@@ -112,7 +112,7 @@ use \(X^{0.119}\), giving the cost
 deep-odd deletions can be imposed at the same time. The
 smaller wall here requires a dip on at least one arm.
 The [new local level-20 certificate](LOCAL_KL_EN.md) permits
-comparison at \(\xi_{\rm loc}=1.829607213457\ldots\).
+comparison at \(\xi_{\rm loc}=1.829611541514\ldots\).
 At this comparison the minimum wall \(X^{0.1624}\)
 costs \(O(X^{1.82948}\operatorname{polylog}X)\).
 Since \(0.1624\log_2 3<0.258\), the moving-floor proof below
@@ -166,8 +166,11 @@ For every fixed \(\beta>\max(\tau,\sigma\zeta_*)\), the shortened
 prefix argument and the full last-crossing bound apply to
 \(m\ge X^\beta\). The surviving support is
 \(O(X^{\delta\zeta_*}(L+1)^{1+11\delta})\).
-The power \(\delta\zeta_*\) is about \(0.1555752\) locally
-and \(0.1129947\) at the external comparison \(1.8751\).
+The power \(\delta\zeta_*\) is about \(0.1555752\) at the
+previous local comparison, \(0.1541473\) at the new local
+comparison, and \(0.1129947\) at the external comparison
+\(1.8751\). For the new local rows, \(\sigma\zeta_*<0.258\),
+so the same meeting cutoff applies with this larger logarithmic factor.
 
 ## A dependence on the minimum-to-meeting clock
 
