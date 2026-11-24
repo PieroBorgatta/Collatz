@@ -1,0 +1,75 @@
+# Exact finite optima at the three marked replay targets
+
+24 November 2026. The graph uses the actual first arrival
+at the nonperiodic target, including the specified distinct
+last odd parent. Candidates are odd units in \([X,2X)\);
+the optional cap is an actual ordinary peak of at most
+\(6X\). The calculations compare with the same first-exit
+layer as in the previous replay.
+
+The accelerated forward calculation finds the nearest
+later band vertex for every candidate and applies the
+finite weighted forest recursion. Its output includes an
+attaining antichain and nonnegative dual charges. A
+separate ordinary-map scan checks the entire candidate
+set and gain weights, the first odd exit layer, the
+witness's incomparability, and the coverage inequality
+for the charges on the uncompressed orbit closure. This
+proves exact finite optimality. The costs are summed as
+dyadic rationals. Ties are resolved by choosing the
+vertex closest to the sink.
+[Charge certificate](BACKWARD_CHARGE_EN.md) ·
+[Checked finite summation lemma](verification/AntichainCharges.lean) ·
+[Replay source](verification/check_antichain_optima.py)
+
+Eighteen uncapped cases use \(X=2^M\),
+\(M=9,11,13,15,17,19\), for three supplied
+\((p,y)\) pairs. Fifteen capped cases use the same pairs
+through \(M=17\). The rows together cover 1,310,208
+odd-source positions before the unit restriction, with
+some repeated positions across configurations. The table
+reports rounded ratios for the largest tested scales.
+The receipt retains exact numerators and denominators.
+
+| Excluded \(p\) | Target \(y\) | Uncapped optimum / first exit at \(2^{19}\) | Peak \(6X\) optimum / first exit at \(2^{17}\) |
+|---:|---:|---:|---:|
+| 3 | 5 | 2.269863 | 1.164232 |
+| 13 | 5 | 2.278245 | 1.157921 |
+| 31 | 47 | 2.374872 | 1.177982 |
+
+The same calculation checks the earlier medium-clock
+forest across the selected horizons. It checks the
+short links by direct shortcut replay and verifies the
+loss inequality using the observed weighted late-high
+set. The medium-clock optima can lie on either side of
+the target optimum when the peak filter is truncated.
+This motivated the separate monotone backward upper
+and true-terminal lower constructions.
+
+The pure backwards model independently computes finite
+ternary sums. Its first five horizons were cross-checked
+against direct actual integer reverse paths on 308
+residue/height probes. At \(J=14\) the exact log
+enclosure gives \(K(2)\le0.112447157696\).
+The arbitrary-band model and the exact integer scans
+answer distinct finite questions. Dividing an empirical
+optimum by an empirical weighted density does not
+certify a limit coefficient.
+[Backward model replay](verification/backward_charge_model.py)
+
+## Exact bottom input
+
+For each target pair and \(B=2^{12},2^{14},2^{16}\),
+the bottom calibration scan uses \(b=65B/64\).
+It classifies every odd source in \([b,2b)\) and all
+odd entrances at or below \(B\). The nine scans include
+131,040 odd-source positions and do not leave an
+unresolved bottom source. For each row it records the
+three exact sums for the suffix weight and its first
+and second odd-clock moments. The actual full gain and
+clock are checked against the recorded entrance and
+suffix. This supplies the finite input used by the
+effective theorem, whose imported constants still need
+numerical values for a practical top-scale guarantee.
+[Bottom replay](verification/check_bottom_calibration.py) ·
+[Finite calibration theorem](EFFECTIVE_BAND_OPTIMUM_EN.md)

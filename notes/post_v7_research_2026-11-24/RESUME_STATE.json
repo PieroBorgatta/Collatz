@@ -1,0 +1,11 @@
+{
+  "state": "in progress",
+  "baseline": "3f97b65",
+  "branch": "codex/post-v7-research-2026-11-24",
+  "started_at_utc": "2026-11-24T07:17:55Z",
+  "deadline_utc": "2026-11-24T09:17:55Z",
+  "requested_wall_seconds": 7200,
+  "agents": ["coordinator", "adversary", "exits", "literature"],
+  "primary_question": "Exact finite comparable-band antichain optima and finite upper/lower calibration from observed entrances.",
+  "prior_external_atom_replay": "Historical incomplete 57/323, not restarted."
+}
