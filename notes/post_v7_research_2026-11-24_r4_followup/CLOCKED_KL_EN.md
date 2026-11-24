@@ -123,5 +123,6 @@ implies \(2\gamma_{25}>1.8751\). The auxiliary wall
 main cost is \(X^{1.875}\) times a power of \(\log X\).
 A pointwise merger height \(O(Y^r)\) for a fixed \(r<8\)
 would exclude the high-meeting remainder at this wall.
-The local level-20 exponent continues to use \(Y=X^{0.173}\)
-unless one uses a sharper local row replay.
+The local comparisons in the other notes use \(Y=X^{0.173}\).
+The [new local level-20 replay](LOCAL_KL_EN.md) also uses the
+clocked transfer and sharpens the subsequent minimum wall.

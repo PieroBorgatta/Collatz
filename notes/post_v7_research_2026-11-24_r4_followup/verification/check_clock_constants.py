@@ -74,6 +74,7 @@ require(Q(12495, 100000) * Q(317, 200) < Q(1, 5),
 entropy_upper = Q(19, 20)
 for wall, support, meeting_floor, target in (
     (Q(164, 1000), Q(1558, 10000), Q(260, 1000), Q(457, 250)),
+    (Q(1624, 10000), Q(15428, 100000), Q(258, 1000), Q(2287, 1250)),
     (Q(119, 1000), Q(11305, 100000), Q(189, 1000), external),
 ):
     require(wall * entropy_upper == support, "premeeting-minimum support exponent")

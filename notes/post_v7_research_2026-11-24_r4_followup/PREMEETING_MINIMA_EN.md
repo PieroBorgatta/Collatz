@@ -111,6 +111,13 @@ use \(X^{0.119}\), giving the cost
 \(O((L+1)X^{0.11305})\) high locations. The prior unit and
 deep-odd deletions can be imposed at the same time. The
 smaller wall here requires a dip on at least one arm.
+The [new local level-20 certificate](LOCAL_KL_EN.md) permits
+comparison at \(\xi_{\rm loc}=1.829607213457\ldots\).
+At this comparison the minimum wall \(X^{0.1624}\)
+costs \(O(X^{1.82948}\operatorname{polylog}X)\).
+Since \(0.1624\log_2 3<0.258\), the moving-floor proof below
+then gives \(O((L+1)X^{0.15428})\) remaining locations
+for \(m\ge X^{0.258}\).
 
 ## Meetings at a moving lower height
 
@@ -162,6 +169,52 @@ prefix argument and the full last-crossing bound apply to
 The power \(\delta\zeta_*\) is about \(0.1555752\) locally
 and \(0.1129947\) at the external comparison \(1.8751\).
 
+## A dependence on the minimum-to-meeting clock
+
+For \(m\ge\eta X\), if the suffix from \(a\in[A,2A)\) to
+\(m\) has at most \(D\) ticks, the parity count at
+\(n=\lfloor\log_2 A\rfloor\) also uses the remaining growth
+budget. With \(s=\log_2(3/2)\), the shifted height at its
+meeting is at most \((3/2)^{D-n}(T^n(a)+1)\).
+The preceding affine estimate now gives
+\[
+ j\ge
+ \max\left\{\frac n\sigma,\ n+
+    \frac{\log_2(X/A)-sD}{\sigma}\right\}-O_\eta(1).
+\]
+Replace \(A^\delta\) in the bin support by the number of
+parity words above this threshold, namely the corresponding
+binomial tail. The minimum weights at a fixed \(m\) are
+unchanged. For example, take the smaller minimum in
+\([X^{1/10},X^{401/4000}]\) and its clock at most
+\((387/250)\log_2 X\). The inequalities
+\(19/12<\sigma<317/200\) give \(j\ge(24/25)n\) for large
+\(X\). The entropy there is below \(1/4\), by
+\(25^{100}<2^{25}24^{96}\). Since \(B\ge A\) and
+\(A\gg X^{1/10}\), this class contributes at most
+\(O(X^{1.825}\operatorname{polylog}X)\) across all exits.
+
 These are paper bounds on weighted deletions and the remaining
 support. The bin estimate leaves the simultaneous weights
 of two very small incomparable minima in one exit open.
+
+## Exact weights at selected finite meetings
+
+The [minimum-pair replay](verification/check_minima_receipts.py)
+groups the clocked rich pairs of five fixed meetings by their
+two actual minima, with both first labels strictly before
+the meeting at each stated wall. In the high tree with
+\(m=33{,}679{,}722{,}225{,}359\) and \(Y=2^{32}\),
+there are 21 possible minimum pairs before and after raising
+the cap from \(X=4m\) to immediately below the strict peak
+boundary. The pair \((1{,}873{,}524{,}827,2{,}667{,}577{,}343)\)
+alone carries \(6{,}152{,}922{,}480\) and
+\(24{,}772{,}302{,}702\) ordered seed pairs at the two caps.
+The respective totals at this meeting are \(11{,}478{,}830{,}672\)
+and \(46{,}747{,}908{,}204\).
+
+In the low meeting in the cap-\(2^{52}\) tree at \(Y=2^{36}\),
+the largest of four minimum pairs carries \(50{,}544{,}456{,}014\)
+of \(84{,}312{,}003{,}088\) ordered pairs. One of its minima
+is the meeting itself. This last case is outside the high-meeting
+floor reduction. All these counts are finite and use wider walls.

@@ -12,12 +12,15 @@ The first label below a wall is a separate, physical height test.
 
 ## Lower bounds and the two comparison walls
 
-The [local level-20 certificate](../post_v7_research_2026-11-24_r4/KL_LEVEL18_EN.md)
-gives the conditional exponent \(\xi=1.828033181604\ldots\)
-and the auxiliary wall \(Y=X^{0.173}\). An unbounded positive
-orbit supplies this power in one admissible exit, with all
-selected pairs first meeting at one fixed vertex with that
-unbounded future.
+The earlier [local level-20 certificate](../post_v7_research_2026-11-24_r4/KL_LEVEL18_EN.md)
+gives the reference exponent \(\xi=1.828033181604\ldots\)
+used in several deletions below and the auxiliary wall \(Y=X^{0.173}\).
+The [new level-20 certificate](LOCAL_KL_EN.md), replayed with two
+integer implementations, improves the local conditional exponent
+to \(\xi_{\rm loc}=1.829607213457\ldots\).
+An unbounded positive orbit supplies this power in one admissible
+exit, with all selected pairs first meeting at one fixed vertex
+with that unbounded future.
 
 The [clocked Krasikov transfer](CLOCKED_KL_EN.md) gives
 \(\Omega((X/a)^\gamma)\) upper-half leaves in
@@ -67,7 +70,9 @@ uses separate external analytic theorems.
   minima. If those minima are \(a,b\), the retained asymmetric
   constraint is \(\max(a,b)\min(a,b)^{1-\delta}\le
   X^{2-\xi+\epsilon}\) for any prescribed fixed \(\epsilon>0\),
-  using the selected comparison exponent.
+  using the selected comparison exponent. With the new local
+  rows, the support bound improves to \(O(LX^{0.15428})\)
+  for \(m\ge X^{0.258}\).
 - The [two-wall reduction](ADAPTIVE_CUT_EN.md) selects
   different height cuts from the two incoming populations.
   It takes multiplicity into account by bounding the meeting
@@ -131,6 +136,7 @@ python3 -OB "$verification/check_coalescence.py"
 python3 -OB "$verification/mixed_shadow_replay.py"
 python3 -OB "$verification/synchronized_label_replay.py"
 python3 -OB "$verification/check_numerics.py"
+python3 -OB "$verification/check_minima_receipts.py"
 ~~~
 
 The first open uniform estimate is the simultaneous load of two

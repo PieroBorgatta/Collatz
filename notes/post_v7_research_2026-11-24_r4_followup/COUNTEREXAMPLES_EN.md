@@ -440,8 +440,8 @@ The other arm's shadow is nonrepeating, since
 a repeated vertex would put \(q\) on that
 cycle and require the cycle child at the first tick.
 Write \(n_i=-Dq_i\), distinct positive integers
-on this arm. An inverse even edge doubles \(n_i\);
-an inverse odd edge sends it to \((2n_i+D)/3\).
+on this arm. An inverse even edge doubles \(n_i\),
+while an inverse odd edge sends it to \((2n_i+D)/3\).
 Hence \(n_i=\lambda_i A P_i\), with
 \[
  P_i=\prod_{\text{odd inverse edges}}
@@ -574,7 +574,7 @@ the affine difference from the rational shadows.
 Each formal actual state has denominator a power
 of three, while that difference and its shadow
 are both 3-integral.
-Their prefix heights are at most \(4m\):
+Their prefix heights are at most \(4m\) because
 each complete cycle decreases the actual root
 by the affine formula with a negative fixed
 point, and its intermediate homogeneous factor
@@ -932,7 +932,7 @@ positive predecessor-density input.
 
 ## Replay and the remaining scale gap
 
-From the project root:
+Run the checks from the project root.
 
 ~~~sh
 python3 -B notes/post_v7_research_2026-11-24_r4_followup/verification/mixed_shadow_replay.py
