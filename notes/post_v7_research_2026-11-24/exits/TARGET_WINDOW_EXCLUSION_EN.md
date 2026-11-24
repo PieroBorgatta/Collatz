@@ -333,4 +333,4 @@ membership checks. The replay tests the actual
 trajectory through first one, so the terminal
 cycle adds no visits. It never uses the interval
 claim to decide an individual finite comparison.
-[Exact forward replay](../../../work/post_v7_research_2026-11-24/exits/check_target_window_exclusion.py)
+[Exact forward replay](verification/check_target_window_exclusion.py)

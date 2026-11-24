@@ -265,3 +265,42 @@ This is a single fixed-mark upward-crossing condition
 on the forward valuation-one class. The exact signed
 crossing identity alone does not bound its excess.
 [Signed trace flux for the entire positive graph](../adversarial/TRACE_FLUX_AND_INTEGRABILITY_EN.md)
+
+## A finite bound on individual cylinder mass
+
+Let \(\mathcal A\) be any verified marked unit
+antichain with every source \(w\ge X\), and
+write \(G=\sum_{w\in\mathcal A}\Omega_y(w)\).
+Assume \(Y\) exceeds the largest odd height on
+every path in the certificate. Then
+\[
+ \sup_{\substack{v\ge Y\\v\text{ marked odd unit}}}
+   \frac{\Omega_y(v)h(v)}{C}
+ \le 1-\frac{\alpha_*G}{C}+\frac{\alpha_*y}{CX}.
+\]
+Indeed the mass of canonical rays missing the
+entire certificate is at most \(1-\alpha_*G/C\).
+At each selected \(w\), the excess
+\(\Omega_y(w)(h(w)-\alpha_*)\) is at most
+\(C-\alpha_*G\), since these nonnegative
+excesses sum to at most that quantity.
+Also \(\Omega_y(w)\le y/X\). A later vertex
+\(v\ge Y\) cannot be on a certificate path.
+Its whole cylinder must either lie in a selected
+cylinder or miss them all, by the tree order.
+This proves the finite inequality.
+
+Sharp all-height saturation makes this maximum
+tend to zero for every fixed mark. The
+published first-arrival bound then also gives
+\(h(v)/v\to0\) uniformly at high \(v\) in that
+mark. Uniform decay in a fixed backward basin
+and nonatomicity of the canonical boundary
+already follow from Valbuena's Proposition 9.
+The inequality here gives a direct upper
+certificate from any finite antichain with
+large raw gain and verified path peaks. It
+does not sum the probabilities of many
+distinct high cylinder events along one ray.
+[Valbuena, Proposition 9](https://doi.org/10.5281/zenodo.23025885) ·
+[Sharp actual trace capacity](../adversarial/EXACT_ACTUAL_TRACE_CAPACITY_EN.md)

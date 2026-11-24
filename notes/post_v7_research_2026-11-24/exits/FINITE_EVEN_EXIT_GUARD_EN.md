@@ -329,7 +329,7 @@ references, 9,316 actual small-shift comparisons and
 1,096 matched-slope large-shift comparisons for budgets
 zero, one, three and five at two preloads. The two
 Python modes agreed.
-[Exact executable replay](../../../work/post_v7_research_2026-11-24/exits/check_even_guard_and_language.py)
+[Exact executable replay](verification/check_even_guard_and_language.py)
 
 Four local Lean roots separately check the even-budget
 affine correction and gain bounds, every large residual

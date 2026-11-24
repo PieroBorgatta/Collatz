@@ -212,4 +212,4 @@ whose raw first clocks were computed directly. It also
 checked four finite rare-clock bands, through a band of
 174,763 odd sources with the unique scheduled hit.
 Normal and optimized Python results agreed.
-[Exact integer replay](../../../work/post_v7_research_2026-11-24/exits/check_stable_class_transport.py)
+[Exact integer replay](verification/check_stable_class_transport.py)

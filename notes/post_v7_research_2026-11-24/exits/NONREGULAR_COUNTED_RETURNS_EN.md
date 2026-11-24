@@ -191,4 +191,4 @@ two lifts of each word. It then stretched each
 initial odd run while keeping the same suffix and
 directly verified the strict count deficit at the
 original companion. Both Python modes agreed.
-[Exact finite replay](../../../work/post_v7_research_2026-11-24/exits/check_even_guard_and_language.py)
+[Exact finite replay](verification/check_even_guard_and_language.py)

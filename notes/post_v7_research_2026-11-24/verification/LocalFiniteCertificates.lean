@@ -1,6 +1,7 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Data.Nat.Prime.Basic
 
 /-! Finite weighted bounds for observed-terminal groups and band conflicts. -/
 
@@ -33,7 +34,16 @@ theorem conflict_cover_card {α : Type*} [DecidableEq α]
     · exact Finset.mem_biUnion.mpr ⟨e.2, h, Finset.mem_filter.mpr ⟨he, Or.inr rfl⟩⟩
   exact (Finset.card_le_card hincl).trans (Finset.card_biUnion_le_card_mul removed incident degree hdegree)
 
+theorem no_dyadic_gain_tie {ι : Type*} {I : Finset ι} {numerator : ι → ℕ} (power : ℕ)
+    (hthree : ∀ i ∈ I, 3 ∣ numerator i) : (∑ i ∈ I, numerator i) ≠ 2 ^ power := by
+  intro h
+  have hdvd : 3 ∣ (2 : ℕ) ^ power := by
+    rw [← h]
+    exact Finset.dvd_sum hthree
+  exact (by decide : ¬ 3 ∣ (2 : ℕ)) (Nat.prime_three.dvd_of_dvd_pow hdvd)
+
 #print axioms grouped_gain_upper
 #print axioms conflict_cover_card
+#print axioms no_dyadic_gain_tie
 
 end PostV7.Nov24.LocalFiniteCertificates

@@ -66,3 +66,27 @@ lane audited the bridge refinements and independently
 identified the exact precedents for both peak overshoots.
 The coordinator used those renewal laws to separate the
 two contributions to the first-order cap-loss problem.
+
+## 08:18–08:38 UTC
+
+The finite capped scan now also handles nested broad bands.
+The upper-clock argument combined verified first-landing
+counts with the extra-precision amplification for moving
+targets. A continued-fraction rotation implements prescribed
+thin physical bands. The trace law on the complete high cut
+gives uniform tails over every antichain. The corresponding
+payoff transfer yields a limiting optimization law, and the
+absence of dyadic ties gives actual near-optimum stability.
+The three collaborators independently checked or extended
+these claims, including the central clock window, atomic
+curvature and sequential off-parent constructions.
+
+The main six Lean source files were replayed under the
+pinned toolchain with their local module dependencies.
+An additional modular no-tie declaration passed separately.
+The exact capped and uncapped scans matched their earlier
+receipts at the same horizons, and short optimized Python
+checks agreed with their ordinary runs. The first critical
+review reread the current extra-precision atom statement
+and identified the need to spell out its bounded-prepend
+extension to the whole central total window.

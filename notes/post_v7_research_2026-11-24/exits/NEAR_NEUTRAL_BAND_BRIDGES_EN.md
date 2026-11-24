@@ -396,4 +396,4 @@ The same executable computes the mean minimum-rotated
 offset in each enumerated slice. Normal and optimized
 Python gave identical outputs. The concentration and
 offset estimates for general depth are paper proofs.
-[Exact finite replay](../../../work/post_v7_research_2026-11-24/exits/check_near_neutral_band_bridges.py)
+[Exact finite replay](verification/check_near_neutral_band_bridges.py)

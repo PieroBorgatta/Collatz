@@ -147,4 +147,4 @@ selected local prefixes. It retained 60 earlier all-clock
 exclusions for the original neighbor and directly checked
 the actual ordinary tail and the factor 1.1 clock bound.
 Normal and optimized Python runs agreed.
-[Forward replay](../../../work/post_v7_research_2026-11-24/exits/check_terminal_and_late_returns.py)
+[Forward replay](verification/check_terminal_and_late_returns.py)

@@ -317,5 +317,5 @@ identity on every precision through twelve, and
 1,152 large signed shift comparisons, including 576
 matched-slope cases. Normal and optimized Python
 gave byte-identical results.
-[Pool and ordinary-orbit replay](../../../work/post_v7_research_2026-11-24/exits/check_parallel_neighbor_exclusion.py),
-[signed and level replay](../../../work/post_v7_research_2026-11-24/exits/check_terminal_and_late_returns.py)
+[Pool and ordinary-orbit replay](verification/check_parallel_neighbor_exclusion.py),
+[signed and level replay](verification/check_terminal_and_late_returns.py)

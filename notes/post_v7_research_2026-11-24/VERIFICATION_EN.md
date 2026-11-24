@@ -1,0 +1,99 @@
+# Verification and replay guide
+
+24 November 2026. The commands in the first two
+sections are relative to the principal repository root.
+The short replays are deterministic. Longer model runs
+can be selected by depth, and their temporary outputs
+belong under `work/`.
+
+## Actual finite certificates
+
+```sh
+n=notes/post_v7_research_2026-11-24/verification
+python3 "$n/check_antichain_optima.py" --bits 9 11 13 15 17 19 --horizons 4 12 24 48 96
+python3 "$n/check_antichain_optima.py" --bits 9 11 13 15 17 --cap 6
+python3 "$n/check_bottom_calibration.py"
+python3 "$n/check_partial_optima.py" --bits 9 11 13 15 17 --horizons 8 16 32 --cap 6
+python3 "$n/check_broad_capped_optima.py"
+```
+
+The first two commands build a matching primal antichain
+and a dual cover, reconstructing the whole graph through
+ordinary iteration. Their exact JSON gives the number
+of candidates, both objective values and the witness
+digest. The second route in the partial verifier compares
+both bounds to a completed ordinary-map reference. To
+use the prefix certificates alone, supply `--prefix-only`.
+The `--pair PARENT TARGET` option requires the stated
+parent edge and certifies the target's nonperiodicity by
+its finite actual path to one. The broad capped verifier
+exhausts its finite physical state space.
+
+## Stationary model and rigorous numerical enclosures
+
+```sh
+n=notes/post_v7_research_2026-11-24/verification
+w=work/post_v7_research_2026-11-24
+mkdir -p "$w"
+clang++ -O3 -std=c++20 "$n/capped_charge_cells.cpp" -o "$w/capped_charge_cells"
+"$w/capped_charge_cells" 16 1 > "$w/capped_cells_replay.log"
+python3 "$n/integrate_capped_cells.py" "$w/capped_cells_replay.log" --cap 2 --forward 256 --audit-depth 16
+clang++ -O3 -std=c++20 "$n/stationary_floor_intervals.cpp" -o "$w/stationary_floor_intervals"
+"$w/stationary_floor_intervals" 15 > "$w/stationary_floor_replay.log"
+python3 "$n/stationary_ternary_floor.py" 9 --intervals "$w/stationary_floor_replay.log"
+python3 "$n/check_saturation_bounds.py" "$w/stationary_floor_replay.log"
+python3 "$n/check_ternary_stopping.py" --audit-only
+python3 "$n/check_thin_band_resonances.py"
+python3 "$n/check_single_resonance.py"
+python3 "$n/check_peak_ladder_constant.py"
+```
+
+The C++ capped charge arguments are odd inverse depth
+and base-two logarithm of the odd height cap. Use depth
+24 and cap argument one, with forward horizon 320 in
+the integrator, to replay the narrower \(6X\) enclosure.
+The default no-cap search and independent exact bracket
+commands are documented in the adversarial numerical
+receipt. A separate stationary replay evaluates the
+peak constants by a Spitzer series.
+[Uncapped numerical replay](adversarial/verification/NUMERICAL_REPLAY_EN.md) ·
+[Spitzer verifier](literature/verification/check_spitzer_peak_constant.py)
+
+## Checked local Lean declarations
+
+The toolkit is Lean 4.29.1 and the project-pinned
+Mathlib checkout is `5e932f97dd25535344f80f9dd8da3aab83df0fe6`.
+From the `lean/` directory, use the existing compiled
+dependencies and put new module objects under `work/`.
+
+```sh
+n=../notes/post_v7_research_2026-11-24
+w=../work/post_v7_research_2026-11-24/lean-replay
+mkdir -p "$w"
+base_lean_path=$(lake env printenv LEAN_PATH)
+export LEAN_PATH="$w:$base_lean_path"
+lean --threads=1 "$n/verification/AntichainCharges.lean"
+lean --threads=1 "$n/verification/LocalFiniteCertificates.lean"
+lean --threads=1 "$n/adversarial/verification/BandMixedIncrement.lean"
+for module in FormalShiftGuards FiniteEvenResiduals TargetWindowGuards; do
+  lean --threads=1 --tstack=65536 --root="$n/exits/verification" \
+    -o "$w/$module.olean" "$n/exits/verification/$module.lean"
+done
+```
+
+The replay checks 21 designated declarations in six
+source files, including the rational-band cover,
+first-arrival gain scaling, modular no-tie argument,
+mixed increments and elementary clock guards. Their
+axiom reports contain at most `propext`,
+`Classical.choice`, and `Quot.sound`. These checks
+cover the specified finite statements. The analytic
+inputs and their applications are documented in the
+paper proofs and in the primary-source comparison.
+
+## Published record check
+
+From the repository root run `python3 scripts/check_published_pdfs.py`.
+The current session verified all seven published PDF
+hashes. The standalone checkout was inspected at its
+opening commit `8960565` and stayed clean.

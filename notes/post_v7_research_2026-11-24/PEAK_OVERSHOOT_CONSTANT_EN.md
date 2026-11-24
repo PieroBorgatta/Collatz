@@ -286,3 +286,14 @@ moment and the Laplace numerator by rational counts
 and logarithm enclosures. At the same horizon,
 \(0.504326946680\le c_-\le0.504326946681\).
 [Exact ladder replay](verification/check_peak_ladder_constant.py)
+
+The independent Spitzer recurrence encloses both
+quantities more tightly and checks the exact relation
+\(c_-=c_{\rm pk}(\ln3-\tfrac43\ln2)/\ln(4/3)\).
+The two ladder overshoot laws also admit a quantitative
+renewal estimate using the published two-logarithm
+bound. This gives logarithmic power remainders for
+the terms above, separately from the unknown full
+incoming optimization coefficient.
+[Independent Spitzer replay](literature/verification/check_spitzer_peak_constant.py) ·
+[Quantitative renewal comparison](literature/QUANTITATIVE_PEAK_RENEWAL_EN.md)

@@ -85,3 +85,35 @@ The same exact reference is used by the partial-prefix
 certificates, including a separate upper bound on the
 first-exit cut even when some starts remain unresolved.
 [Partial-prefix certificates](FINITE_PREFIX_BRACKETS_EN.md)
+
+## Broad finite bands under a common peak ceiling
+
+An exhaustive capped state-space graph allows a separate
+broad-band calculation. For upper band endpoint \(Y\) and
+ordinary cap \(3Y\), a path whose target lies below \(Y\)
+cannot continue after encountering an odd state at least
+\(Y\) without breaking the cap. All allowed odd outgoing
+edges are thus known in a finite interval. A path either
+hits a fixed marked or rejected state, exits the cap, or
+repeats a state and is rejected. No unresolved orbit
+above the cap is extended.
+
+The retained marked candidates enter the optimization
+as the ceiling increases past their observed peak. In an
+antichain forest, activating a vertex changes the local
+best by the corresponding change of a maximum. Propagate
+this nonnegative increment only along its unique parent
+chain. Inactive vertices have zero own gain and can
+still transmit increments from active descendants.
+The independent ordinary-map optimum agrees at the
+four smaller ceilings for every marked target.
+
+For example, with lower endpoint \(2^{11}\), ceiling
+\(2^{19}\) and common cap three times that ceiling,
+the exact optimum-to-cut ratios for the three pairs
+are approximately \(5.72130,15.58443,4.19796\),
+with 97117, 47627 and 9420 eligible vertices.
+The cut denominator is the actual first exit above
+\(2^{11}\) in the same capped region. These ratios
+concern a fixed, much wider finite band.
+[Exact nested capped replay](verification/check_broad_capped_optima.py)

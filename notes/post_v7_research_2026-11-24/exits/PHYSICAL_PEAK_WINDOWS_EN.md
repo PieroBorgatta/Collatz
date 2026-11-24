@@ -155,4 +155,4 @@ windows and 1,024 conditional continuation classes.
 It checked both the forced all-odd peak and the
 finite all-source gain bound. Both Python modes
 agreed.
-[Exact finite replay](../../../work/post_v7_research_2026-11-24/exits/check_even_guard_and_language.py)
+[Exact finite replay](verification/check_even_guard_and_language.py)

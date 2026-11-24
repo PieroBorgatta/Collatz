@@ -85,3 +85,22 @@ Expanding the harmonic budget at \(u_X\) consequently proves
 \]
 Thus the bounded-root portion of the occupation is uniformly bounded. The limiting trace law at the harmonic cut is size-biased; its first moment need not be finite, since the stationary density fails to be square-integrable. The displayed deterministic bound and tightness in probability do not settle the contribution of rare high-trace roots to the untruncated occupation mean.
 [El Jaouhari, stationary density regularity](https://doi.org/10.5281/zenodo.23377671)
+
+## Finite-band meaning under natural source sampling
+
+At any fixed \(X,R\), the law of \(N_{X,R}\) has an equivalent direct description on large actual sources. Sample odd marked starts in \([Y,2Y)\) with weight proportional to \(1/P_y(v)\), and count their band visits before the first \(y\). As \(Y\to\infty\), the count law converges to the canonical-ray law at this fixed band.
+
+For a fixed marked unit vertex \(u\) in the band, the set of sources whose first-arrival path visits \(u\) is its predecessor set. Its correction weight factors into \(1/P_u(v)\) times \(1/P_y(u)\). Thus its limiting conditional mass is
+\[
+ \frac{\beta_u/P_y(u)}{\Lambda}
+  =\frac{\Omega_y(u)h(u)}{C},
+\]
+using the nonperiodic canonical formula for \(u\). Intersections of multiple visit events are empty for incomparable vertices. For a chain they reduce to the event of its furthest inverse vertex. This is the same intersection law as for the canonical ray. The finite number of possible band vertices then gives convergence of the full count law by inclusion and exclusion. Odd nonunit starts are harmless here: any source large enough to reach a fixed band vertex at positive odd depth has only unit odd states after its first departure.
+
+In the limiting model the same last-high reversal also gives the usual Green moments. The expected occupation from the law of \(Z\), restricted to log heights in \([0,t)\), is Lebesgue measure divided by \(d\), by integrating the last-high identity over measurable subsets. From an occupied state \(s\) the future inverse increments are independent of that past. In particular
+\[
+ \mathbb E[N_R(N_R-1)]=\frac2d
+              \sum_{j\ge1}\mathbb E\bigl[(\ln R-|S_j|)_+\bigr],
+\]
+by integrating the length of overlap between \([0,\ln R)\) and its translate. This is the same model moment formula as the microscopic occupation analysis of Weaver. His actual-source results concern natural typical trajectories before a moving low passage and establish truncated moment limits. The proof above uses a fixed marked terminal target and its canonical harmonic extension, and identifies the exact law at each finite band from the large-source density. The untruncated moment issue remains the one stated above.
+[Weaver, Paper 18 v1, Parts A–C](https://rstation.ai/problems/collatz/papers/18)

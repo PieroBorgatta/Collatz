@@ -307,4 +307,4 @@ ordinary clocks and the physical peak bound. Four
 complete critical examples used an even raw terminal
 and replayed the entire tail to one. These are finite
 checks of the arithmetic interfaces.
-[Exact executable replay](../../../work/post_v7_research_2026-11-24/exits/check_terminal_and_late_returns.py)
+[Exact executable replay](verification/check_terminal_and_late_returns.py)

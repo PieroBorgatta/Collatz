@@ -325,14 +325,38 @@ uses a relative archimedean discrepancy term of order
 \(L^{-c}\). The faster rate concerns the additive error
 only and does not evaluate the constants numerically.
 
+More generally, fix any \(0<\beta_0<1\).
+The same proof allows \(h,b=O((\ln X)^{\beta_0})\),
+with the constants now depending on \(\beta_0\) and
+the coefficient in this precision bound. In the
+stopped estimate, the maximal threshold is
+\(O(q^{\max(1/2,\beta_0)})\), which still gives a
+positive logarithm-squared decay constant after
+taking \(A=\lfloor a_0\ln q\rfloor\). The first
+conductor projection lies below the natural depth
+for large \(q\). The Stirling window constant
+\(\varepsilon_0\) is chosen after this decay constant.
+The dyadic projection changes the source logarithm
+by \(O((\ln X)^{\beta_0})=o(\ln X)\), so the same
+common-cutoff argument applies. The \(1/3\) choice
+above is sufficient for the reported calibration.
+
 ## Primary precedents
 
 Leen's stable-label theorem and Weaver's Papers 18 and
 215 already use counted pair transfer to convert a finite
 word to a later odd progression. They allow more moduli.
+Weaver's Paper 13 v1, Proposition 1, already gives a
+finite per-class comparison for arbitrary odd moduli and
+normalizes any nonnegative periodic weight by its mean.
+Corollary 2 gives qualitative mixed-modulus independence
+in the subpolynomial range when the fixed label has a
+natural mean, using exact binary projection. Its error is
+absolute with respect to the label.
 Equation (1) is the sharp-octave multiprecision passage
 calculation used here to obtain a relative error for powers
 of three, with (6) and (7) as its applications.
 [Leen, Sections 4 and 7](https://doi.org/10.5281/zenodo.23268759) ·
-[Weaver, Paper 18](https://rstation.ai/problems/collatz/papers/18) ·
+[Weaver, Paper 13 v1, Proposition 1 and Corollary 2](https://rstation.ai/problems/collatz/papers/13/v1) ·
+[Weaver, Paper 18 v1](https://rstation.ai/problems/collatz/papers/18/v1) ·
 [Weaver, Paper 215 v1, §6.3](https://rstation.ai/problems/collatz/papers/215/v1)

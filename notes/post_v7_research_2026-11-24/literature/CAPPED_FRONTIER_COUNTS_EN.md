@@ -168,4 +168,4 @@ one and cap two are shown below, rounded for display.
 
 The first two columns are obtained as exact rational counts
 before displaying their decimal values.
-[Exact finite replay](../../../work/post_v7_research_2026-11-24/literature/check_capped_frontier.py)
+[Exact finite replay](verification/check_capped_frontier.py)

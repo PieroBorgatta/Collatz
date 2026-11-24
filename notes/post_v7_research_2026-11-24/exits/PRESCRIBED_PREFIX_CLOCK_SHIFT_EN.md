@@ -121,4 +121,4 @@ decompositions and their exact affine progression lifts.
 The Gaussian limit is the paper deduction from the
 specified external law, separate from this arithmetic
 replay.
-[Exact prefix replay](../../../work/post_v7_research_2026-11-24/exits/check_stable_class_transport.py)
+[Exact prefix replay](verification/check_stable_class_transport.py)

@@ -111,3 +111,82 @@ The odd tail follows by integration from \(2,999,999\) with spacing two. The con
 [Exact bounded-source guard replay](verification/check_kink_ball_guard.cpp)
 
 For \(z<4/3\) the exponent-four first step falls below \(1/4\), and Doob's inequality gives \(q(z)\ge 3/64\). With the finite shape margin, the positive groups contribute at least \(3^{-207}\epsilon/768\). For \(\epsilon<\ln(101/100)\) every paired forward gain is at least \(1/3\), so the deletion mass is at most \(24\epsilon(19/20)^{m_\epsilon}\) by the geometric half moment. At \(0<\epsilon<1/(8\cdot3^{5000})\) no odd depth \(j\le5000\) can meet the paired gain condition. Indeed \(3^j/2^{D+1}\) or \(3^j/2^{D-1}\) would have logarithm of magnitude at most \(2\epsilon\). Each is a ratio of distinct positive integers whose maximum is at most \(2\cdot3^{5000}\) when the ratio is within a factor two of one. Its log magnitude is at least \(1/(2\cdot3^{5000})\), a contradiction. Finally \(24(19/20)^{5000}<3^{-207}/1536\) by exact integer powers. Thus throughout that explicit interval the symmetric second difference is at least \(3^{-207}\epsilon/1536\). Sending \(\epsilon\) down to zero gives the larger lower bound \(3^{-207}/768\) for the liminf in (1).
+
+The local composition rule used in (2) is checked separately in Lean 4.29.1. It verifies the addition of valid value quadruples, propagation through the maximum with a fixed node weight, the split-child increment, and the finite inequality \(1-\mu>1/9\). The five reported declarations use only the displayed standard axioms propext, Classical.choice and Quot.sound. Source SHA-256 is 316e551867c960d33c36bbc150e3dd7bae2a425628a1b95cea5dfc0caf6fb770 and successful axiom report SHA-256 is e1d1ed5f14f15cc1081b95b35a74bcddd6301490b9c5f7322d94bcd78c11cf5e. The rooted-tree interpretation, positive ternary embedding, and actual limiting transfer use the paper proof.
+[Lean mixed increment declarations](verification/BandMixedIncrement.lean)
+
+## Strict subadditivity at the octave split
+
+The split \(K(4)<2K(2)\) is strict. Use the same finite-shape embedding at the nonperiodic reference root 5 and multiplier ceiling 4. The only possible physical unit sources then lie among the odd units at most 20. The sources \(7,11,17,13\) follow that order to 5, with successive exponents \(1,1,2,3\). The source 19 first goes \(19\to29\to11\), giving inverse multiplier \(2^{10}/3^5>4\) into 5. The source 1 is fixed. Thus the entire slope-limited shape is the one inverse chain \(5,13,17,11,7\). Its multipliers from 5 are respectively \(1,8/3,32/9,64/27,128/81\).
+
+Choose the scaled root height \(z\) in a fixed subinterval of \((1,9/8)\) and restrict its ternary coordinate to the positive embedding set. The chain lies wholly in the union \([1,4)\). The first subband \([1,2)\) contains 5 and 7, and has optimum 1. The other subband \([2,4)\) contains 13, 17 and 11, and has optimum \(27/64\). The whole chain has optimum 1. The two separate optima therefore count a positive excess on this group. The full union sink probability is positive there. At all other roots the whole optimum is at most the sum of the two local optima, by restriction to the two disjoint candidate sets. Integrating the groups proves the strict inequality. Continuity gives strictness for pairs of log widths in a neighborhood of this split.
+
+## Where negative curvature can occur
+
+There is an explicit difference-of-convex decomposition on the open half-line. For the forward log walk \(S_j=\sum_{i=1}^j(\ln3-A_i\ln2)\), let
+\[
+ \mathfrak n=\tfrac13\sum_{j\ge1}\mathcal L(|S_j|),\qquad
+ H(t)=\int_{(0,\infty)}(t-u)_+\,d\mathfrak n(u).
+\]
+This is a locally finite measure, since \(\Pr(|S_j|\le T)\le e^{T/2}\rho_{\rm g}^j\). Thus \(H\) is finite and convex on every compact width interval.
+
+For any \(t>\epsilon>0\), repeat the two-slice argument with the upper slice at log height \(t\). At a fixed forward odd depth \(j\), the length of initial log heights whose two endpoints lie in opposite slices is exactly \((\epsilon-|t-|S_j||)_+\). This follows by intersecting two intervals of length \(\epsilon\), with the start in the lower slice for positive log displacement and in the upper slice for negative displacement. Use a finite shortcut cutoff and the marked spatial limit, with normalized odd-unit factor \(1/3\). The relative late-height limit removes the finite cutoff after the upper union bound. The normalized cost of removing earlier comparable endpoints is therefore at most
+\[
+ \int(\epsilon-|t-u|)_+\,d\mathfrak n(u)
+ =H(t+\epsilon)-2H(t)+H(t-\epsilon).
+\]
+The mixed-increment inequality implies that \(F+H\) is midpoint convex and continuous, hence convex. The distributional curvature of \(F\) is a locally finite signed measure with negative part dominated by \(\mathfrak n\). Any negative jump occurs at a comparable separation \(|j\ln3-D\ln2|\), \(D\ge j\ge1\).
+
+The one-sided derivatives of \(F\) exist at every positive width by this decomposition. In particular (1) gives the genuine upward slope jump
+\[
+ F'_+(\ln2)-F'_-(\ln2)\ \ge\ 3^{-207}/768.
+\]
+There is no atom of the comparable-separation measure at \(\ln2\).
+
+In fact every slope jump is confined to the additive logarithmic spectrum
+\[
+ \mathcal S=\{|m\ln3-d_2\ln2|>0:m,d_2\in\mathbb Z\}.
+\]
+Fix \(t\notin\mathcal S\) and a depth bound \(L\). In the common union-sink model, temporarily remove endpoint-slice candidates whose inverse distance from their own sink exceeds \(L\) odd steps. Their source paths have a positive-time visit to the union at an odd depth greater than \(L\). The normalized raw cost is \(O_t(\epsilon\rho_{\rm g}^L)\), by applying the same marked fair-bit estimate on the two endpoint slices and bounding a gain of at least \(e^{-(t+1)}\) at such a visit. The argument uses a finite shortcut cutoff first and then the relative late-height estimate. The mixed increment changes in absolute value by at most twice the deletion cost, since the same two endpoint sets are deleted in the union and the two subbands.
+
+A remaining endpoint from either slice has inverse depth at most \(L\), and both its height and the common sink height lie in \([1,e^{t+\epsilon})\). The possible exponents are therefore bounded in terms of \(L,t\). There are finitely many ratios of the two homogeneous multipliers of such endpoints, and none has logarithmic absolute value \(t\). For sufficiently small \(\epsilon\), no surviving group contains candidates in both endpoint slices. Its mixed increment is then zero regardless of the middle candidates. Let first \(\epsilon\) tend to zero and then \(L\) tend to infinity. The slope jump is zero at every \(t\notin\mathcal S\). The right-only charge formula gives the stronger conclusion that the curvature is purely atomic.
+
+## A formula for each slope jump
+
+For a unit ternary root \(r\), let \(\Delta_{a,b}(r)\) denote the same local mixed increment of the optimum, with candidate middle multipliers \(a<a_w<b\) and the two endpoint sets \(a_w=a\) and \(a_w=b\). A gain is \(1/a_w\). The future avoidance function \(q_R(z)\) can be evaluated also at \(z=R\), by checking just the positive times. For every \(t>0\), the slope jump has the expression
+\[
+ F'_+(t)-F'_-(t)
+ =\tfrac12\int_{\mathbb Z_3^\times}
+       \sum_a q_{e^t}(1/a)\Delta_{a,e^t a}(r)\,d\lambda_3(r),             \tag{3}
+\]
+where the sum is over possible inverse multipliers \(a\in[e^{-t},1]\) for which \(e^t a\) is also an inverse multiplier. Missing endpoint sets give a zero term. The sum is absolutely integrable. Each mixed increment is bounded by the total weight of its lower endpoint set, and those sets are disjoint as \(a\) varies. The expected total weight of inverse words with multiplier in \([e^{-t},1]\) is at most \(\sum_{j\ge0}\Pr(G_j\ge1)\), by the same Haar change of variables as for the band model.
+
+To verify (3), first limit the two endpoint sets to inverse depth at most \(L\) while leaving the middle unchanged. Their finitely many multiplier pairs can occupy both thin slices as \(\epsilon\downarrow0\) only if their ratio equals \(e^t\). For a tied pair \(a,b=e^t a\) the relevant root heights are \(z=e^u/a\), \(0\le u<\epsilon\). The middle and endpoint membership then agree with the displayed multiplier tests once \(\epsilon\) is sufficiently small at any fixed root with a finite candidate shape. Such a shape holds almost everywhere, since the expected candidate count in any fixed multiplier interval bounded above and away from zero is finite by the geometric moment. The same conclusion follows by using a larger fixed background interval before taking the limit.
+
+At this root height the future test has no ambiguous finite positive-time boundary. A future forward multiplier \(G_j\), \(j\ge1\), is never equal to \(a\) or \(b\), since each is an inverse multiplier of the form \(2^D/3^m\) and \(3^{j+m}\ne2^{D+D_j}\). Thus \(q_{e^{t+\epsilon}}(e^u/a)\) tends to \(q_{e^t}(1/a)\) uniformly for \(0\le u<\epsilon\) by finite-clock approximation and the uniform fair late bound. Integrating \(du\) gives the right side of (3) for the depth-limited endpoint sets. The error divided by \(\epsilon\) tends to zero as \(L\to\infty\), by the preceding late-endpoint estimate. Absolute integrability of the exact sum also allows this limit on the right.
+
+For every positive integer \(k\), paired multipliers at width \(t=k\ln2\) have equal odd depth, so they are incomparable. Their mixed increments are nonnegative. Thus no dyadic log width has a downward slope jump, while the explicit witness at \(k=1\) gives a strict upward jump.
+
+## A smaller explicit ternary ball from the first gain crossing
+
+For a Haar-uniform ternary root, the chance of any integral nonempty inverse word of gain at least \(x>1\) is at most \(x^{-2}\). Retain only the first gain-crossing prefixes of valuation words. An integral continuation requires its prefix to be integral, and a prefix of odd depth \(n\) has Haar legality probability \(3^{-n}\). Under the independent geometric exponent law its probability is \(2^{-D}\), so summing Haar masses over the first-crossing prefixes is \(\mathbb E[G_\tau^{-1};\tau<\infty]\). This is at most \(x^{-1}\Pr(\tau<\infty)\le x^{-2}\) by Doob's inequality for the mean-one multiplier. For \(x\le1\), \(x^{-2}\) is already a trivial upper bound, including the empty word.
+
+Apply this after each integral prefix of depth \(b\) inside the ball \(r\equiv53\bmod3^b\). The chance any deeper word has total inverse multiplier at most 2 is at most \(\sum_{U^b(v)=53}(2/a_w)^2\). At \(b=43\), replay all positive odd \(v\le100000\) until 1 or 53. The exact partial sum uses the actual multipliers \(a_w=2^D/3^{43}\) for 560 first-arrival prefixes. The missing sum is at most \(5618/99999\) since \(a_w\ge v/53\), using the reciprocal-square integral over the odd tail. The combined sum is strictly below \(7/8\). This gives \(\lambda_3(E)>3^{-43}/8\) for the same finite witness. Normal and optimized output matched. The source SHA-256 is 25cca42133e5df3c182ce23923f159eee54ddf741e3d2f11187ade787eb0671c and output SHA-256 is 28655ddca5058485e439d7fd63e3d51768492dd1f8d540354e2ec083b026bd89.
+[Exact depth-43 crossing guard](verification/check_kink_crossing_guard.py)
+
+The resulting lower bound for the octave slope jump is \(3^{-43}/3072\). The same comparison of distinct powers of two and three rules out comparable endpoints of odd depth at most 1300 for \(\epsilon<1/(8\cdot3^{1300})\). The deletion mass is then below \(3^{-43}\epsilon/6144\), using \(24(19/20)^{1300}<3^{-43}/6144\), also checked exactly. Thus the symmetric second difference is at least \(3^{-43}\epsilon/6144\) throughout that interval.
+
+## Two further dyadic corners
+
+Formula (3) and the same finite-shape embedding give strict upward jumps at \(t=\ln4\) and \(t=\ln16\). All summands at these dyadic widths are nonnegative, so one positive finite reference shape suffices in each case. The additional exact replay checks the complete legal candidate set between the two endpoint multipliers, using the finite physical bound \(v\le b u_0\).
+
+| Width \(R=e^t\) | Reference root | Lower multiplier \(a\) | Middle count | Local mixed increment |
+|---:|---:|---:|---:|---:|
+| 4 | 1399 | \(8/9\) | 9 | \(113012407/1073741824\) |
+| 16 | 283 | \(524288/531441\) | 468 | \(885735/536870912\) |
+
+The upper endpoint multiplier is \(Ra\). Both reference roots reach 1. Enlarge the finite multiplier ceiling slightly above \(Ra\), embed its entire exact integer shape on a positive ternary set, then let the slice width shrink. The finite exact middle and endpoint sets in the table are unchanged at the tie. The forward avoidance probability is positive at the tied height \(1/a\). The new source SHA-256 is defeeef7b662032fe678d085faff62773d233f5704901fc43af339271f38ca3b and the matching normal and optimized output SHA-256 is 0a071533bbbf58ef9faf1b3daa451e60feb80c74fc8e79d96ab619ce11375c61.
+[Additional exact dyadic witnesses](verification/check_more_dyadic_kinks.py)
+
+The inverse-gain crossing estimate and the conditional Haar transformation after a fixed integer inverse prefix already appear for the reference ball around 1 in Weaver's inverse-gain argument. The use here is the exact nonperiodic integer shape at a specified multiplier interval and the positive mixed-optimum increment at its tied endpoints.
+[Weaver, Paper 177 v1, Inverse gains and the existence of an anchor](https://rstation.ai/problems/collatz/papers/177)

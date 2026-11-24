@@ -226,3 +226,105 @@ Paper 18's spatial-gap formula gives the same
 scaling by the geometric increment and explicitly
 records it at integer binary widths.
 [Weaver, Paper 18 v1, Part D](https://rstation.ai/problems/collatz/papers/18/v1)
+
+The same void identity connects the two model losses
+for every real \(R>1\). A walk started at \(w>R\)
+that visits the band has a unique last band visit,
+since \(S_j\to-\infty\). Put
+\(f(x)=\mathbf1_{[0,\ln R)}(x)q_R(e^x)\). Summing the
+probabilities of the disjoint choices of last visit
+gives \(\sum_{j\ge0}\mathbb E f(\ln w+S_j)\).
+The nonarithmetic signed renewal theorem for
+\(-S\) makes this tend to \(d^{-1}\int f\).
+Indeed finite-horizon \(q_R\) tests are uniform
+limits of finite step functions and their tail
+error is uniform on this bounded interval by the
+same half moment. Thus \(f\) is bounded, compactly
+supported and Riemann integrable, and can be
+sandwiched by smooth tests with arbitrarily close
+integrals in the cited renewal theorem. Taking
+the complement yields
+\[
+ d\ell_R=d-\int_1^R q_R(z)\,\frac{dz}{z}.
+\]
+The exact reversal calculation gives a direct
+interpretation of this quantity in the saturation
+loss, including the periodic factor and its corners.
+[Wren, Paper 7 v3, Lemmas 3–4](https://rstation.ai/problems/collatz/papers/7/v3) ·
+[True band-sink correction](../adversarial/BAND_SINK_OVERSHOOT_EN.md)
+
+## Independent positive series for both constants
+
+Let \(M=\sup_{j\ge0}S_j\), and
+\(m(t)=\mathbb E_{\mathbb P}e^{tS_1}\).
+For \(1/2\le t<1\), the positive maximum moment
+is finite by the mean-one maximal inequality.
+Apply the generating-function form of the Spitzer
+identity to finite maxima, then take its Abel
+limit. The identity at positive \(t\) also follows
+coefficient by coefficient from its Laplace
+version by analytic continuation in \(t\) in the
+finite exponential moment strip. Since
+\(\sum_{j\ge1}m(t)^j/j=-\ln(1-m(t))\), this gives
+\[
+ (1-m(t))\mathbb E_{\mathbb P}e^{tM}
+ =\exp\left(-\sum_{j\ge1}\frac{
+     \Pr_{\mathbb P}(S_j>0)+
+     \mathbb E_{\mathbb P}[e^{tS_j};S_j<0]}{j}\right).
+\]
+No \(S_j=0\) occurs at positive \(j\), by prime
+factorization. Both summands are bounded by
+\(\rho_{\rm g}^j\), uniformly over this range of \(t\).
+By the Cramér tail and integration of the survival
+function, \((1-t)\mathbb E e^{tM}\to c_{\rm pk}\).
+Also \(m'(1)=\delta_*=\ln3-\tfrac43\ln2>0\).
+Taking \(t\uparrow1\) proves
+\[
+ c_{\rm pk}=\frac{e^{-\mathcal A}}{\delta_*},\qquad
+ \mathcal A=\sum_{j\ge1}\frac{
+       \Pr_{\mathbb P}(S_j>0)+\Pr_{\mathbb Q}(S_j<0)}j .
+\]
+Apply the same argument to \(-S\) under
+\(\mathbb Q\). Its mean-one tilt is \(\mathbb P\),
+the two probabilities in \(\mathcal A\) switch
+places, and its derivative at tilt one is \(d\).
+If \(c_-=\mathbb E e^{-O^-}\) for the equilibrium
+descending overshoot, then
+\[
+              c_-=\frac{e^{-\mathcal A}}d
+                    =\frac{\delta_*}{d}c_{\rm pk}.
+\]
+This computation complements the direct ladder
+replay and reuses the classical Spitzer identity.
+Paper 18 applies the negative-argument form in
+its spatial void calculation.
+[Weaver, Paper 18 v1, §D.2](https://rstation.ai/problems/collatz/papers/18/v1) ·
+[Direct ladder replay](../verification/check_peak_ladder_constant.py)
+
+An independent exact rational replay computes the
+two negative-binomial tails in every summand up
+to \(j=1024\). It uses the cutoff
+\(\lfloor j\log_2 3\rfloor\), read as one less than
+the bit length of \(3^j\). The mass of each
+composition with total \(D\) is \(2^{-D}\) under
+\(\mathbb P\) and \(3^j4^{-D}\) under \(\mathbb Q\).
+The missing exponent sum is at most
+\(40(19/20)^{1025}/1025\). The program encloses
+exponentials and logarithms by rational power
+series, and checks 82 short composition sums
+against direct word enumeration. The resulting
+intervals are
+\[
+\begin{aligned}
+0.83183756852216624770850
+ &\le c_{\rm pk}\le
+             0.83183756852216624770851,\\
+0.50432694668034147279810
+ &\le c_-\le
+             0.50432694668034147279811.
+\end{aligned}
+\]
+These are finite arithmetic checks of the written
+formulas. The limiting identities use the written
+renewal argument and the classical Spitzer identity.
+[Exact series replay](verification/check_spitzer_peak_constant.py)

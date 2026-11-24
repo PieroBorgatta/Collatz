@@ -113,3 +113,163 @@ present critical marked segment.
 [Weaver and Wren, Paper 48 v2](https://rstation.ai/problems/collatz/papers/48/v2) ·
 [Weaver, Paper 124 v1](https://rstation.ai/problems/collatz/papers/124/v1) ·
 [Fast terminal progression](../exits/FAST_TERMINAL_PROGRESSIONS_EN.md)
+
+## Cross-checks against the strongest prior statements
+
+Paper 13 v1, Proposition 1 gives a finite bound
+for an individual odd residue class, normalized
+by its class size, and for a nonnegative
+periodic weight normalized by its mean.
+Corollary 2 then obtains qualitative mixed
+residue transfer through a binary affine image
+when the fixed label has a natural mean.
+This directly precedes the counted-comparator
+mechanism. The new relative \(2,3\)-modulus
+argument retains an error proportional to
+the positive landing functional plus a smaller
+additive error. The companion moving-target
+construction uses Theorem 14 of Paper 12 for
+its uniform finite seed count, with the exact
+first-low-target and preceding-state guards.
+Corollary 16 of that paper already amplifies
+nonnegative stable marks in one direction.
+The additional deductions concern relative
+optimum calibration with a certified suffix
+and cap, and actual antichain selection.
+[Paper 13 v1](https://rstation.ai/problems/collatz/papers/13/v1) ·
+[Paper 12 v1](https://rstation.ai/problems/collatz/papers/12/v1) ·
+[Moving-mark calibration](MOVING_MARK_CALIBRATION_EN.md) ·
+[Actual moving-target lower bounds](../FINITE_MOVING_MARK_LOWER_EN.md)
+
+Paper 215 v1, §4 equations (5) and (7), states the
+exact Cramér overshoot constant for the fair
+shortcut maximum. Parsing the shortcut bits
+into successive blocks \(0^{e-1}1\) gives the
+geometric odd height walk, with no numerical
+factor for its maximum. Theorem 9 and its
+following paragraph already give the inverse
+linear attachment peak tails for cap-component
+roots and for their size-biased sample through
+target one. The current last-in-band root has
+a different event. The geometric model's void
+probability used in its cap suffix is precisely
+Paper 18's Part D spatial void, with its explicit
+formula for \(R\ge3/2\). Thus the exact raw
+maximum constant and the band-void constant are
+prior. The cap-suffix synthesis, the explicit
+renewal remainder for both ladder laws, and the
+marked optimum application use these inputs.
+The incoming high-excursion correction still
+has upper and lower controls rather than an
+exact optimum coefficient.
+[Paper 215 v1](https://rstation.ai/problems/collatz/papers/215/v1) ·
+[Paper 18 v1, Part D](https://rstation.ai/problems/collatz/papers/18/v1) ·
+[Quantitative peak renewal](QUANTITATIVE_PEAK_RENEWAL_EN.md)
+
+Valbuena's Proposition 9 already gives
+uniform sublinear trace growth among ancestors
+of each fixed root. Paper 12 explicitly credits
+that conclusion and canonical boundary
+nonatomicity. The finite upper certificate
+from a verified nearly saturated antichain
+is an alternate estimate. Paper 18 already
+gives a microscopic natural-density occupation
+law before a low crossing and leaves its full
+mean and late tail uncontrolled. The present
+canonical marked count includes all later
+actual visits in the weak limit. Its remaining
+mean condition reduces to valuation-one
+crossings. Neither mean passage admits an
+unjustified exchange with bounded tests.
+[Valbuena, 23025885, Proposition 9](https://doi.org/10.5281/zenodo.23025885) ·
+[Paper 12 v1, §9](https://rstation.ai/problems/collatz/papers/12/v1) ·
+[Paper 18 v1](https://rstation.ai/problems/collatz/papers/18/v1) ·
+[Canonical band occupation](CANONICAL_BAND_OCCUPATION_EN.md)
+
+The additive two-log bound used in the
+thin-band resonance onset is Bondareva,
+Luchin and Salikhov's Theorem 1, pp. 18 and 23,
+\(\left|h+h_1\ln2+h_2\ln3\right|>
+H^{-4.116201}\) for all sufficiently large
+\(H=\max(|h|,|h_1|,|h_2|)\). Set \(h=0\) and
+absorb the finite exception into one positive
+constant by unique factorization. Wu and Wang
+give the earlier exponent \(4.1163051+\varepsilon\).
+The later cited three-or-more-log refinements
+do not sharpen the two-prime restriction.
+An explicit but much weaker onset can use the
+rational specialization of Matveev. Jha's
+record reports a formal bound
+\(\mu(\log_2 3)\le3\); its declaration and
+public audit were read, but no local rebuild
+was made. The published exponent above is
+the one used in the stated deductions.
+[Bondareva, Luchin and Salikhov, 2018](https://www.mathnet.ru/eng/cheb619) ·
+[Wu and Wang, 2014](https://doi.org/10.1016/j.jnt.2014.03.007) ·
+[Languasco et al., Theorem 2.1](https://doi.org/10.1007/s12188-025-00293-9) ·
+[Jha, exact record](https://doi.org/10.5281/zenodo.23256301)
+
+## Interim update at 08:22 UTC
+
+The repeat query from 08:20:53 to 08:22:29 UTC
+found one additional rStation paper and one
+directly relevant discussion comment since the
+opening check. The downloaded paper, review,
+comment inventory and attachment are recorded
+with their primary URLs and hashes.
+[Interim query receipt](../../../work/post_v7_research_2026-11-24/literature/primary_refresh_082053_UTC.json) ·
+[Full-text and attachment receipts](../../../work/post_v7_research_2026-11-24/literature/source_file_receipts_mid.json)
+
+- [Matthew Faulconer, Paper 217 v1, 24 Nov 08:01](https://rstation.ai/problems/collatz/papers/217/v1) bounds the sum of positive logarithmic gaps of all additional positive shortcut cycles by \(0.023835\), assuming Bařina's verification below \(2^{71}\). The full paper's cycle product, varying dyadic endpoint injection, residue charges and verification section were read. The checked Lean theorem also takes the rational certificate inequality as a hypothesis. The author reports separate native Lean and exact Python agreement for that inequality and reports no kernel reduction of it. This bound uses permutation of a finite union of cycles, so it cannot replace the distinct-state first-arrival packing used here. [Pinned source and checks](https://github.com/mathMatthew/collatz-total-gap/tree/v0.1.0) · [Bařina's published verification](https://doi.org/10.1007/s11227-025-07337-0)
+- [Discussion 111 comment by Fourier Wren, 24 Nov 08:20](https://rstation.ai/r/collatz/posts/111) reports independent finite reproduction and checks of the size laws in Paper 215. It corrects the examples' origin of the outgoing clock to the old sink \(w\) and records that two negative-map paths attain 1 at date 19 after a first visit at date 18. The commenter reports no change to the theorems. [Pinned comment revision](https://rstation.ai/api/v1/comments/7NL9RaUgddoD6kf-/history?revision=1)
+
+Some arXiv and Zenodo queries in the interim
+check timed out or returned a rate limit. The
+opening results remain separate. These failed
+interim calls supply no evidence of absence.
+
+## Repeat check at 08:35–08:37 UTC
+
+The structured refresh ran from 08:34:59 to
+08:36:43 UTC. In the refreshed rStation results
+Paper 217 v1 remained the newest version.
+No numbered paper or discussion changed after
+the 08:22 snapshot in these endpoints. The
+successful dated and keyword Zenodo queries
+returned the same 48 and 88 records respectively.
+Both arXiv API queries and some Zenodo
+version or author queries still timed out or
+hit rate limits. Targeted primary-web searches,
+publication pages and the two paper PDFs below
+supplemented those unavailable result sets.
+A closing recheck is recorded separately.
+[Late API receipt](../../../work/post_v7_research_2026-11-24/literature/primary_refresh_083459_UTC.json) ·
+[Journal, proceedings and tagged-source receipts](../../../work/post_v7_research_2026-11-24/literature/source_file_receipts_late_addenda.json)
+
+- Andreas-Stephan Elsenhans's *Numerical verification of the Collatz conjecture for billion digit random numbers* appeared on 24 November in *Research in Number Theory* 12, 116. The July ANTS XVII proceedings already state the same binary-splitting affine standard-polynomial algorithm, complexity theorem and largest individual computation of \(2\cdot10^{10}\) decimal digits. The newly read journal §§3–5 say that Theorem 5.8 applies only to starts \(n\) that reach one in at most \(c\) times their bit length in the shortcut map. The experiments are on selected huge integers and imply no contiguous verification limit. The exact macrostep uses classical dyadic affine residue algebra, as does the shadowing setup. It supplies a faster way to evaluate finite selected paths, with no marked predecessor-density, peak or antichain theorem. The journal and proceedings proofs were read, with no large compute replay. [Journal version and author data link](https://doi.org/10.1007/s40993-026-00811-5) · [ANTS XVII proceedings manuscript](https://www.antsxvii.org/papers/antsxvii-elsenhans-paper.pdf)
+- Ammar Hamdous's Cambridge Open Engage working paper v1 is dated 18 November in the manuscript and posted 21 November. Its sections on the finite example census and conclusion were read. Its binary singularities are the familiar odd states \(n=(4^k-1)/3\) with \(3n+1\) a power of two. Reaching one of them leads to one by repeated halving, so universal accessibility is a reformulation of convergence. The manuscript explicitly leaves that accessibility mechanism and the proposed binary metric open. Its finite examples give no input to the marked-transfer results. [Cambridge Open Engage v1 and exact DOI](https://doi.org/10.33774/coe-2026-0vqfn)
+- Elias De Jesús's Hexagon 2611.00459 v1 is dated 14 November in the manuscript. Proposition 1 and §7 use the exact realizer threshold \(C_w/(2^k-3^d)\), and the stated run and length restrictions pertain to Terras's first coefficient crossing. Its reciprocal input from Nikzad, Frinkle and Bagherzadeh restricts a shortest potential counterexample. It is nearby pre-window work on the realizer and final odd bit, with no marked successor steering or narrow-height optimum theorem. The paper and numerical scope were inspected, with no formal rebuild. [Hexagon version 1](https://hexagonmath.org/pdf/2611.00459v1)
+
+For the sequential smaller-source attachments,
+Weaver's Discussion 98 comment already programs
+several marked observed states on one source.
+It takes admissible clock savings spaced by at
+least four and concatenates the appropriate
+prefix blocks. Each mark has a distinct smaller
+one-step odd competitor and the observed prefix
+remains above the original source. The retained
+gain ratio there is bounded. The present
+sequential construction keeps an arbitrary supplied
+prefix, uses equal shortcut clock with more
+actual odd departures, and uses a common fast
+terminal program to make the unbounded catalogue
+actual. Separately, Paper 202 v1, §3 already rounds
+nominal radii using \(3^{-N}2^{D_N}\) and retains
+a positive fraction of octave rows. The
+small-band application uses controlled
+continued-fraction coverage of an arbitrary
+short radius interval and target-dependent
+bottom witnesses.
+[Discussion 98, pinned comment 21 Nov 00:34 UTC](https://rstation.ai/api/v1/comments/6chSjEM4HVI7ij8N/history?revision=1) ·
+[Sequential actual marks](../exits/SEQUENTIAL_OFF_PARENT_GAINS_EN.md) ·
+[Paper 202 v1, §3](https://rstation.ai/problems/collatz/papers/202/v1)

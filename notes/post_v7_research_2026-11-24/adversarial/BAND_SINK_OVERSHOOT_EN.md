@@ -125,3 +125,12 @@ For another description, set \(A=\inf\{-S_j:S_j<0,\ j\ge1\}\) and \(B=\inf\{S_j:
  t-(t-A)_+-(t-B)_++(t-A-B)_+.
 \]
 Consequently the distributional second derivative of \(J\) on \((0,\infty)\) is the signed measure \(-\mathcal L(A)-\mathcal L(B)+\mathcal L(A+B)\), with masses at infinity omitted. The union argument shows that this signed measure is nonpositive. It is purely atomic, since the finite distances come from finite valuation words.
+
+## Relationship to the microscopic void benchmark
+
+Weaver's microscopic occupation theorem gives the same normalized deficit as the model void probability \(\pi_0(\log_2R)\). His equation (C.4), stated there for the unit log-base-two band, is the last-visit formula. The same finite last-visit sum works for any fixed width. For \(R\ge3/2\), his equation (D.1) gives the same explicit expression as (4) after changing log units. Indeed with \(W=A\ln2-\ln3\), independent of \(M_1,M_2\), geometric summation gives
+\[
+ \mathbb E(W-M_1-M_2-\ln R)_+=D(R).
+\]
+The function \(g\) and its Fourier coefficients in (3)–(4) also appear, after unit conversion, in his equations (D.7)–(D.8). The finite-word reversal above obtains the correction directly from the model sink density. The application to the optimal saturation bound, the exact derivative jump, and the concavity argument concern that sink profile.
+[Weaver, Paper 18 v1, Parts C–D](https://rstation.ai/problems/collatz/papers/18)
