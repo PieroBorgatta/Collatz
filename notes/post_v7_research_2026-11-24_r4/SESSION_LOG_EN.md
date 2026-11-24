@@ -49,6 +49,16 @@ modular proofs, arithmetic counterexamples, and forward/inverse counts.
 | 13:30 | Replayed the 59,049 exact sparse-odd upper rows. |
 | 13:34 | Generated a compact level-20 vector with 1,162,261,467 rows. Counted the fixed target-5 arm clocks through cap 2^30. |
 | 13:38 | Two independent exact row scans agreed at exponent 0.914. Adopted the smaller low entry cutoff 0.173 for the strongest local comparison. |
+| 13:44 | Saved local checkpoint 10f8ee3 with the level-20 generator, cross-cap identity and quantitative label reductions. |
+| 13:57 | Regenerated the level-20 vector in 68 passes and compared all bytes against the retained certificate. |
+| 13:59 | The integrated research-block Lean run completed from fresh object files. |
+| 14:02 | Split the high-merger target into its label clocks, cap and tail. |
+| 14:04 | Rechecked the logarithmically amplified gated construction and replayed its first four depths by exact shortcut trajectories. |
+| 14:06 | Ran the independent word enumeration against 32 exact ternary registry rows. |
+| 14:08 | Replayed the simpler CRT parameters in the second inverse run. The largest replayed meeting has bit length 15,146. |
+| 14:10 | Checked both affine converter words and eight finite modular lifts for the iterated logarithmic gain. Extended the gated numerical test to shell \(2^{29}\). |
+| 14:13 | Reached shell \(2^{31}\) in the gated maximum scan. The attaining witness has an exact gate interval ending at equality at a half-integer cap. |
+| 14:15 | Matched the physical inverse-prefix barrier with Shaik's finite-word estimate and kept the modular mixed-word question separate. |
 
 The live research block is in progress. The reserved final verification
 block starts at 14:21:11 CET.

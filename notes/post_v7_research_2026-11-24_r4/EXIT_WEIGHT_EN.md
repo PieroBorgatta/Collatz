@@ -156,8 +156,8 @@ Its height is in \((m,128m/3)\), and the expanded shortcut
 path from \(y_i\) to \(m\) stays below \(64m\le X/2\) for
 \(p\ge64\).
 The inverse words ending in \(f_i\) are prefix-free from
-\(m\): at the first position where a shorter word uses
-\(f_i\), a longer word uses a letter in \(\{1,2\}\).
+\(m\), since a longer word uses a letter in \(\{1,2\}\)
+where a shorter word first uses \(f_i\).
 Thus the odd \(y_i\) are distinct. Pad each by doublings
 to the shell \((X/2,X]\). The seeds are distinct because
 their odd parts differ. Their first label below \(Y\)
@@ -254,6 +254,28 @@ clock and richness tests counts the remaining pairs exactly.
 This uses both directions of the ancestor test and locates
 the low visit on each branch strictly before the meeting.
 [Checked preservation of the split under capped extensions](verification/R4Pairs.lean)
+
+Above a moving cutoff the suffixes already supply the richness
+test. Take \(Y=X^{0.173}\) and two incomparable shell labels with
+meeting \(m\ge X^{0.32}\) in a capped tree. The even child of \(m\)
+is \(2m\equiv1\pmod3\), whose only inverse child is \(4m\). A label
+below \(m\) on that side reaches \(m\) through \(4m\), so \(m\le X/4\).
+On each path from its label \(a\) through the first vertex at least
+\(m\), every odd step has image at most \((3m+1)/2<X/2\) for large
+\(X\). All these departures count as low. Since the odd map multiplies
+\(u+1\) by \(3/2\) and the even map decreases it, their number is at
+least \(\log_{3/2}((m+1)/(Y+1))>h/4\) for large \(X\). The last
+comparison uses \(3^{200}<2^{317}\).
+
+Thus if both label-to-meeting clocks are at most
+\(L-\lceil h\rceil\), one can dyadically pad each label into the
+upper band to get a rich pair in the same exit. Its first labels
+are the original labels, so this is injective on ordered label pairs
+and preserves their meeting. The strict gate is the same for the
+labels and the padded starts. In this range, the remaining filter
+for a short incomparable label pair is the shared future of its
+exit. The upper bound still needs the actual multiplicities of
+band starts per label.
 
 A sufficient weighted estimate would control the smaller
 incoming population at every meeting in one admissible exit.
@@ -440,16 +462,16 @@ coalescence-height modulus.
 
 ### An exact power bound at the earliest possible rebounds
 
-Take \(Y=X^{183/1000}\) and a fixed \(Z=cX\), \(c>0\).
+Take \(Y=X^{173/1000}\) and a fixed \(Z=cX\), \(c>0\).
 Call a label fast at clock \(b h\) if its first strict
 crossing of \(Z\) occurs by then. If it uses \(d\) steps
 with \(e\) even departures, the injective prefix and
 the affine product imply
 \[
- e\le d-\frac{d+(817/1000)h}{\log_2 3}+O_c(1).
+ e\le d-\frac{d+(827/1000)h}{\log_2 3}+O_c(1).
 \]
 The crossing length is at least
-\(((817/1000)/\log_2(3/2))h-O_c(1)\), by the same
+\(((827/1000)/\log_2(3/2))h-O_c(1)\), by the same
 identity even when every step is odd. In particular
 \(2^d>Y\) for large \(X\). Each such parity word specifies
 one source residue modulo \(2^d\), so it gives at most
@@ -457,42 +479,55 @@ one label in the shell. For an even budget \(E\) and
 \(0<z<1\), summing the relevant binomials costs at most
 \(z^{-E}(1+z)^d\) at that length.
 
-For \(b=57/40\), use \(3^{200}<2^{317}\) to bound
-\(e\le(21/2000)h+O_c(1)\). With \(z=1/128\) and
+For \(b=36/25\), use \(3^{200}<2^{317}\) to bound
+\(e\le h/100+O_c(1)\). With \(z=1/128\) and
 \((129/128)^{88}<2\), the number of fast labels is
-\(O_c(hX^{(57/40)/88+7(21/2000)})\).
+\(O_c(hX^{(36/25)/88+7/100})\).
 Multiplying their individual weights (1) and squaring
 bounds pairs with two such fast label rebounds by
-polylogarithms times \(X^{1.813386364\ldots}\).
+polylogarithms times \(X^{1.826727272\ldots}\).
 
-For \(b=873/625\), use \(3^{306}<2^{485}\) to bound
-\(e\le(11/200000)h+O_c(1)\). With \(z=2^{-15}\)
+The same exponent holds when only the sum of the two
+rebound clocks is at most \((72/25)h\). At prescribed
+lengths \(d_1,d_2\), the even budget for the two words
+together is at most \(h/50+O_c(1)\), since the even
+budget is affine in the length for each arm. The
+binomial convolution bounds the number of ordered
+word pairs with this total budget by
+\(z^{-h/50+O_c(1)}(1+z)^{d_1+d_2}\). Each word still
+has at most one label in the shell, and the number of
+length pairs is \(O(h^2)\). Multiplying by the two
+weights in (1) gives the stated exponent even if one
+clock exceeds \((36/25)h\).
+
+For \(b=14139/10000\), use \(3^{306}<2^{485}\) to bound
+\(e\le(6/100000)h+O_c(1)\). With \(z=2^{-15}\)
 and \(\log_2(1+z)<1/16384\), charge the weighted
 fast labels to any other start. Pairs with even one
 such fast rebound cost polylogarithms times
-\(X^{1.817910254\ldots}\).
-Both bounds beat \(X^{2\gamma_*}\) at level 19.
+\(X^{1.827986297\ldots}\).
+Both bounds beat \(X^{2\gamma_*}\) at level 20.
 They use clocks close to the earliest possible
-\(1.396670725\ldots h\) crossing, so they leave
+\(1.413765837\ldots h\) crossing, so they leave
 longer rebounds within the allowed \(L\) unresolved.
 
 The initial dip also admits a separate clock deletion.
 If \(u\in(X/2,X]\) reaches below \(Y\) at time \(d\),
 the multiplicative lower bound gives
-\(d\ge(817/1000)h-1\) and at most
-\((d-(817/1000)h+1)/\log_2 3\) odd departures.
-For \(d\le h\), each word has \(O(X^{0.183})\)
+\(d\ge(827/1000)h-1\) and at most
+\((d-(827/1000)h+1)/\log_2 3\) odd departures.
+For \(d\le h\), each word has \(O(X^{0.173})\)
 representatives. Use \(z=1/8\), \(\log_2(9/8)<17/100\),
 and \(\log_2 3>19/12\) to bound their total by
-\(O(hX^{0.700})\). For \(h<d\le(233/200)h\) there is
+\(O(hX^{0.671})\). For \(h<d\le(1181/1000)h\) there is
 at most one representative per word. With \(z=1/4\)
-and \(\log_2(5/4)<81/250\), the total is
+and \(\log_2(5/4)<161/500\), the total is
 \[
- O\!\left(hX^{(233/200)(81/250)+2(348/1000)(12/19)}\right)
- =O(hX^{0.817038948\ldots}).
+ O\!\left(hX^{(1181/1000)(161/500)+2(354/1000)(12/19)}\right)
+ =O(hX^{0.827439894\ldots}).
 \]
 Thus all pairs with either such early initial dip cost
-\(O(hX^{1.817038948\ldots})\). The cut leaves both
+\(O(hX^{1.827439894\ldots})\). The cut leaves both
 later dips and later rebounds.
 
 ## A weighted upper estimate using predecessor densities
@@ -532,9 +567,9 @@ ordered pair weight is bounded by
   8K_0^2 X^2 h_T(2m)h_T(O(m)).
 \]
 The series of these density products over two-child meetings
-converges. For any finite set of nonperiodic \(m\), the
-cross-branch sets of ordered start pairs are disjoint:
-determinism gives first meeting \(m\) to every cross pair.
+converges. For distinct nonperiodic \(m\), the cross-branch
+sets of ordered starts are disjoint because each pair has
+its specified first meeting.
 Counting with both starts at most \(Z\), dividing by \(Z^2\)
 and letting \(Z\) tend to infinity bounds their doubled
 density sum by one. At a periodic two-child vertex there
@@ -600,6 +635,32 @@ an unbounded component into an approximable finite set of
 fixed meetings. A power upper bound at growing meetings
 still requires a quantitative tail estimate.
 
+For a nonperiodic \(m>M(H+1)\), at least one incoming
+subtree has no predecessor at or below \(H\). Otherwise
+two such predecessors would first meet at \(m\).
+For starts in that subtree, the first odd passage
+at or below \(H\) is determined by the
+future of \(m\), including the default value when no
+passage occurs. Valbuena's fixed-threshold atom
+bound therefore gives \(h_T(u)\le\varepsilon(H)\)
+for that child \(u\). The uniform predecessor estimate
+and clock charge bound pairs at all such nonperiodic
+meetings by \(O(X^2 L\varepsilon(H))\).
+A power estimate through this route would need a
+power decay of the first-passage atoms and an upper
+bound for the growing \(M(H+1)\). The available atom
+bound decays as a logarithmic power.
+[External first-passage input](EXTERNAL_LIMIT_EN.md#optional-strengthening-using-first-passage-atom-bounds)
+
+Weaver obtains every fixed logarithmic power for these
+atoms, uniformly over the source octave. His fresh-source
+calculation gives a polynomial bound near the threshold.
+The transfer to arbitrary source height carries an
+additive logarithmic-power error, and the comparison
+of finite and limiting landing laws is in the opposite
+direction for transferring that polynomial upper bound.
+[Weaver, Paper 12 v1, equation (35) and Corollary 16](https://rstation.ai/problems/collatz/papers/12/v1)
+
 ## Relation to the maximum-excursion exponent
 
 For the high-meeting part alone, the relevant extremum
@@ -612,7 +673,7 @@ coalescing orbits have a unique first shared vertex.
 Bounded orbits have finite vertex sets, including
 any other cycles that might exist.
 
-If \(M(Y)\le Y^{r+o(1)}\) for a finite \(r>0\), take
+If \(M(Y)\le Y^{r+o(1)}\) for a finite \(r>1\), take
 \(Y=X^\tau\) with \(0<\tau<1/r\).
 After the no-deep-dip deletion, any remaining meeting
 \(m\ge\eta X\) would be the first meeting of two
@@ -636,11 +697,29 @@ information from the common tail while the main
 quantitative question concerns the scale before it.
 [Finite gated and ungated merger maxima](../../work/post_v7_research_2026-11-24_r4/MAX_SHELL_MERGERS_EN.md)
 
+The small-power cutoff forces several distinct odd runs.
+At the beginning of a block of \(s\) consecutive odd
+departures, \(2^s\mid u+1\). The endpoint of that block
+has shift \((3/2)^s(u+1)\le(u+1)^{\log_2 3}\).
+The intervening even steps only decrease height. A prefix
+with at most \(B\) odd blocks from a label below \(Y\)
+therefore stays below \((Y+1)^{(\log_2 3)^B}\). At
+\(Y=X^{0.173}\), each arm reaching a fixed fraction of \(X\)
+must have at least four odd blocks. This exact restriction
+leaves longer alternating words open.
+
 The maximal-length high CRT stems give
 \(M(Y)\gg Y^{\log_2 3}\) at every sufficiently
-large scale after rescaling \(X\). Both stem
-endpoints have order \(X^{\log_3 2}\) and meet
-at height of order \(X\) via different children.
+large scale, even for the gated maximum with
+\(m=H/4\) and logarithmic clocks. A second inverse
+run improves the gated lower bound along a subsequence
+to \(Y^{\log_2 3}(\ln Y)^{\log_2(3/2)}\).
+In particular the power benchmark without a logarithmic
+factor is too small as a uniform upper bound. A further
+fixed-word insertion gives another factor
+\((\ln\ln Y)^{\log_2(3/2)}\) on a thinner subsequence.
+[Gated construction and logarithmic improvement](ARITHMETIC_FAMILIES_EN.md#a-gated-merger-above-the-all-odd-power-benchmark)
+
 An elementary pair gives the same benchmark without
 a cap requirement. For even \(j\ge4\), the starts
 \(2^j-1\) and \(2^j-2\) first meet at

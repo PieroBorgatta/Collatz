@@ -74,10 +74,14 @@ def family_progression(odd_steps):
     return residue, ternary_modulus * dyadic_modulus
 
 
-def padded_inverse_odd(root, odd_steps, ceiling):
+def inverse_odd_run(root, odd_steps):
     for _ in range(odd_steps):
         require(root % 3 == 2, "inverse odd edge is nonintegral")
         root = (2 * root - 1) // 3
+    return root
+
+
+def pad_to_band(root, ceiling):
     while 2 * root <= ceiling:
         root *= 2
     return root
@@ -88,10 +92,35 @@ def check_family(ceiling, odd_steps, meeting):
     require(meeting % 256 == 255, "CRT dyadic congruence")
     require((4 * meeting + 1) % 3 ** (odd_steps + 2) == 0, "CRT ternary congruence")
     u, v = 4 * meeting, (4 * meeting - 2) // 3
-    seeds = [padded_inverse_odd(root, odd_steps, ceiling) for root in (u, v)]
+    seeds = [pad_to_band(inverse_odd_run(root, odd_steps), ceiling) for root in (u, v)]
     _, counts, exit_vertex, *_ = check_exit_pair(ceiling, seeds, meeting)
     require(counts == (odd_steps - 2, odd_steps + 1), "unexpected low counts")
     require(exit_vertex == 27 * (meeting + 1) // 8 - 1, "unexpected exit")
+
+
+def check_logarithmic_merger():
+    for depth in range(1, 5):
+        modulus = 3 ** (depth - 1)
+        offset = -86 * pow(256, -1, modulus) % modulus
+        stem_length = 80 + 256 * (modulus + offset)
+        meeting = (63 * 3 ** (stem_length + 1) - 1) // 4
+        ceiling = 4 * meeting
+        require(meeting % 256 == 255, "merger dyadic congruence")
+        u = inverse_odd_run(ceiling, stem_length)
+        v = inverse_odd_run((ceiling - 2) // 3, stem_length)
+        a = 8 * inverse_odd_run(u, 3)
+        b = 64 * v
+        require(b + 1 == 9 * (a + 1), "second stem shift")
+        low_a, low_b = (inverse_odd_run(x, depth) for x in (a, b))
+        shell = low_b + 1
+        labels = 8 * low_a, low_b
+        require(all(shell <= 2 * n < 2 * shell for n in labels), "merger shell")
+        seeds = tuple(pad_to_band(n, ceiling) for n in labels)
+        _, counts, *_ = check_exit_pair(ceiling, seeds, meeting)
+        require(counts == (stem_length + depth + 1, stem_length + depth + 1),
+                "merger low counts")
+        print(f"gated second inverse run t={depth}, r={stem_length}, "
+              f"shell bits={shell.bit_length()}, meeting bits={meeting.bit_length()}")
 
 
 def check_convergent_cover():
@@ -280,6 +309,7 @@ def main():
     print(f"  longest tail={longest_tail}, largest peak bit length={largest_peak_bits}")
     check_convergent_graft()
     check_convergent_cover()
+    check_logarithmic_merger()
     check_balanced_label_peaks()
 
 

@@ -120,6 +120,10 @@ prefixes with capped Krasikov cuts. In particular,
 every large cap, with exponent \(0.674672656\ldots>2/3\).
 It can occur at a meeting of order \(X^{\log_3 2}\), or
 at any fixed higher power scale through the high band.
+A separate arithmetic subsequence has short, gated mergers
+with \(m=H/4\) and height exceeding \(Y^{\log_2 3}\) by
+logarithmic factors, where \(Y\) is the label-shell cutoff
+and \(H\) is the physical merger cap.
 [Construction and exact checks](ARITHMETIC_FAMILIES_EN.md)
 
 With the cited first-landing estimates, a separate family
@@ -182,6 +186,13 @@ half-integer cap \(1{,}019{,}202.5\).
 [Optional fixed-meeting window around an exact peak](../../work/post_v7_research_2026-11-24_r4/FIXED_MEETING_WINDOW_EN.md)
 [Optional low-label peak and comparability audits](../../work/post_v7_research_2026-11-24_r4/LOW_LABEL_PEAK_SEARCH_EN.md)
 [Optional finite gated merger maxima](../../work/post_v7_research_2026-11-24_r4/MAX_SHELL_MERGERS_EN.md)
+[Optional peak-pruned gated merger maxima](../../work/post_v7_research_2026-11-24_r4/GATED_HIGH_MERGER_EXT_EN.md)
+
+The exact peak audit through anchor \(2^{34}\) excludes
+any first label at \(Y=X^{0.173}\) in an admissible exit
+for all real \(1\le X\le2^{196}\). This finite range uses
+a record-peak calculation and an independent first-descent
+envelope. It does not give an asymptotic upper bound.
 
 At a separate larger cap with \(4X=707118223359971239\),
 only eleven labels in the \(Y=X^{0.52}\) band enter the
@@ -240,7 +251,7 @@ exit tree.
 
 ## Reproduction
 
-From the project root:
+Run these commands from the project root.
 
 ~~~sh
 python3 -B scripts/r4_exit_pairs.py check

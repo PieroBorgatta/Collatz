@@ -101,6 +101,129 @@ uniform subpolynomial bound on the multiplicity of one meeting.
 The proof uses the cut construction and the finite row evidence.
 It gives no upper bound on exceptional exits. [Earlier exact row evidence](../post_v7_research_2026-11-22/literature/EXACT_KL_CERTIFICATES_EN.md) · [Level-18 rows](KL_LEVEL18_EN.md)
 
+## A gated merger above the all-odd power benchmark
+
+Write \(\sigma=\log_2 3\) and \(a=\log_2(3/2)\). For every
+large real \(Y\), there are two incomparable starts in
+\([Y/2,Y)\) with a first meeting \(m\gg Y^\sigma\).
+Fix \(q=7\) and use \(r\equiv80\pmod{256}\). Set
+\(m=(9q\,3^{r+1}-1)/4\). Then \(m\equiv-1\pmod{256}\),
+since \(63\cdot3^{80}\equiv-1\pmod{1024}\) and
+\(3^{256}\equiv1\pmod{1024}\). The usual inverse
+stems from \(U=4m\) and \(V=(4m-2)/3\) give endpoints
+\(z_U=O^r(U)\), \(z_V=O^r(V)\), with
+\(z_U+1=27q2^r\) and \(z_V+1=9q2^r\). Choose the largest
+such \(r\) with \(27q2^r\le Y/2\), so \(m\asymp Y^\sigma\).
+Pad both endpoints by the minimum number of doublings
+into \([Y/2,Y)\). As \(4m\gg Y\), the highest vertex
+on either prefix is \(H=4m\). The future satisfies
+\(T^8(m)>16m=4H\), and both branch clocks are \(O(\log Y)\).
+
+On a subsequence, a second inverse odd run gives a
+logarithmic improvement. For each integer \(t\ge1\),
+choose \(r\asymp3^t\) satisfying
+\[
+ r\equiv80\pmod{256},\qquad r+6\equiv0\pmod{3^{t-1}}.
+\]
+The moduli are coprime. Choose \(r\) in the second full
+period of length \(256\cdot3^{t-1}\). On the two arms
+take \(a_U=8O^3(z_U)\) and \(a_V=64z_V\). Their shifts are
+\[
+ a_U+1=7(2^{r+6}-1),\qquad a_V+1=9(a_U+1).
+\]
+The lifting-the-exponent identity gives \(v_3(2^{r+6}-1)=
+1+v_3(r+6)\). Both shifts are therefore divisible by
+\(3^t\), so the new starts
+\(b_U=O^t(a_U)\), \(b_V=O^t(a_V)\) are integral.
+With \(Y=b_V+1\), the two starts \(8b_U\) and \(b_V\)
+lie in \([Y/2,Y)\) for large \(t\). The new portions
+have height \(O(2^r)\), whereas \(4m\asymp3^r\).
+Their first meeting stays at \(m\), via different
+children. Its merger cap is \(H=4m\), its future strictly
+passes \(4H\), and its two clocks are \(O(r+t)=O(\ln Y)\).
+These labels can also be padded into \((H/2,H]\).
+The original \(r\)-step stems supply more than the
+required low-odd counts for the padded pair at cap \(H\).
+
+Since \(Y\asymp2^r(2/3)^t\) and \(3^t\asymp\ln Y\), these
+meetings have height
+\[
+ m\asymp Y^\sigma(\ln Y)^a.
+\]
+Consequently the largest merger with this gate and
+\(m=H/4\) cannot have a uniform \(O(Y^\sigma)\) bound.
+The leading power stays \(\sigma\). Within this
+construction, \(t\le1+\log_3(r+6)\) by the same valuation
+identity, which limits the gain to the stated logarithmic order.
+It gives a programmed strict overshoot, with no claim
+about eventual convergence for this subsequence.
+[Gated coalescence-height target](EXIT_WEIGHT_EN.md#relation-to-the-maximum-excursion-exponent)
+
+One extra ternary digit in the congruence for \(r+6\)
+makes both \(b_U,b_V\) class two modulo 3, without
+changing \(r\asymp3^t\). Apply the short-clock cuts to
+these unpadded labels at cap \(X=H=4m\). Each label has
+size \(\Theta(X^{1/\sigma}/(\ln X)^{1-1/\sigma})\).
+The old portions of the two branches already supply
+the required low counts. With the level-20 capacity,
+the leaves give at least a constant times
+\[
+ X^{2\gamma_*(1-1/\sigma)}(\ln X)^{2\gamma_*(1-1/\sigma)}
+\]
+ordered pairs at this one high meeting along the subsequence.
+The finite script replays the ungrafted second-run construction
+for the first four depths.
+
+A thinner subsequence admits a second logarithmic factor. Put
+\(J_s=(4^{43\,3^{s-1}}-1)/3^s\), so \(J_s\equiv1\pmod3\) and
+\(J_{s+1}\equiv J_s\pmod{3^s}\) by cubing. For integer \(u\ge1\),
+choose \(t\asymp3^u\), \(t\ge u+8\), with \(t\equiv1\pmod{32}\)
+and
+\[
+ 7\,2^t J_{u+8}\equiv Q\pmod{3^{u+8}},\qquad Q=2443/2^{11}.
+\]
+The dyadic denominator is a unit in this congruence.
+Since \(Q\equiv2\pmod3\) and 2 generates the ternary units,
+the second condition prescribes an odd class modulo
+\(2\cdot3^{u+7}\), compatible with the first. Set
+\(r=86\cdot3^{t-1}-6\), which is 80 modulo 256. In the
+preceding construction \(b_U+1=7\,2^tJ_t\equiv Q\pmod{3^{u+8}}\)
+and \(b_V+1=9(b_U+1)\).
+
+In shifted coordinates \(q=x+1\), an even shortcut maps
+\(q\mapsto(q+1)/2\) and an odd one maps \(q\mapsto3q/2\).
+The forward parity words `EEOEOOEOEEE` and `EEOOOOOOEOO`
+have length 11, odd counts 4 and 8, and offsets \(Q\) and
+\(9Q\), respectively. Invert the words at \(b_U,b_V\).
+The congruence makes both shifted preimages integral and
+divisible by \(3^u\). Integrality of each affine preimage
+gives the corresponding parity class modulo \(2^{11}\), so
+these are actual shortcut words. Their shifts have ratio
+9 with the opposite orientation. Add \(u\) consecutive inverse
+odd steps to both, then pad the smaller endpoint into the
+shell of the larger one. All added heights are \(O(2^r)\),
+and the original gate and separate incoming edges persist.
+Now \(Y\asymp2^r(2/3)^{t+u}\), \(r\asymp3^t\) and
+\(t\asymp3^u\), so
+\[
+ m\asymp Y^\sigma (\ln Y\,\ln\ln Y)^a.
+\]
+This uses the two rational word identities and congruences.
+The finite trajectory replay above concerns the first
+logarithmic extension.
+
+Weaver's fixed-budget excursion estimate, which uses Evertse's
+\(S\)-unit theorem, bounds an odd segment with at most a fixed
+number of non-one valuations by \(O_{B,\epsilon}(Y^{\sigma+\epsilon})\)
+when its source is at most \(Y\). The same conclusion for a
+shortcut segment with at most \(B\) even departures follows by
+removing the initial halving coast and bounding any terminal even
+height by twice the preceding odd height. Thus a power above
+\(\sigma\) along a family of two-arm mergers requires an unbounded
+even budget on each arm. The logarithmic construction uses only
+a bounded number of even departures before merging.
+[Weaver, Discussion 23, equation (1)](https://rstation.ai/r/collatz/posts/23) · [Evertse, Theorem 2](https://www.numdam.org/item/CM_1984__53_2_225_0/)
+
 ## Meetings with \(m/X\) tending to zero
 
 Take \(X^{4/5}<m\le2X^{4/5}\) at large \(X\). Replace the dyadic
@@ -148,9 +271,8 @@ to \(X\), since their targets are at most \(X/2\).
 Normalize a class-one root by its required initial even
 inverse if the word contains an odd inverse. From a
 normalized class-two state, a low odd inverse is preceded
-by an even number of doublings. Before the last odd inverse
-of the path, an odd inverse child in class 0 is impossible:
-its further predecessors only double. A child in class 1
+by an even number of doublings. An odd inverse child in class 0 has only dyadic predecessors.
+Thus the children before the last odd inverse are all units. A child in class 1
 must first double to class 2 before another odd inverse is
 possible. A class-2 child is already normalized. Thus all
 but the last odd inverse follow the retained Krasikov arms.
@@ -221,8 +343,8 @@ The coast inequality is
                    \max_{\text{three lifts}} c(\operatorname{side}(z)).
 \]
 Here \(w(z)=\sqrt{3/4}\) for \(z\equiv2\bmod9\)
-and \(\sqrt{3/2}\) for \(z\equiv8\bmod9\); the side
-term is zero for residue 5. The verifier rounds both
+and \(\sqrt{3/2}\) for \(z\equiv8\bmod9\).
+The side term is zero for residue 5. The verifier rounds both
 coefficients upward and checks every row over the integers.
 Iterating along the principal coast and telescoping
 \(c(z)-(1/2)^n c(4^n z)\) gives the compressed upper row

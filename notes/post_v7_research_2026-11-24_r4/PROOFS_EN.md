@@ -20,7 +20,7 @@ This follows from the product identity and \(P\le\exp(n/(3A))\) for these height
 
 The integer-cap clock is also checked in Lean. The declaration \( \texttt{simple\_free\_trunk\_length\_le\_log} \) gives at most \(3\lfloor\log_2 N\rfloor+9\) steps for a simple path with these two uncounted transitions, for \(N\ge16\). It uses rational affine interval iterations, the same ternary congruence and sliding-window count, and a rational correction bound with window size \(\lfloor\log_2 N\rfloor+4\). The passage from these free trunks to the weighted predecessor count is the separate argument below. [Checked free-trunk clock](verification/R4IntervalCells.lean)
 
-For a fixed \(0<s\le1/2\) let \(f_s(y)=(X/y)^s\). Compress a free trunk by listing only the children reached from it by one low \(O\)-edge. Initially the branchpoints are \(2^i y\) with \(i\) in one parity class, since multiplication by 2 swaps the nonzero classes modulo 3. If a final doubling vertex \(p\le J\) has residue 2, the free successor \(2p>J\) has residue 1 and the trunk stops there. Otherwise the entered high part has at most one later low branchpoint \(q\). Such a \(q\) satisfies \(A\le q\le J\) and \(q\equiv2\pmod3\), so \(2q>J\) has residue 1 and stops the trunk. The next absent initial branchpoint would have been \(2p\). Since \(q\ge p/2\), its weight fits the unused geometric tail:
+For a fixed \(0<s\le1/2\) let \(f_s(y)=(X/y)^s\). Compress a free trunk by listing only the children reached from it by one low \(O\)-edge. Initially the branchpoints are \(2^i y\) with \(i\) in one parity class, since multiplication by 2 swaps the nonzero classes modulo 3. If a final doubling vertex \(p\le J\) has residue 2, the free successor \(2p>J\) has residue 1 and the trunk stops there. Otherwise the entered high part has at most one later low branchpoint \(q\). Such a \(q\) satisfies \(A\le q\le J\) and \(q\equiv2\pmod3\), so \(2q>J\) has residue 1 and stops the trunk. The next absent initial branchpoint would have been \(2p\). The inequality \(q\ge p/2\) bounds its weight by the unused geometric tail.
 \[
  f_s(q)\le 4^s f_s(2p)\le \frac{f_s(2p)}{1-4^{-s}}.
 \]
@@ -168,6 +168,161 @@ For each \(d\), there are at most \(\binom{d-1}{r-1}\) words. Each gives one cla
 The finite bound is also checked in Lean by \(\texttt{card\_high\_roots\_of\_rich\_pairs\_le}\). At integer cap \(N\), the sum test guarantees a branch with at least \(r=\lfloor\lfloor\log_2 N\rfloor/4\rfloor+1\) low odd departures. The proof starts from the physical arms of such pairs over all admissible exits, extracts the correct odd-terminated suffix, uses the reciprocal correction and counts the ternary registry. The entropy step below is a paper deduction. [Lean-checked finite high-meeting bound](verification/R4HighMeetings.lean)
 
 The bounded shift in the binomial argument is absorbed using the entropy bound and differentiability of entropy at \(1/a\). The exponent is \(0.9801703468\ldots\). Lean also checks a slightly weaker power estimate in the form \(|\mathcal M|^{52}\le K_\eta N^{51}\) for the high-meeting set \(\mathcal M\). It uses \(3^{41}<2^{65}\), the term of the binomial theorem at \(17/10\), and \((947/1000)^{13}<1/2\). If two backwards words both reach their endpoints from one \(m\), their residue classes can nest. When compatible, their intersection is one class modulo the larger of the two ternary moduli.
+
+There is a sharper clock constant for these high suffixes.
+Every state \(v\) on an inverse word with at most \(r\) odd
+steps satisfies \(v+1\ge(2/3)^r(m+1)\), since an odd
+inverse multiplies the shift by \(2/3\) and a doubling
+increases it. When \(r\le h/a\), every departure is at
+least a constant times \(\eta X^{1/a}\). Thus its product
+satisfies \(\ln P=O_\eta(hX^{-1/a})\), and the length
+bound sharpens to \(d\le ar+\log_2(1/\eta)+o_\eta(1)\).
+This leaves the exponent unchanged and identifies the small
+constant shifts in the finite registry that apply to high caps.
+
+The physical cap gives a stronger prefactor using the finite
+ballot estimate in Shaik's Lemma A.3. For every length-\(t\)
+prefix in inverse order, with \(j\) odd steps, the product
+identity and its cap give \(j\ln3-t\ln2\ge\ln\eta-27\).
+Apply the lemma with fixed barrier \(28+\ln(1/\eta)\) to
+the binary inverse words of length \(d\). Their number is
+\(O_\eta(d^{-3/2}2^{H_2(1/a)d})\). For a word ending at its
+\(r\)-th odd step, summing over \(r\le d\le ar+O_\eta(1)\)
+gives \(O_\eta(r^{-3/2}2^{\alpha r})\). The root count is
+therefore \(O_\eta(X^{1-(a-\alpha)/4}/h^{3/2})\), or
+\(O_\eta(X^{H_2(1/a)}/h^{3/2})\) after the moderate-arm
+deletion below. This uses the external finite-word lemma,
+without a probabilistic assumption about actual starts.
+[Shaik, Lemma A.3](https://shaikidris.github.io/polylog/paper/)
+
+Both word constraints can also be imposed exactly on a finite ternary
+registry. Let \(E_r(m)\) be the least number of even inverse steps in
+a word from \(m\) through its \(r\)-th odd step, ignoring heights.
+Set \(E_0=0\) and use the recurrence
+\[
+ E_r(m)=\min_{g\ge0:\,2^g m\equiv2\,\mathrm{mod}\,3}
+ \left[g+E_{r-1}\big((2^{g+1}m-1)/3\big)\right].
+\]
+It depends only on \(m\bmod3^r\). Restrict the first gap to \(g=0\)
+or \(g>0\) to obtain the two different first children. A unit can
+always take a legal odd inverse step to another unit after at most
+three even steps. If a unit of class two must take an even step first,
+at most four even steps are needed for its first odd step. Thus each
+minimum can be taken over \(0\le g\le3r+1\).
+
+At \(r=17\), the individual odd-first and even-first sets at even
+budget \(\lfloor ar\rfloor-r+4\) contain 13,779,958 and 17,255,147
+residues. Their intersection contains 1,179,177. At budget
+\(\lfloor ar\rfloor-r+40\), all 28,697,814 residues with an odd
+child have representatives in both sets. These are finite residue
+counts. They omit the height restrictions and give no uniform joint
+exponent. An independent word enumeration agrees for 32 smaller
+registry rows. [Exact registry](../../work/post_v7_research_2026-11-24_r4/joint_inverse_words_exact.csv) · [Residue recurrence](../../work/post_v7_research_2026-11-24_r4/joint_inverse_words.cpp) · [Word replay](../../work/post_v7_research_2026-11-24_r4/check_joint_inverse_words.py)
+
+There is an explicit obstruction to a fixed per-block discount based
+only on congruences. For a fixed block length \(B\) in odd steps, take
+\(g=6\cdot3^B\). The two gap lists \((0,g)\), \((g,0)\) start in
+different children. They have the same multiplier and cost, and
+their output difference, up to sign, is
+\(2(2^g-1)/9\). The valuation \(v_3(2^g-1)=B+2\) follows by lifting
+the exponent from \(4-1=3\). The two initial residue conditions
+agree modulo 9. Their outputs then agree modulo \(3^B\) in every
+lift, and the common output residue traverses every class modulo
+\(3^B\) as the input runs through that class modulo 9. Thus any
+single compatible continuation over the next \(B\) odd steps can
+be used for both. This example spends \(g\) steps before the block
+and ignores height. An improved high-meeting exponent would need
+to use that cost, the cap, or other dependence across blocks.
+
+Fixed continuations can remain compatible even with a physical
+cap. The initial inverse routes \(O,E,O\) and \(E,E,O,O\)
+from \(m\equiv2\pmod9\) end at \(x=(8m-7)/9\) and \(2x+1\).
+Take the same \(n\) odd inverse steps on both, preserving
+that affine relation. For fixed \(B\), let \(c=3^{B+1}-1\)
+and then take gap lists \((c,1)\) and \((c,0)\). Their
+outputs differ by \(2(2^{c+1}+1)/9\), of valuation \(B\).
+The two post-coast divisibility tests agree because the
+first values still satisfy the relation \(y=2x+1\) and
+\(3^{B+2}\mid 2^{c+1}+1\). Lifting \(m\) sets any desired
+common residue for the following \(B\) odd steps. For a
+fixed length budget on those steps, choose \(n\) large
+enough that the shrinkage \((2/3)^n\) pays for every
+later doubling. CRT then places \(m\) in \((X/5,X/4]\)
+with \(m\equiv-1\pmod{256}\), making the whole prefix
+capped and its common future pass \(4X\). This is a statement
+about finite initial prefixes, with a prior cost depending on
+\(B\). It still leaves an amortized cost estimate open.
+
+For a precise joint counting target, sample each gap with probability
+\((1-z)z^g\), \(0<z<1\), and let \(\nu_0,\nu_+\) be the two
+unnormalized residue laws according as the first gap is zero or
+positive. An admissible length of at most \(ar+C\) gives an even
+budget at most \((a-1)r+C\). Each residue in the joint support
+has mass at least \((1-z)^r z^{(a-1)r+C}\) under both laws. With
+\(f(z)=-\log_2(1-z)-(a-1)\log_2 z\), the joint count is at most
+\[
+ z^{-2C} 2^{2f(z)r}\sum_{m\bmod3^r}\nu_0(m)\nu_+(m).
+\]
+At \(z=0.45\), a bound of order \(3^{-r}\) for this mixed
+collision sum would improve the single-word exponent. The
+finite registry and the block example do not supply this bound.
+Writing \(E_r=\sum_m(\nu_0(m)+\nu_+(m))^2\), the mixed
+sum equals
+\((1-z^2)(E_r-\frac{1-z}{1+z}E_{r-1})/2\).
+The matching first gaps give the subtracted diagonal term.
+For distinct first gaps \(g,g+k\), multiplying both output
+residues by \(2^g\) reduces their collision to gaps \(0,k\).
+Summing \(z^{2g}\) gives the displayed factor. The target
+therefore concerns the increment with the diagonal removed.
+The most efficient tilt for a single word, \(z=(a-1)/a\),
+already has a large atom in the mixed sum. At the residue
+\(-1/4\) the gap lists \((0,1,0,\ldots)\) and
+\((2,0,0,\ldots)\) both reach the shifted fixed point
+\(-1\) after their second odd step. Thus the mixed sum
+is at least \(z^3(1-z)^{2r}\). At this tilt its base is
+\(0.39807\ldots>2^{-\alpha}\), so the product bound at
+the single-word tilt cannot improve the exponent.
+
+For the registry alone, before adding the physical prefix
+barrier, Leen's external entropy-dimension theorem improves
+the single-word prefactor at the balanced length. Take
+\(z=(a-1)/a\), so the
+single-gap entropy \(H(G)=\alpha\ln2<\ln3\). For the truncated
+geometric law \(U_j\) modulo \(3^j\), conditioning on the first
+gap gives
+\(H(U_j)-H(U_{j-1})=H(G)-H(G\mid U_j)\).
+The conditional entropies decrease, and Leen's limit
+\(H(U_j)/j\to H(G)\) makes them tend to zero. The overlap
+\(\sum_m\min(\nu_0(m),\nu_+(m))\) tends to zero as well,
+by bounding it by the conditional entropy of the first-gap
+indicator divided by \(2\ln2\).
+
+For a uniformly chosen word of \(r\) gaps with sum at most
+\(K=(a-1)r+O(1)\), the first \(j\) gaps converge in total
+variation to the geometric law for each fixed \(j\). The
+probability of a prescribed prefix of sum \(s\) is exactly
+\(\binom{r-j+K-s}{r-j}/\binom{r+K}{r}\), with the stated
+limit and total limiting mass one. Reduction modulo \(3^j\)
+can only increase the overlap of the two first-gap sublaws.
+Each jointly feasible residue modulo \(3^r\) contributes at
+least \(1/\binom{r+K}{r}\) to their overlap before reduction.
+Taking \(r\to\infty\) and then \(j\to\infty\) bounds the
+joint count by \(o(\binom{r+K}{r})=o(2^{\alpha r}/\sqrt r)\).
+When both branches reach \(r=\lfloor h/a\rfloor\) in the high
+band, this improves the prefactor to
+\(o_\eta(X^{H_2(1/a)}/\sqrt h)\). It gives no smaller power.
+For the original richness tests, split according as the
+larger odd count is at least \(h/4+t\) or smaller. The first
+group admits the single-word count at \(r=\lceil h/4+t\rceil\),
+gaining \(2^{-(a-\alpha)t}\). In the second group both arms
+admit \(r=\lfloor h/4-t\rfloor\), by the sum condition.
+Use the mixed overlap for both words. Let \(t\to\infty\)
+slowly enough that its loss \(2^{(a-\alpha)t}\) is dominated
+by the vanishing joint-to-single ratio, uniformly for
+\(r\ge h/8\). This gives
+\(o_\eta(X^{1-(a-\alpha)/4}/\sqrt h)\) for the original high
+support as well.
+[Leen, *Tilted 3-adic Syracuse laws*, Theorem C](https://doi.org/10.5281/zenodo.23268832)
 
 The marked predecessor estimate at \(s=2/5\) bounds the number of pairs at high meetings with at least one arm having \(k\le\lfloor 0.70h\rfloor\) by
 \[

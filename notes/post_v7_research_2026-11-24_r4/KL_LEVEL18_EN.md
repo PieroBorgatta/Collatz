@@ -106,8 +106,10 @@ The normalized slack has minimum
 \(1776619829\), greater than \(23/10^6\).
 The certificate SHA-256 is
 `1c02da08a0431f955655b8b92aa316f87309e4f46550c1cdf6dbb70f541ffc09`.
+A second run of the compact generator reproduced the same file
+byte for byte in 68 passes on the local host.
 
-Use these values in the same stopped-flow argument:
+These values give the following stopped-flow constants.
 \[
  \gamma_*=\frac{457}{500}+\frac{\ln(1+23/10^6)}{\ln4},
  \qquad 2\gamma_*=1.828033181604\ldots,\qquad

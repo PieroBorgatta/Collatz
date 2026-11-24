@@ -11,7 +11,7 @@ assumption about more of that tail. [Label definition and upper bound](EXIT_WEIG
 
 Put \(R=X/Y\). For a unit label \(a\), with \(3\nmid a\), the
 following lower bound holds as \(R\to\infty\), with absolute
-constants after importing the source theorem stated below:
+constants under the source theorem cited below.
 \[
 W_w(a)\ \ge\
  R\exp\!\left(-C\sqrt{\ln R\,\ln\ln R}\right).
@@ -147,9 +147,9 @@ blocks and the new partial window give
  D_i-\theta i\le\beta d_j+\delta b_j+O(b_j^{3/5}).
 \]
 The sum of preceding block windows has this order by
-their geometric growth. Since \(n<202b_j\), the displayed
-bound is smaller than \(s-\theta n\) for large \(n\):
-the final gain is at least \(\beta b_j/8-2\sqrt n\).
+their geometric growth. Since \(n<202b_j\), the final
+gain of at least \(\beta b_j/8-2\sqrt n\) makes the
+displayed bound smaller than \(s-\theta n\) for large \(n\).
 
 For the free block, discard a tail word if some suffix
 of length \(\ell\le t_j\) has
