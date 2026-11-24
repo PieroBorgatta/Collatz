@@ -22,4 +22,4 @@ check() {
 }
 
 check "$previous" R4IntervalCells R4ExitCompression R4Correction R4Witness R4Pairs
-check "$verification" R4Mismatch R4OddRecords R4CapStability R4CutClock
+check "$verification" R4Mismatch R4OddRecords R4CapStability R4CutClock R4PortSupport

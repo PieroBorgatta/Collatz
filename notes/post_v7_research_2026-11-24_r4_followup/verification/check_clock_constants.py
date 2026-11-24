@@ -1,4 +1,4 @@
-"""Check the rational inequalities in the joint clock-budget proof."""
+"""Check the rational clock, deep-odd and last-crossing constants."""
 
 from fractions import Fraction as Q
 
@@ -58,3 +58,24 @@ require(total == Q(2189943204186127, 1168479902991200) < external,
 require(individual == Q(4062716662304663019, 2167186054149288800) < external,
         "external individual-clock pair exponent")
 print(f"Smaller-wall pair exponents {float(total):.12f}, {float(individual):.12f}")
+
+require(19**6340 * 7**4000 < 2**6023 * 7**6340 * 12**4000,
+        "the last-crossing entropy exponent is below 19/20")
+require(1000023**50000 > 2 * 10**300000, "local exponent exceeds 1.82802")
+require(2 - Q(1725, 10000) + 2 * Q(26, 100000) == Q(182802, 100000),
+        "local deep-odd deletion exponent")
+require(2 - Q(12495, 100000) + 2 * Q(2, 100000) == Q(187509, 100000) < external,
+        "smaller-wall deep-odd deletion exponent")
+require(Q(1725, 10000) * Q(317, 200) < Q(274, 1000),
+        "local intermediate meeting floor")
+require(Q(12495, 100000) * Q(317, 200) < Q(1, 5),
+        "smaller-wall intermediate meeting floor")
+
+entropy_upper = Q(19, 20)
+for wall, support, meeting_floor, target in (
+    (Q(164, 1000), Q(1558, 10000), Q(260, 1000), Q(457, 250)),
+    (Q(119, 1000), Q(11305, 100000), Q(189, 1000), external),
+):
+    require(wall * entropy_upper == support, "premeeting-minimum support exponent")
+    require(2 - (2 - entropy_upper) * wall < target, "premeeting-minimum deletion")
+    require(wall * Q(317, 200) < meeting_floor, "premeeting-minimum meeting floor")

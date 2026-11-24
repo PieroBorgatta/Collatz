@@ -52,11 +52,29 @@ uses separate external analytic theorems.
   wall. It also gives separate exclusions for one short arm.
 - A [last-crossing graph](PORT_WEIGHTS_EN.md) confines the
   surviving high meetings after the second height cut to
-  \(O(LX^{0.163867329})\) locations at the local comparison
-  or \(O(LX^{0.118696944})\) at the smaller wall, over all exits.
+  \(O(LX^{0.164})\) locations at the local comparison
+  or \(O(LX^{0.119})\) at the smaller wall, over all exits.
   Its weighted form shows that a large count in any one exit
   requires two compatible, heavily loaded, incomparable
-  crossings at every intermediate wall.
+  crossings at every intermediate wall. The support argument
+  also applies at meeting heights below a fixed fraction
+  of the cap, down to the corresponding power cutoffs.
+- The [premeeting minima](PREMEETING_MINIMA_EN.md) strengthen
+  this support bound to \(O(LX^{0.1558})\) at the local
+  comparison or \(O(LX^{0.11305})\) at the external comparison,
+  after a further weighted deletion. Each remaining pair has two
+  odd unit minima whose suffixes stay above their respective
+  minima. If those minima are \(a,b\), the retained asymmetric
+  constraint is \(\max(a,b)\min(a,b)^{1-\delta}\le
+  X^{2-\xi+\epsilon}\) for any prescribed fixed \(\epsilon>0\),
+  using the selected comparison exponent.
+- The [two-wall reduction](ADAPTIVE_CUT_EN.md) selects
+  different height cuts from the two incoming populations.
+  It takes multiplicity into account by bounding the meeting
+  support in each population range. It gives an asymmetric
+  sufficient target involving \(\max(a,b)\min(a,b)^{1-\delta}\),
+  and a version that only needs to exclude two large label sets
+  meeting at the same high vertex.
 - Exact [cap intervals](CAP_INTERVALS_EN.md) keep the two
   first-meeting clocks fixed across a dyadic cap range.
   They give a power bound on the mass near \(m=X/4\) at a
@@ -84,14 +102,19 @@ trees and forward physical paths, sweep real caps up to a strict
 future-peak boundary, and test the weight carried by a few labels
 or crossings. The selected trees and finite screens have their
 own scope. They supply neither a uniform upper bound nor a
-counterexample at \(X^{0.173}\) or \(X^{1/8}\).
+counterexample at \(X^{0.173}\) or \(X^{1/8}\). The independently
+reviewed [finite peak envelope](../../work/post_v7_research_2026-11-24_r4/LOW_LABEL_PEAK_SEARCH_EN.md)
+through label \(2^{34}\) excludes even one such first label in
+an admissible exit for real caps through \(2^{196}\) and
+\(2^{272}\), respectively.
 
 ## Verification and the open step
 
 The checked Lean declarations cover parity-word injectivity and
 the finite Hamming count, the odd-floor correction and block
 fiber, the common higher exit and unique first-meeting clocks,
-and decay of the capped inverse flow. The asymptotic deletions,
+decay of the capped inverse flow, and the parity-moment
+overcover of meetings. The asymptotic deletions,
 the support and weight estimates, and the row transfer remain
 paper deductions. The fixed-edit bounds using the Subspace
 Theorem, the external rows, and the external density consequences
@@ -104,13 +127,17 @@ constants with the following commands.
 verification=notes/post_v7_research_2026-11-24_r4_followup/verification
 sh "$verification/check_lean.sh"
 python3 -OB "$verification/check_clock_constants.py"
+python3 -OB "$verification/check_coalescence.py"
+python3 -OB "$verification/mixed_shadow_replay.py"
+python3 -OB "$verification/synchronized_label_replay.py"
+python3 -OB "$verification/check_numerics.py"
 ~~~
 
 The first open uniform estimate is the simultaneous load of two
-compatible crossings after the deep-label filters, in one exit
-with a high first meeting. A bound at just one intermediate wall
-per exit would suffice for that high part. Below \(\eta X\), high
-rebound arguments are unavailable. At a fixed small meeting the
+compatible crossings in one exit with a high first meeting,
+or the coalescence height of the two floor-preserving suffixes
+from the actual minima. A bound at just one intermediate wall
+per exit would suffice for the crossing approach. At a fixed small meeting the
 convergent target 5 already admits large incoming weights, so a
 bound for the entire statistic must use the future overshoot
 or otherwise control the corresponding low-meeting concentration.

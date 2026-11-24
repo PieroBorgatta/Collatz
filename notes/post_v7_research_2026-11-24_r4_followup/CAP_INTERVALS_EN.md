@@ -127,6 +127,22 @@ At equality \(m=X/4\) the exceptional set has at most
 \(O(L(2N)N^{\zeta\delta})\) caps per block. Its exceptional
 caps still have no uniform weight upper bound.
 
+The [premeeting-minimum deletion](PREMEETING_MINIMA_EN.md)
+permits a smaller wall for **one** arm of every survivor.
+Take the fixed wall \(Z_N=(2N)^{0.164}\) at the local
+comparison, or \(Z_N=(2N)^{0.119}\) at the external one.
+Any pair with a minimum below the wall on at least one
+arm supplies a crossing to the same uniform support
+overcover of the block. Using \(\delta<19/20\), the
+exceptional cap counts are
+\(O(L(2N)N^{0.1558}(1+N^\theta))\) and
+\(O(L(2N)N^{0.11305}(1+N^\theta))\), respectively.
+The corresponding density-one ranges are
+\(\theta<0.8442\) and \(\theta<0.88695\).
+This improvement uses deletion of a set of pairs of
+uniformly smaller order at each cap, even though the
+exceptional cap set then holds jointly for the block.
+
 ## A larger comparison cap for the cross-cap identity
 
 In the two-low-arm reduction take both first labels

@@ -33,7 +33,6 @@ the meeting are at least \(Z\). The graph includes all last crossings
 of the pairs under consideration. Two adjacent departures are
 incomparable as vertices in the exit tree, so their source sets
 are disjoint. Their first-label sets are disjoint as well.
-A point \(p\) has at most \(L+1\) possible meetings along its path.
 
 For any fixed such meeting \(m\), at most \(O((L+1)^2)\) crossing
 departures reach \(m\) this way. To see this, fix the clock
@@ -49,8 +48,23 @@ the possible values of \(pP\) span a multiplicative interval of
 ratio less than 3. Thus at most one \(j\) is possible for this clock.
 Also \(0\le pP-p=O(\ell)\), so there are \(O(\ell+1)\) possible
 integers \(p\). Summing over \(\ell\) gives the asserted bound.
-The maximum graph degree \(\Delta\) is therefore
-\(O((L+1)^3)\).
+
+For the degree one can count neighbors without selecting their
+meeting first. At an edge let \((d_p,j_p)\) and \((d_q,j_q)\)
+be the clocks and odd counts from its departures to their first
+meeting. Equality of their affine endpoints gives
+\[
+q=p\, 2^{d_q-d_p}3^{j_p-j_q}\,\frac{P_p}{P_q},
+\qquad P_p/P_q=\exp(O(L/Z)).
+\]
+For a fixed \(p\) and a fixed clock difference, the possible
+values of \(3^{j_p-j_q}\) span a multiplicative interval of
+ratio less than 3, since \(q\in[(2Z-1)/3,Z)\).
+Thus the odd-count difference is fixed when a neighbor exists.
+The possible integer \(q\)'s lie within \(O(L)\) of the known
+homogeneous value. There are at most \(2L+1\) clock
+differences, giving maximum degree
+\(\Delta=O((L+1)^2)\).
 
 Let \(N_w\) be the number of eligible ordered pairs meeting at
 \(m\ge\eta X\) with both first labels strictly before the meeting.
@@ -73,13 +87,13 @@ large.
 At \(\tau=0.173\), suppose \(N_w\ge cX^\xi\) with
 \(\xi=1.828033181604\ldots\) and fixed \(c>0\). Then **at every**
 \(Z\in[Y,\eta X]\) the same exit has two adjacent departures
-each with weight \(\gg_c X^{\xi-1}/(L+1)^4\).
+each with weight \(\gg_c X^{\xi-1}/(L+1)^3\).
 By the first-label bound \(O((L+1)^2 X/Y)\), each departure needs
 \[
-\gg_c X^{\xi+\tau-2}/(L+1)^6
+\gg_c X^{\xi+\tau-2}/(L+1)^5
 \]
 distinct first labels, and these two sets of labels are disjoint.
-Conversely a uniform \(J_*=o(X^{\xi-1}/(L+1)^4)\) at just one
+Conversely a uniform \(J_*=o(X^{\xi-1}/(L+1)^3)\) at just one
 choice of intermediate wall per cap and exit would bound this
 high-meeting part by \(o(X^\xi)\).
 
@@ -88,6 +102,17 @@ last crossing, and imposes no restraint on the common suffix
 beyond the original exit test. It leaves open the two large
 compatible weights. The same two label cohorts can supply
 repeated large load at different intermediate walls.
+
+For a fixed meeting and a fixed set of dipping seeds on one
+incoming arm, the partition by their last crossings only
+coarsens as \(Z\) rises from \(Y\) to \(m\). Indeed, two seeds
+with the same last departure \(p\) at \(Z_1\) follow a common
+tail from \(p\), and \(p<Z_1\le Z_2\). Each last crossing
+of \(Z_2\) is on that common tail. In particular the largest
+cohort weight on each arm is nondecreasing for this fixed
+population. This explains why checks at several walls
+cannot be combined by multiplying their individual support
+bounds. [Finite cohort check](NUMERICS_EN.md#compatible-last-crossings-at-intermediate-walls)
 
 ## Sparse last crossings and high meeting locations
 
@@ -117,10 +142,19 @@ O(Z^\delta),\qquad
 \delta=H_2(1/\log_2 3)=0.9499555271\ldots ,
 \]
 where \(H_2(t)=-t\log_2t-(1-t)\log_2(1-t)\).
+For an exact rational upper exponent, the tilt \(q=12/7\)
+and the bound \(1/\log_2 3>200/317\) give
+\(\delta<19/20\). The integer comparison is
+\(19^{6340}7^{4000}<2^{6023}7^{6340}12^{4000}\).
+The [scalar replay](verification/check_clock_constants.py)
+checks the comparison directly.
 Each departure yields at most \(L+1\) meeting vertices.
 There are at most \(O((L+1)Z^\delta)\) high meeting
 locations in all exits combined. The graph has
-\(O((L+1)^3 Z^\delta)\) compatible departure pairs.
+\(O((L+1)^2 Z^\delta)\) compatible departure pairs.
+The finite parity-moment estimate on a short interval and
+the finite passage from crossings to meeting locations are
+checked in [Lean](verification/R4PortSupport.lean).
 
 This support estimate also applies to \(Z<Y\) after a
 separate deletion ensures that each remaining arm visits
@@ -128,9 +162,9 @@ below \(Z\) strictly before the meeting. For example, the
 [deep odd departure bound](DEEP_ODDS_EN.md) gives that condition
 with \(Z=X^{0.1725}\) at the local level-20 exponent. The
 remaining high meetings are confined to
-\(O((L+1) X^{0.163867329})\) locations. At the external
+\(O((L+1) X^{0.1725\delta})\) locations. At the external
 comparison exponent \(1.8751\), the analogous
-\(Z=X^{0.12495}\) gives \(O((L+1)X^{0.118696944})\).
+\(Z=X^{0.12495}\) gives \(O((L+1)X^{0.12495\delta})\).
 Both conclusions concern support after a specified weighted
 deletion. Even one compatible departure pair can carry
 large weight in a single exit.
@@ -143,3 +177,33 @@ after deleting \(o(X^\xi)\) pairs, with \(\zeta\delta\)
 arbitrarily close to \((2-\xi)\delta\) from above.
 The second height cut additionally enforces a growing
 odd count below \(Z\) on both arms.
+
+## Meeting heights below a fixed fraction of the cap
+
+The same support proof applies to meetings \(m\ge M\) with
+\(M\ge4Z\gg L\), by shortening the parity prefix if necessary.
+Write \(\alpha=\log_2(3/2)\). Choose
+\[
+n=\left\lfloor\min\left(\log_2 Z,\,
+         \frac{\log_2(M/(Z+1))}{\alpha}-1\right)\right\rfloor.
+\]
+By shifted growth the first \(n\) ticks occur before the
+meeting. The last-crossing condition keeps their states
+after \(p\) at least \(Z\). They still require
+\(j\ge n/\log_2 3-O(1)\) odds. Since \(2^n\le Z\), each
+word now represents \(O(Z/2^n)\) possible crossing
+departures. The binomial tail bounds the crossing count by
+\[
+O\!\left(Z\min\{Z,(M/Z)^{1/\alpha}\}^{\,\delta-1}\right).
+\]
+Multiply by \(L+1\) for meeting support. For
+\(Z=X^\zeta\) and \(M=X^\beta\), \(\beta>\zeta\), the
+power of \(X\) in this bound is
+\(\zeta-(1-\delta)\min\{\zeta,(\beta-\zeta)/\alpha\}\).
+In particular the full last-crossing saving \(Z^\delta\)
+already applies to the surviving meetings \(m\ge X^{0.274}\)
+with the local second wall \(X^{0.1725}\), and to
+\(m\ge X^{1/5}\) with the external comparison wall
+\(X^{0.12495}\). This covers part of \(m<\eta X\) at
+the level of support. It gives no weighted deletion
+for all growing or fixed small meetings.

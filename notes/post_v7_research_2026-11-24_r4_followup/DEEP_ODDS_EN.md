@@ -40,17 +40,27 @@ One may use \(U=Y\) in the first block. Every later block
 starts immediately after an odd step from \(s<Z\), so starts
 at \((3s+1)/2\le 2Z\). Therefore \(U=2Z\) after the first
 block, even when the block has a large intermediate peak.
-The number of candidate starts after summing \(j=0,\ldots,\ell\)
-is \(O((\ell+1)^2)\) for each later block, with a single
-extra factor \(Y/Z\) for the first block. Reversing each
-separating odd step itself yields at most one predecessor.
+
+If a later block has any odd departure, its start is at
+least \(Z\), because its path before its first odd departure
+consists only of halvings. The start is then in \([Z,2Z]\).
+The first block's start is already in \([Y/2,Y)\).
+In either interval the homogeneous start values \(uP\) span
+a multiplicative interval of bounded ratio, while successive
+\(j\)'s at fixed \(\ell,v\) give values with ratio 3.
+Thus there are \(O(1)\) possible odd counts in a block.
+An all-even block has at most one start. The number of starts
+after summing the possible counts is \(O(\ell+1)\) for each
+later block, with a single extra factor \(Y/Z\) for the first.
+Reversing each separating odd step yields at most one
+predecessor.
 
 Decode backwards, starting at the known \(m\).
 There are \(\binom{L+1}{k+1}\) possible length lists.
 By the arithmetic-geometric mean inequality
 \[
- \prod_{i=0}^k(1+\ell_i)^2
- \le (1+L/(k+1))^{2(k+1)}.
+ \prod_{i=0}^k(1+\ell_i)
+ \le (1+L/(k+1))^{k+1}.
 \]
 The number of possible labels at a fixed endpoint with at most
 \(K\) odd departures below \(Z\) is thus at most \(O(Y/Z)\)
@@ -59,7 +69,7 @@ times
  S_K(L)=
  \sum_{k=0}^{\min(K,L)}
   C^{k+1}\binom{L+1}{k+1}
-          (1+L/(k+1))^{2(k+1)}
+          (1+L/(k+1))^{k+1}
 \]
 for an absolute constant \(C\). This proof controls the
 number of blocks at any valid physical clock. It does not
@@ -75,7 +85,7 @@ O\left((L+1)^3 \frac{X^2}{Z} S_K(L)\right).
 \]
 For \(h=\log_2 X\) and
 \(K=\lfloor\rho h/\log_2h\rfloor\), with \(\rho>0\) fixed,
-the codebook is \(2^{(3\rho+o(1))h}\). This follows by the
+the codebook is at most \(2^{(2\rho+o(1))h}\). This follows by the
 same binomial estimate as in the
 [odd-record codebook](PAIR_CODEBOOK_EN.md#blocks-starting-at-their-odd-floor).
 If the tested suffix is known to have clock at most \(Dh\)
@@ -83,7 +93,7 @@ for a fixed \(D\), use that smaller clock in \(S_K\).
 For \(K=\lfloor\rho h\rfloor\) and \(0<\rho\ll D\), the
 logarithm of the codebook divided by \(h\) is at most
 \[
-\rho\left(\log_2(eCD/\rho)+2\log_2(1+D/\rho)\right)+o(1).
+\rho\left(\log_2(eCD/\rho)+\log_2(1+D/\rho)\right)+o(1).
 \]
 At fixed \(D\) this tends to zero as \(\rho\) decreases.
 Thus a sufficiently small linear threshold for the count
@@ -93,17 +103,17 @@ of deep odd steps applies to the logarithmic-clock subset.
 
 Using the local level-20 comparison
 \(\xi=1.828033181604\ldots\), choose
-\(\tau=0.173\), \(\zeta=0.1725\), and \(\rho=0.00017\).
-Then \(2-\zeta+3\rho=1.82801<\xi\). Apart from
+\(\tau=0.173\), \(\zeta=0.1725\), and \(\rho=0.00026\).
+Then \(2-\zeta+2\rho=1.82802<\xi\). Apart from
 \(o(X^\xi)\) ordered pairs, **each** surviving label suffix
-has more than \(\lfloor0.00017h/\log_2h\rfloor\) odd
+has more than \(\lfloor0.00026h/\log_2h\rfloor\) odd
 departures below \(X^{0.1725}\).
 
 Using the external level-25 comparison
 \(\xi'=1.8751\) from the
 [clocked row transfer](CLOCKED_KL_EN.md), choose
-\(\tau=1/8\), \(\zeta=0.12495\), and \(\rho=0.00001\).
-The exponent is \(1.87508<\xi'\). Again each surviving
+\(\tau=1/8\), \(\zeta=0.12495\), and \(\rho=0.00002\).
+The exponent is \(1.87509<\xi'\). Again each surviving
 suffix has a growing number of odd departures below the
 smaller height. These deductions permit reentries and
 arbitrary post-meeting time. The simultaneous large
