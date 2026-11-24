@@ -3,12 +3,11 @@
 24 November 2026. The weighted optimum restricted to a
 certified first-entrance mark has a finite two-sided
 calibration from a complete or partial bottom census.
-A coarse upper clock tail suffices for late-height
-control, so its time cost is linear in a measured bottom
-clock scale on the logarithmic source axis. This is a
-paper deduction with named analytic constants. It is
-separate from the exact finite optimum of a scanned
-band.
+A scalar peak transport avoids any timed local law.
+A second route uses a coarse upper clock tail when
+clock moments are available. This is a paper deduction
+with named analytic constants, distinct from the exact
+finite optimum of a scanned band.
 [Prior relative clock transport](../post_v7_research_2026-11-22_continuation/MARKED_CLOCK_TRANSPORT_EN.md) ·
 [Prior power-cutoff proof](../post_v7_research_2026-11-22_continuation/POWER_CUTOFF_PEAK_EN.md)
 
@@ -297,6 +296,164 @@ backward coefficient for a one-sided upper estimate:
 then no timed or late-path estimate is needed, only
 the spatial errors and calibration.
 [Purely backward upper coefficients](BACKWARD_CHARGE_EN.md)
+
+## A clock-free finite height error
+
+The timed moment and the positive power-cutoff routine
+can both be bypassed. Define the bounded nonnegative
+peak test \(g_X(v)=f(v)\mathbf1\{\text{some odd state
+at least }X\text{ before first }y\}\), with zero off
+the entrance mark. Give a bottom upper certificate
+\(r_b(X)\ge\mathbb E_b g_X\). It is the fractionally
+weighted sum of known offending paths plus the
+unclassified fraction if full marked paths were
+checked. Another sufficient input is a verified upper
+bound below \(X\) for the largest odd state in each
+allowed suffix from \(E\). At the bottom passage
+the latter input gives \(r_b(X)=O(B^{-\xi})\) when
+\(\sqrt X\ge b\), by the short fair-prefix bounds.
+
+Consider adjacent scales \(x^\alpha\le u,v\le
+x^{\alpha^2}\). At
+\(M=\lfloor(\log_2 x)/32\rfloor\), except for
+\(O(x^{-\xi})\) of the odd starts the orbit has
+reached \([1,x]\) in the shortcut map. Indeed, if no
+crossing has occurred, the positive correction is
+\(\le(1+1/(3x))^M\), and the fair bound
+\(O_M\le 9M/16\) gives \(F_M\le 2^{-M/10}\).
+This beats the source excess \(x^{\alpha^2-1}\).
+A first even landing continues by halving to the
+first odd entrance, keeping every intermediate
+state at most \(x\). The finite parity count on
+each source interval has a negligible endpoint
+correction \(O(2^M/u)\).
+
+Below the penultimate rung \(u\le U^{1/\alpha}\),
+where \(U\asymp_R X\) is the main source scale, all
+states of that short prefix and the following
+halving coast stay below \(X\) except for a
+power-small fraction. The martingale bound on
+\(\max_{j\le M}F_j\) at \(x^{1/10000}\) and the
+affine error \(O((3/2)^M)\) give this, since
+\(1/\alpha+1/10000<1\). Consequently the weighted
+peak test at the source and at its first odd
+landing at most \(x\) agree in mean up to
+\(O(x^{-\xi})\) throughout the lower rungs.
+The relative scalar passage comparison and the
+geometric sum of its errors give
+\[
+ \mathbb E_{U^{1/\alpha}}g_X
+   \ll_{D,R} r_b(X)+(\ln B)^{-D}+B^{-\xi}.
+\]
+The relative error multiplies the small peak-test
+mass, rather than the whole mark. At the final
+comparison \(x=U^{1/\alpha^2}\), the top suffix
+loss is \(\mathbb E_U g_X(P_x)\). The lower
+comparison value \(\mathbb E_{U^{1/\alpha}}g_X(P_x)\)
+is at most its full-path test, by invariance of the
+entrance label and the shortening of the path.
+The same bound therefore applies to the top
+suffix loss.
+
+Any remaining visit to a high odd state after \(J\)
+must be in the first \(M\) shortcuts. It forces
+\(F_i\ge1/(4R)\) there, using the elementary affine
+prefix bound. The split at \(H\) and the same finite
+residue calculation pay it by the old parity terms.
+If \(H>M\), the fixed parity test over
+\(J<i\le\min(H,M)\) suffices and there is no
+remaining initial-prefix tail. In the displayed
+error \(\mathcal E\) one may thus replace
+\[
+ \lambda/L+V_b/L^2+X^{-c_2}
+ \quad\text{by}\quad
+ r_b(X)+(\ln B)^{-D}+B^{-\xi}+X^{-\xi_R},
+\]
+with a possibly smaller exponent \(\xi_R>0\).
+The scalar calibration term \(e_B\) is still paid
+for the mean matching. No first-arrival clocks
+enter this alternative.
+[Leen, relative passage at zero frequency, Theorem 5.3](https://doi.org/10.5281/zenodo.23046896)
+
+For each fixed target and parent, take \(E\) to
+contain all actual marked low entrances as \(B\)
+increases. It is finite at every cutoff, so its
+suffixes have finite peaks. Taking \(X\) to
+infinity first and then \(B\) to infinity gives
+the qualitative weighted late-height estimate
+from just scalar passage, coalescence and
+reciprocal packing. This also gives a separate
+dependency proof for the exact first-exit mass
+and the comparable-band optimum. The exact
+ordinary unit-clock histogram still uses the
+ordinary local law.
+
+## Relative rather than absolute spatial error
+
+All local periods above use only two and three.
+The extended ternary-depth mixing theorem permits
+the passage calculation on a specified ternary
+source class. Its fibre changes by translating
+the fine residue through \(3^k2^{-s}r\) at
+fixed valuation total \(s\). The coarse residue
+and hence the relative main term are unchanged.
+The same harmonic fibre bound pays the fine
+error. A fixed dyadic history maps its CRT class
+to a ternary progression, with an optional short
+initial even coast. All resulting octaves can
+share a single passage threshold. This gives
+the conditional class estimate
+\[
+ \left|\mathbb E[f\mid\gamma\bmod2^h3^a]-p_u\right|
+ \ll_D p_u(\ln u)^{-c}+(\ln u)^{-D}
+\]
+uniformly over odd classes, for each prescribed
+absolute exponent \(D\) and sufficiently small
+polynomial modulus. This replaces the absolute
+translation term in the local selector. The
+argument is for stable landing labels.
+[Relative growing-modulus residue law](literature/RELATIVE_RESIDUE_TRANSFER_EN.md)
+
+For the early fair-prefix peak test take an
+independent split \(H'\) of order \(\ln X\) with
+sufficiently small constant. Its binary modulus
+is still within the relative progression range.
+Its unobserved fair tail is power-small in \(X\).
+This removes both \(\rho^H\) and the absolute
+\(\sqrt{m/L}\) term from the displayed finite
+error. With the clock-free route and suitable
+\(J,H\) such that the model modulus stays in
+range, a sufficient error is
+\[
+ \begin{split}
+ e_B+r_b(X)+B^{-\xi}
+ +p_X(B^{-\eta}+\rho^J)+X^{-c_D}
+ +m^2\bigl(p_X L^{-c}+L^{-D}
+                  +X^{-1/3}+C_R^m/X\bigr).
+ \end{split}
+\]
+Absolute power terms may depend on the chosen
+error exponent and on the fixed band. The
+relative comparison retains the same main
+coefficient and guards. It uses the extra-depth
+Syracuse mixing theorem in addition to scalar
+passage. In particular the spatial hypothesis
+can be arranged at \(\ln X\gg_\varepsilon
+\lambda^{-\varepsilon}\) for any fixed
+\(\varepsilon>0\), with compatible bottom
+precision and peak calibration.
+
+For smaller extra precision \(O(L^{1/3})\), the
+faster absolute remainder in the residue proof
+has order \(\exp[-c(\ln L)^2]\). It propagates
+through the scalar bottom comparisons and the
+untimed peak test, and permits \(H'\) of order
+\(L^{1/3}\). The corresponding sufficient
+bottom logarithm has order
+\(\exp(C\sqrt{\ln(1/\lambda)})\), provided the
+other certificate errors are already small.
+The numerical values of the imported analytic
+constants remain unevaluated.
 
 Taking \(X\to\infty\) on any fixed positive-density
 reference mark with \(J,H\) fixed, using the qualitative

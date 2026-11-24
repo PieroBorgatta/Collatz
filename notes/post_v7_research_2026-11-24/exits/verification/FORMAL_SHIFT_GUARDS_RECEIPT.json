@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-24T07:35:00Z",
+  "recorded_git_head": "559a5cada8a90101da1ac6562493874ea4557e60",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "mathlib_checkout": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "source": {
+    "path": "notes/post_v7_research_2026-11-24/exits/verification/FormalShiftGuards.lean",
+    "sha256": "4ce76e96cc2d0a63260861f4e0700d403174d683c9dfeaae2a3e7da1ffee1527"
+  },
+  "compiled_object": {
+    "path": "work/post_v7_research_2026-11-24/exits/FormalShiftGuards.olean",
+    "sha256": "df88a2fd493f736796c8716b53abb0e7f614a18b2fec2eb6c49e22ddbc7f64c2"
+  },
+  "log": {
+    "path": "work/post_v7_research_2026-11-24/exits/formal_shift_guards.log",
+    "sha256": "0bd60588de7bb49123c1b12bf4eae67507a2a45d041ca454086308e0f7f4d77d"
+  },
+  "command": "LEAN_PATH=<pinned cached package lib/lean directories> lean --threads=1 --tstack=65536 --root=<exits/verification> -o <work/exits/FormalShiftGuards.olean> <exits/verification/FormalShiftGuards.lean>",
+  "exit_code": 0,
+  "successful_elapsed_seconds": 39.29,
+  "audited_roots": {
+    "PostV7.FormalShiftGuards.negative_even_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.FormalShiftGuards.gain_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PostV7.FormalShiftGuards.isolated_integer_root_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "compiled_import_sha256": {
+    "Mathlib.Algebra.Order.Ring.Abs": "315b5b2db3cc2706510366106073fecb22b041964361d8a0e12241a6a8a3e972",
+    "Mathlib.Data.Rat.Cast.Order": "fe6277b3cfd395cfffbb2ec8d4284837f4dcc63411f32d2f54c31c4ec7c6afda",
+    "Mathlib.Tactic.Linarith": "4591097672f20fc97c67488debacf85efe20a688f080b7a22d156c64686892c7",
+    "Mathlib.Tactic.Ring": "8bd72807b0319856dcc8c212afe1cd69f0dbdb3de900ef0b57317e9027cfa820"
+  },
+  "trust_boundary": "Three standalone checked arithmetic roots. The application to the signed critical families, analytic parallel synchronization, fast terminal progression, and coexistence with a later ordered return are paper deductions. External checked artifacts were inspected as statements and were not rebuilt locally."
+}

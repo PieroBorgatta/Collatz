@@ -29,3 +29,19 @@ and computes small symbolic horizons. The exit lane continues
 quantified near-companion obstructions and the opposing return
 constructions. The literature lane checks new primary versions,
 analytic inputs and the strongest published precedents.
+
+## 07:18–07:55 UTC
+
+The exact finite solver obtained independent primal and dual
+certificates for the actual band optima and complete bottom
+entrances. The stationary models provide monotone lower and
+upper bounds through finite inverse cuts, including survival
+under a physical peak cap. The independent inverse-tree
+integrator agrees with the adaptive solver on the common
+precision. The continuation also identified the large-band
+limit through the stationary ternary floor and characterized
+the distribution of the canonical trace on high first exits.
+The counted-exit lane constructed simultaneous neighboring
+exclusions, with late return and clock controls. The literature
+lane distinguished recent matching inputs from stronger
+claims that would require further estimates.

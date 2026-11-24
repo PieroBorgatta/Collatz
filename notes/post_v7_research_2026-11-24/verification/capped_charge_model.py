@@ -3,7 +3,7 @@
 from argparse import ArgumentParser
 from bisect import bisect_left
 from fractions import Fraction
-from functools import cache
+from functools import lru_cache
 import importlib.util
 from itertools import count
 import json
@@ -50,7 +50,7 @@ def adaptive_backward(z, dilation, cap, horizon):
     """Split ternary cylinders only where the known tree cannot certify."""
     statistics = [0, 0, 0]
 
-    @cache
+    @lru_cache(maxsize=200_000)
     def best(height, residue, modulus, remaining):
         own = Fraction(int(1 <= height < dilation))
         if remaining == 0:
@@ -58,7 +58,7 @@ def adaptive_backward(z, dilation, cap, horizon):
         proper, more, closed = children(height, residue, modulus, remaining)
         return max(own, proper), more, closed
 
-    def children(height, residue, modulus, remaining):
+    def children(height, residue, modulus, remaining, stop_at_one=False):
         """Return known lower sum, possible unknown digits, and closure."""
         smallest = 2 if residue % 3 == 1 else 1
         factor = Fraction(2**smallest, 3)
@@ -78,6 +78,8 @@ def adaptive_backward(z, dilation, cap, horizon):
                     height * factor, child, finer_modulus, remaining - 1
                 )
                 proper += value / factor
+                if stop_at_one and proper >= 1:
+                    return proper, False, False
                 more |= child_more
                 closed &= child_closed
             e += 2
@@ -86,7 +88,7 @@ def adaptive_backward(z, dilation, cap, horizon):
 
     def integrate(residue, modulus):
         statistics[0] += 1
-        proper, more, closed = children(z, residue, modulus, horizon)
+        proper, more, closed = children(z, residue, modulus, horizon, stop_at_one=True)
         if proper >= 1:
             statistics[1] += 1
             return Fraction(0), Fraction(0)
@@ -99,6 +101,7 @@ def adaptive_backward(z, dilation, cap, horizon):
 
     a, b = (integrate(residue, 3) for residue in (1, 2))
     expected = tuple((a[k] + b[k]) / 3 for k in (0, 1))
+    best.cache_clear()
     return expected, statistics
 
 
