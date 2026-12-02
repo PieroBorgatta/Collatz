@@ -30,13 +30,26 @@
     "exit_code": 0,
     "log": "notes/v8_release_2026-12-02/verification/latex_build.log",
     "pdf": "paper/collatz_spectral_reduction_v8.pdf",
-    "pdf_sha256": "e7f46a384a691b7ed8cdbe515ca54d80a0df51f7187cf34fdaba4a8475e85503"
+    "pdf_sha256": "2137c92926a82083c9d7bcebab844563da31b84159f27abd97406419baa356a1"
   },
   "not_done": [
     "no independent kernel or external checker",
     "Mathlib not rebuilt from source",
     "statement agreement checked by reading",
-    "only the first pages of the PDF were inspected visually",
+    "the corrected PDF pages were inspected visually by the author's assistant only in part",
     "frozen v1-v7 files not modified"
-  ]
+  ],
+  "revision": {
+    "date": "2026-12-02",
+    "reason": "corrections after an independent read-only review",
+    "changes": [
+      "LogFloor module count corrected to 29",
+      "renewal theorem states the aggregated-valuation state",
+      "abstract names the pure first-return rule",
+      "T=20 row and a tail bound added to the numerics",
+      "replay input tables and the T=20 record added to the archive",
+      "release logs un-ignored so the archive can be regenerated from a clean clone"
+    ],
+    "independent_review": "a second AI assistant re-read all pages, rebuilt the PDF from the archive, re-ran the axiom audit and the two arithmetic checks of the certificate"
+  }
 }

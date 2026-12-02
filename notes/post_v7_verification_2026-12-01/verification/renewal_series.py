@@ -96,12 +96,17 @@ def run(max_len: int):
         last_rho_term = rho_term
         layer = new
     alive = sum(wr for s in range(L) for wr, _ in layer[s].values())
-    return rho, p_ret, first_terms, last_rho_term, alive
+    # Density mass of the prefixes still alive.  The letter weights 2^(-e) sum to at
+    # most one, so this mass bounds the omitted part of p; and since every return
+    # word has 2^beta < 3^k, i.e. 3^(-k) < 2^(-beta), it also bounds the omitted
+    # part of rho_infinity.
+    alive_density = sum(wp for s in range(L) for _, wp in layer[s].values())
+    return rho, p_ret, first_terms, last_rho_term, alive, alive_density
 
 
 def main() -> None:
     max_len = int(sys.argv[1]) if len(sys.argv) > 1 else 500
-    rho, p_ret, first_terms, last_term, alive = run(max_len)
+    rho, p_ret, first_terms, last_term, alive, alive_density = run(max_len)
     print(f"word w = {W}, L = {L}, A = {A}; return times k up to {max_len - L}")
     print("first nonzero terms (k, 3^-k-weighted count, density):")
     for k, r, p in first_terms:
@@ -109,6 +114,7 @@ def main() -> None:
     print(f"rho_infinity  = sum 3^(-k)        = {rho:.9f}")
     print(f"p_return      = sum 2^(-(E-A))    = {p_ret:.9f}")
     print(f"last rho-term = {last_term:.3e}; weight still alive (crude tail bound) = {alive:.3e}")
+    print(f"tail bound for both series (density mass of prefixes still alive) = {alive_density:.3e}")
     print("direct enumeration at T = 20 (renewal_structure_check.py --rule pure):")
     print("   mean weighted return 0.030825, spectral radius 0.030805, return fraction 0.104938")
 

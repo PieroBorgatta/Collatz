@@ -1,0 +1,30 @@
+'CollatzShadowing.LogFloor.critical_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzShadowing.LogFloor.critical_log_floor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzShadowing.LogFloor.critical_log_floor_decay_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzShadowing.LogFloor.critical_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzShadowing.LogFloor.critical_power_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzShadowing.LogFloor.critical_log_floor_bounded_sufficient_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzShadowing.LogFloor.critical_log_floor_littleO_sufficient_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzShadowing.LogFloor.power_floor_lower_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+@critical_log_floor_iff : ∀ {a b : ℤ} {ell k : ℕ},
+  1 ≤ ell →
+    1 ≤ k →
+      a % 3 ≠ 0 →
+        b % 3 ≠ 0 →
+          ∀ (ψ : ℝ → ℝ),
+            (∀ t ≥ Real.log 2, 0 < ψ t) →
+              AntitoneOn ψ (Set.Ici (Real.log 2)) →
+                ((∃ w, WeightBoundedOn w.weight a ell) ↔ ψ =O[Filter.atTop] fun t => 1 / t)
+@critical_log_floor_decay_iff : ∀ {a b : ℤ} {ell k : ℕ},
+  1 ≤ ell →
+    1 ≤ k →
+      a % 3 ≠ 0 →
+        b % 3 ≠ 0 →
+          ∀ (ψ : ℝ → ℝ),
+            (∀ t ≥ Real.log 2, 0 < ψ t) →
+              AntitoneOn ψ (Set.Ici (Real.log 2)) →
+                ((∃ w, WeightDecaysOn w.weight a ell) ↔ ψ =o[Filter.atTop] fun t => 1 / t)

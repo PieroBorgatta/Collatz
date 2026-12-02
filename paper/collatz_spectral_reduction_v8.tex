@@ -46,8 +46,9 @@ sufficiency rests on an explicit numerical certificate at the tilt
 $103/200$; the necessity is an elementary two-class chain. Both
 criteria, the certificate, and three complements are formalized in
 Lean~4 with Mathlib and depend only on the three standard axioms.
-Second, the averaged ``critical return operator'' measured in version~3
-has an exact renewal structure: its limit is a rank-one matrix whose
+Second, the averaged ``critical return operator'' of version~3, taken with
+the pure first-return rule (version~3 sampled a best-shadow variant), has
+an exact renewal structure: its limit is a rank-one matrix whose
 nonzero eigenvalue is the series $\rho_\infty=\sum 3^{-k}\approx0.0307952$
 over first-return words. This is a paper proof with finite checks; two
 statements of version~3 are corrected. Third, the external
@@ -150,7 +151,7 @@ exact-arithmetic replays and are now also Lean-checked
 
 \section{Lean formalization of Section~\ref{sec:log-floor}}
 \label{sec:lean}
-The directory \ttbr{lean/CollatzShadowing/LogFloor} contains 31 modules,
+The directory \ttbr{lean/CollatzShadowing/LogFloor} contains 29 modules,
 about 6{,}800 lines. They were written by AI assistants following a staged
 plan and then reviewed; the review compared the final statements with the
 Statement of Section~\ref{sec:log-floor} and checked axioms from the

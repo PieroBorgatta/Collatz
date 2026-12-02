@@ -1,0 +1,353 @@
+Wed Dec  2 14:59:06 CET 2026
+✔ [3307/3371] Built CollatzShadowing.WeightedCounting (64s)
+✔ [3311/3373] Built CollatzShadowing.TowerParameter (64s)
+✔ [3312/3404] Built CollatzShadowing.Basic (100s)
+✔ [3314/3404] Built CollatzShadowing.EpisodeInventory (137s)
+✔ [3315/3404] Built CollatzShadowing.CapacityAllocation (72s)
+⚠ [3316/3404] Built CollatzShadowing.RelativeMassFlow (72s)
+warning: CollatzShadowing/RelativeMassFlow.lean:64:0: `sum_card_disjoint_le` does not use the following hypothesis in its type:
+  • [DecidableEq β] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: CollatzShadowing/RelativeMassFlow.lean:79:0: `disjoint_block_flow_budget` does not use the following hypothesis in its type:
+  • [DecidableEq β] (#4)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+✔ [3317/3410] Built CollatzShadowing.FiniteOrbitTransfer (202s)
+✔ [3318/3410] Built CollatzShadowing.TraceDensityBridge (202s)
+✔ [3319/3410] Built CollatzShadowing.SpineDispersion (202s)
+✔ [3323/3410] Built CollatzShadowing.WeakBridge (202s)
+✔ [3324/3412] Built CollatzShadowing.Operator (119s)
+✔ [3325/3412] Built CollatzShadowing.Phantom (101s)
+✔ [3326/3412] Built CollatzShadowing.Syracuse2Adic (101s)
+✔ [3327/3416] Built CollatzShadowing.LogFloor.GapReflectedData (38s)
+✔ [3328/3434] Built CollatzShadowing.MarkedSection (112s)
+ℹ [3367/3472] Built CollatzShadowing.LogFloor.Rows (47s)
+info: CollatzShadowing/LogFloor/Rows.lean:142:0: 'CollatzShadowing.LogFloor.row_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Rows.lean:143:0: 'CollatzShadowing.LogFloor.row_zero_of_three_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Rows.lean:144:0: 'CollatzShadowing.LogFloor.row_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Rows.lean:145:0: 'CollatzShadowing.LogFloor.row_class_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Rows.lean:146:0: 'CollatzShadowing.LogFloor.row_class_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Rows.lean:147:0: 'CollatzShadowing.LogFloor.invEdge_one_neg_one' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/Rows.lean:148:0: 'CollatzShadowing.LogFloor.row_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Rows.lean:149:0: 'CollatzShadowing.LogFloor.row_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Rows.lean:150:0: 'CollatzShadowing.LogFloor.row_le_geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3369/3472] Built CollatzShadowing.LogFloor.PortalExponents (77s)
+info: CollatzShadowing/LogFloor/PortalExponents.lean:108:0: 'CollatzShadowing.LogFloor.exists_power_two_unit_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/PortalExponents.lean:109:0: 'CollatzShadowing.LogFloor.exists_portal_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3370/3472] Built CollatzShadowing.Auxiliary (112s)
+✔ [3371/3472] Built CollatzShadowing.EpisodeGraph (148s)
+ℹ [3373/3472] Built CollatzShadowing.LogFloor.GapPotential (113s)
+info: CollatzShadowing/LogFloor/GapPotential.lean:90:0: 'CollatzShadowing.LogFloor.criticalPotentialCoeff_bounds' depends on axioms: [propext, Quot.sound]
+info: CollatzShadowing/LogFloor/GapPotential.lean:91:0: 'CollatzShadowing.LogFloor.criticalPotential_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GapPotential.lean:92:0: 'CollatzShadowing.LogFloor.criticalPotential_mono_in_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GapPotential.lean:93:0: 'CollatzShadowing.LogFloor.gridBound_le_criticalPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3374/3472] Built CollatzShadowing.LogFloor.CriticalTreeGridData (170s)
+warning: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:157:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:177:0: 'CollatzShadowing.LogFloor.TreeGridData.gridStep0' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:185:0: 'CollatzShadowing.LogFloor.TreeGridData.gridStep1' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:193:0: 'CollatzShadowing.LogFloor.TreeGridData.gridStep2' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:201:0: 'CollatzShadowing.LogFloor.TreeGridData.gridStep3' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:209:0: 'CollatzShadowing.LogFloor.TreeGridData.gridStep4' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:217:0: 'CollatzShadowing.LogFloor.TreeGridData.gridStep5' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:232:0: 'CollatzShadowing.LogFloor.TreeGridData.gridStep6' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:268:0: 'CollatzShadowing.LogFloor.TreeGridData.gridStep7' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:360:0: 'CollatzShadowing.LogFloor.TreeGridData.gridStep8' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:634:0: 'CollatzShadowing.LogFloor.TreeGridData.gridStep9' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:649:0: 'CollatzShadowing.LogFloor.TreeGridData.gridEarly' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/CriticalTreeGridData.lean:923:0: 'CollatzShadowing.LogFloor.TreeGridData.gridInitialization' depends on axioms: [propext]
+⚠ [3375/3472] Built CollatzShadowing.LogFloor.RowMaximum (123s)
+warning: CollatzShadowing/LogFloor/RowMaximum.lean:344:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: CollatzShadowing/LogFloor/RowMaximum.lean:379:0: 'CollatzShadowing.LogFloor.row_lt_of_gap_and_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/RowMaximum.lean:380:0: 'CollatzShadowing.LogFloor.critical_row_lt_five_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/RowMaximum.lean:381:0: 'CollatzShadowing.LogFloor.prefix_admissible_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/RowMaximum.lean:382:0: 'CollatzShadowing.LogFloor.prefix_endpoint_congr' depends on axioms: [propext, Quot.sound]
+info: CollatzShadowing/LogFloor/RowMaximum.lean:383:0: 'CollatzShadowing.LogFloor.row_le_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/RowMaximum.lean:384:0: 'CollatzShadowing.LogFloor.row_type_two_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/RowMaximum.lean:385:0: 'CollatzShadowing.LogFloor.sup_row_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3376/3472] Built CollatzShadowing.Shadowing (31s)
+✔ [3377/3472] Built CollatzShadowing.CollatzBridge (163s)
+✔ [3378/3472] Built CollatzShadowing.Generated.K16S16KSCC (29s)
+ℹ [3379/3472] Built CollatzShadowing.LogFloor.ReflectedRows (34s)
+info: CollatzShadowing/LogFloor/ReflectedRows.lean:126:0: 'CollatzShadowing.LogFloor.reflected_row_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/ReflectedRows.lean:127:0: 'CollatzShadowing.LogFloor.reflectedK_mono_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/ReflectedRows.lean:128:0: 'CollatzShadowing.LogFloor.reflectedK_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/ReflectedRows.lean:129:0: 'CollatzShadowing.LogFloor.reflected_geometric_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3380/3472] Built CollatzShadowing.Bound (148s)
+⚠ [3381/3472] Built CollatzShadowing.LogFloor.GapCertificate (60s)
+warning: CollatzShadowing/LogFloor/GapCertificate.lean:151:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: CollatzShadowing/LogFloor/GapCertificate.lean:155:0: 'CollatzShadowing.LogFloor.reflected_height_ratio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GapCertificate.lean:156:0: 'CollatzShadowing.LogFloor.row_le_of_grid_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GapCertificate.lean:157:0: 'CollatzShadowing.LogFloor.row_le_of_recurrence_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GapCertificate.lean:158:0: 'CollatzShadowing.LogFloor.critical_reflected_rows_arithmetic' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/GapCertificate.lean:159:0: 'CollatzShadowing.LogFloor.critical_reflected_four_arithmetic' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/GapCertificate.lean:160:0: 'CollatzShadowing.LogFloor.critical_gap_rational_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3382/3472] Built CollatzShadowing.NoInfinite (58s)
+✔ [3383/3472] Built CollatzShadowing.CycleConstraints (60s)
+✔ [3384/3472] Built CollatzShadowing.TwoSeed (59s)
+⚠ [3385/3472] Built CollatzShadowing.LogFloor.Operator (60s)
+warning: CollatzShadowing/LogFloor/Operator.lean:37:10: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+info: CollatzShadowing/LogFloor/Operator.lean:65:0: 'CollatzShadowing.LogFloor.K_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Operator.lean:66:0: 'CollatzShadowing.LogFloor.K_term_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Operator.lean:67:0: 'CollatzShadowing.LogFloor.K_two_terms_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Operator.lean:68:0: 'CollatzShadowing.LogFloor.actual_connector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Operator.lean:69:0: 'CollatzShadowing.LogFloor.parent_eq_of_syracuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3386/3472] Built CollatzShadowing.WeightedVisits (57s)
+✔ [3387/3472] Built CollatzShadowing.CancellationTower (56s)
+✔ [3388/3472] Built CollatzShadowing.ShortcutCoverage (64s)
+✔ [3389/3472] Built CollatzShadowing.Generated.A0ReturnBranches (68s)
+✔ [3390/3472] Built CollatzShadowing.A0InfiniteSubfamily (136s)
+✔ [3391/3472] Built CollatzShadowing.PrecisionTax (136s)
+✔ [3392/3472] Built CollatzShadowing.SyracuseSingularity (136s)
+✔ [3393/3472] Built CollatzShadowing.SwitchingPrecision (138s)
+⚠ [3394/3472] Built CollatzShadowing.LogFloor.ReflectedTailBound (138s)
+warning: CollatzShadowing/LogFloor/ReflectedTailBound.lean:149:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: CollatzShadowing/LogFloor/ReflectedTailBound.lean:180:0: 'CollatzShadowing.LogFloor.reflected_child_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/ReflectedTailBound.lean:181:0: 'CollatzShadowing.LogFloor.reflected_child_modEq' depends on axioms: [propext]
+info: CollatzShadowing/LogFloor/ReflectedTailBound.lean:182:0: 'CollatzShadowing.LogFloor.reflected_child_potential_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/ReflectedTailBound.lean:183:0: 'CollatzShadowing.LogFloor.critical_reflected_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3395/3472] Built CollatzShadowing.Generated.K16S16KLB6DeterministicCW (153s)
+ℹ [3396/3472] Built CollatzShadowing.LogFloor.GapTransfer (119s)
+info: CollatzShadowing/LogFloor/GapTransfer.lean:83:0: 'CollatzShadowing.LogFloor.critical_gap_of_head_and_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GapTransfer.lean:84:0: 'CollatzShadowing.LogFloor.critical_gap_of_reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3397/3472] Built CollatzShadowing.Generated.K16S16KDeterministicCW (312s)
+✔ [3398/3472] Built CollatzShadowing.Generated.K16S16KLB5DeterministicCW (313s)
+✔ [3399/3472] Built CollatzShadowing.Generated.K16S16KCWSmoke (226s)
+✔ [3400/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWData (303s)
+ℹ [3401/3472] Built CollatzShadowing.LogFloor.GridTransfer (206s)
+info: CollatzShadowing/LogFloor/GridTransfer.lean:158:0: 'CollatzShadowing.LogFloor.critical_row_le_integer_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GridTransfer.lean:159:0: 'CollatzShadowing.LogFloor.critical_initial_of_representatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3402/3472] Built CollatzShadowing.Generated.K16S16KExactCWSummary (348s)
+✔ [3403/3472] Built CollatzShadowing.Generated.T10J32HighBitTail (367s)
+✔ [3404/3472] Built CollatzShadowing.Generated.T10CriticalSymbolic (433s)
+ℹ [3405/3472] Built CollatzShadowing.LogFloor.Necessity (268s)
+info: CollatzShadowing/LogFloor/Necessity.lean:266:0: 'CollatzShadowing.LogFloor.finite_two_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3406/3472] Built CollatzShadowing.LogFloor.Green (315s)
+info: CollatzShadowing/LogFloor/Green.lean:548:0: 'CollatzShadowing.LogFloor.critical_head_power_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:549:0: 'CollatzShadowing.LogFloor.critical_middle_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:550:0: 'CollatzShadowing.LogFloor.discounted_affine_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:551:0: 'CollatzShadowing.LogFloor.critical_Green_cap_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:552:0: 'CollatzShadowing.LogFloor.affine_path_log_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:553:0: 'CollatzShadowing.LogFloor.affine_path_shifted_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:554:0: 'CollatzShadowing.LogFloor.critical_theta_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:555:0: 'CollatzShadowing.LogFloor.repeated_hit_has_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:556:0: 'CollatzShadowing.LogFloor.fixed_source_return_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:557:0: 'CollatzShadowing.LogFloor.critical_path_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:558:0: 'CollatzShadowing.LogFloor.exponent_one_run_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:559:0: 'CollatzShadowing.LogFloor.power_tilted_min_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:560:0: 'CollatzShadowing.LogFloor.K_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:561:0: 'CollatzShadowing.LogFloor.green_first_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:562:0: 'CollatzShadowing.LogFloor.le_green' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:563:0: 'CollatzShadowing.LogFloor.K_green' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Green.lean:564:0: 'CollatzShadowing.LogFloor.green_superharmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3407/3472] Built CollatzShadowing.SiblingBasins (285s)
+✔ [3408/3472] Built CollatzShadowing.CycleMinimumProduct (261s)
+✔ [3409/3472] Built CollatzShadowing.FirstBarrier (285s)
+✔ [3410/3472] Built CollatzShadowing.WeightedWords (266s)
+✔ [3411/3472] Built CollatzShadowing.CycleRotation (291s)
+✔ [3412/3472] Built CollatzShadowing.DescentCertificate (279s)
+✔ [3413/3472] Built CollatzShadowing.SectionCoverage (274s)
+✔ [3414/3472] Built CollatzShadowing.PrefixOptimality (240s)
+✔ [3415/3472] Built CollatzShadowing.ThreeTraceObstruction (245s)
+✔ [3416/3472] Built CollatzShadowing.PrecisionTemplates (146s)
+✔ [3417/3472] Built CollatzShadowing.AffineTraceGraph (216s)
+✔ [3418/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows13 (146s)
+⚠ [3419/3472] Built CollatzShadowing.LogFloor.ReflectedRepresentatives (150s)
+warning: CollatzShadowing/LogFloor/ReflectedRepresentatives.lean:125:8: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CollatzShadowing/LogFloor/ReflectedRepresentatives.lean:125:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+info: CollatzShadowing/LogFloor/ReflectedRepresentatives.lean:152:0: 'CollatzShadowing.LogFloor.criticalNormalizedTerm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/ReflectedRepresentatives.lean:153:0: 'CollatzShadowing.LogFloor.reflected_height_ratio_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/ReflectedRepresentatives.lean:154:0: 'CollatzShadowing.LogFloor.criticalNormalizedTerm_le_of_modEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/ReflectedRepresentatives.lean:155:0: 'CollatzShadowing.LogFloor.criticalReflectedTerm_eq_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/ReflectedRepresentatives.lean:156:0: 'CollatzShadowing.LogFloor.critical_reflected_le_of_trunc' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3420/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows12 (189s)
+✔ [3421/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows11 (184s)
+✔ [3422/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows10 (242s)
+✔ [3423/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows09 (231s)
+✔ [3424/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows08 (241s)
+✔ [3425/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows05 (320s)
+✔ [3426/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows06 (323s)
+✔ [3427/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows07 (324s)
+✔ [3428/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows04 (221s)
+ℹ [3429/3472] Built CollatzShadowing.LogFloor.SparseGrid (169s)
+info: CollatzShadowing/LogFloor/SparseGrid.lean:47:0: 'CollatzShadowing.LogFloor.sparse_grid_step_of_typeTwo' depends on axioms: [propext, Quot.sound]
+✔ [3430/3472] Built CollatzShadowing.Generated.K16S16KBridge (195s)
+⚠ [3431/3472] Built CollatzShadowing.LogFloor.LogNecessity (238s)
+warning: CollatzShadowing/LogFloor/LogNecessity.lean:190:8: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CollatzShadowing/LogFloor/LogNecessity.lean:190:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+info: CollatzShadowing/LogFloor/LogNecessity.lean:210:0: 'CollatzShadowing.LogFloor.critical_log_floor_littleO_necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/LogNecessity.lean:211:0: 'CollatzShadowing.LogFloor.critical_log_floor_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3432/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows03 (560s)
+✔ [3433/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows01 (559s)
+✔ [3434/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows02 (589s)
+✔ [3435/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCWRows00 (554s)
+ℹ [3436/3472] Built CollatzShadowing.LogFloor.GreenBounds (544s)
+info: CollatzShadowing/LogFloor/GreenBounds.lean:227:0: 'CollatzShadowing.LogFloor.power_head_bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GreenBounds.lean:228:0: 'CollatzShadowing.LogFloor.power_middle_log_bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GreenBounds.lean:229:0: 'CollatzShadowing.LogFloor.critical_head_bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GreenBounds.lean:230:0: 'CollatzShadowing.LogFloor.critical_middle_bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GreenBounds.lean:231:0: 'CollatzShadowing.LogFloor.critical_tail_bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3437/3472] Built CollatzShadowing.ExactCylinders (403s)
+✔ [3438/3472] Built CollatzShadowing.WordProductEnvelope (377s)
+✔ [3439/3472] Built CollatzShadowing.RootPoolBudget (368s)
+✔ [3440/3472] Built CollatzShadowing.WeightedPredecessors (278s)
+✔ [3441/3472] Built CollatzShadowing.QuadraticTransfer (249s)
+✔ [3442/3472] Built CollatzShadowing.SectionReturn (236s)
+✔ [3443/3472] Built CollatzShadowing.OrbitReciprocal (233s)
+ℹ [3444/3472] Built CollatzShadowing.LogFloor.CriticalGridInitialization (152s)
+info: CollatzShadowing/LogFloor/CriticalGridInitialization.lean:104:0: 'CollatzShadowing.LogFloor.critical_row_le_computed_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/CriticalGridInitialization.lean:105:0: 'CollatzShadowing.LogFloor.critical_initial_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/CriticalGridInitialization.lean:106:0: 'CollatzShadowing.LogFloor.critical_head_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3445/3472] Built CollatzShadowing.LogFloor.ReflectedFinite (167s)
+warning: CollatzShadowing/LogFloor/ReflectedFinite.lean:46:0: Please, add a comment explaining the need for modifying the maxHeartbeat limit, as in
+set_option maxHeartbeats 0 in
+-- reason for change
+...
+
+Note: This linter can be disabled with `set_option linter.style.maxHeartbeats false`
+info: CollatzShadowing/LogFloor/ReflectedFinite.lean:323:0: '_private.CollatzShadowing.LogFloor.ReflectedFinite.0.CollatzShadowing.LogFloor.ReflectedCertificate.rows_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/ReflectedFinite.lean:324:0: '_private.CollatzShadowing.LogFloor.ReflectedFinite.0.CollatzShadowing.LogFloor.ReflectedCertificate.four_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/ReflectedFinite.lean:325:0: 'CollatzShadowing.LogFloor.ReflectedCertificate.critical_reflected_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/ReflectedFinite.lean:326:0: 'CollatzShadowing.LogFloor.ReflectedCertificate.critical_reflected_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3446/3472] Built CollatzShadowing.Generated.T10J32HighBitTailCW (247s)
+✔ [3447/3472] Built CollatzShadowing.TowerSuffix (234s)
+✔ [3448/3472] Built CollatzShadowing.LastExponentTransport (217s)
+✔ [3449/3472] Built CollatzShadowing.SiblingPool (181s)
+✔ [3450/3472] Built CollatzShadowing.NonreturnCounting (181s)
+✔ [3451/3472] Built CollatzShadowing.IntegerAtomTilt (192s)
+✔ [3452/3472] Built CollatzShadowing.ReturnBlocks (175s)
+✔ [3453/3472] Built CollatzShadowing.FirstArrivalBudget (171s)
+⚠ [3454/3472] Built CollatzShadowing.SignedTransport (80s)
+warning: CollatzShadowing/SignedTransport.lean:25:51: unused variable `hy`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3455/3472] Built CollatzShadowing.JointAtomDictionary (80s)
+✔ [3456/3472] Built CollatzShadowing.QuadraticOccupation (99s)
+✔ [3457/3472] Built CollatzShadowing.FiniteHorizonBudget (83s)
+✔ [3458/3472] Built CollatzShadowing.AffinePositivity (98s)
+⚠ [3459/3472] Built CollatzShadowing.WordSurgery (98s)
+warning: CollatzShadowing/WordSurgery.lean:54:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+ℹ [3460/3472] Built CollatzShadowing.LogFloor.Tail (98s)
+info: CollatzShadowing/LogFloor/Tail.lean:314:0: 'CollatzShadowing.LogFloor.sourceOf_pos_and_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Tail.lean:315:0: 'CollatzShadowing.LogFloor.sourceOf_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Tail.lean:316:0: 'CollatzShadowing.LogFloor.sourceOf_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Tail.lean:317:0: 'CollatzShadowing.LogFloor.depthApply_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Tail.lean:318:0: 'CollatzShadowing.LogFloor.fixed_target_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3461/3472] Built CollatzShadowing.BoundedSlopeCatalogue (86s)
+✔ [3462/3472] Built CollatzShadowing.TwoEditSparsity (52s)
+ℹ [3463/3472] Built CollatzShadowing.LogFloor.GreenPaths (55s)
+info: CollatzShadowing/LogFloor/GreenPaths.lean:209:0: 'CollatzShadowing.LogFloor.inverse_word_forward_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GreenPaths.lean:210:0: 'CollatzShadowing.LogFloor.K_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GreenPaths.lean:211:0: 'CollatzShadowing.LogFloor.discounted_iter_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GreenPaths.lean:212:0: 'CollatzShadowing.LogFloor.discounted_depth_eq_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GreenPaths.lean:213:0: 'CollatzShadowing.LogFloor.pathMass_le_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GreenPaths.lean:214:0: 'CollatzShadowing.LogFloor.discounted_depth_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3464/3472] Built CollatzShadowing (57s)
+⚠ [3466/3472] Built CollatzShadowing.LogFloor.CriticalBound (63s)
+warning: CollatzShadowing/LogFloor/CriticalBound.lean:63:8: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CollatzShadowing/LogFloor/CriticalBound.lean:63:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CollatzShadowing/LogFloor/CriticalBound.lean:148:49: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: CollatzShadowing/LogFloor/CriticalBound.lean:178:0: 'CollatzShadowing.LogFloor.discounted_green_tail_le_of_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/CriticalBound.lean:179:0: 'CollatzShadowing.LogFloor.power_depth_bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/CriticalBound.lean:180:0: 'CollatzShadowing.LogFloor.critical_green_lt_307' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3467/3472] Built CollatzShadowing.LogFloor.BoundedSufficiency (59s)
+warning: CollatzShadowing/LogFloor/BoundedSufficiency.lean:52:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: CollatzShadowing/LogFloor/BoundedSufficiency.lean:122:0: 'CollatzShadowing.LogFloor.critical_log_floor_bounded_sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3468/3472] Built CollatzShadowing.LogFloor.GreenPower (60s)
+info: CollatzShadowing/LogFloor/GreenPower.lean:222:0: 'CollatzShadowing.LogFloor.power_green_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3469/3472] Built CollatzShadowing.LogFloor.GreenDecay (41s)
+warning: CollatzShadowing/LogFloor/GreenDecay.lean:163:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: CollatzShadowing/LogFloor/GreenDecay.lean:332:0: 'CollatzShadowing.LogFloor.critical_log_floor_littleO_sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/GreenDecay.lean:333:0: 'CollatzShadowing.LogFloor.green_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GreenDecay.lean:334:0: 'CollatzShadowing.LogFloor.green_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GreenDecay.lean:335:0: 'CollatzShadowing.LogFloor.green_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/GreenDecay.lean:336:0: 'CollatzShadowing.LogFloor.finite_source_green_eventually_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/GreenDecay.lean:337:0: 'CollatzShadowing.LogFloor.green_fixed_source_eventually_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/GreenDecay.lean:338:0: 'CollatzShadowing.LogFloor.green_eventually_small_of_critical_domination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3470/3472] Built CollatzShadowing.LogFloor.Main (57s)
+info: CollatzShadowing/LogFloor/Main.lean:85:0: 'CollatzShadowing.LogFloor.critical_log_floor_iff_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Main.lean:86:0: 'CollatzShadowing.LogFloor.critical_log_floor_decay_iff_of_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/Main.lean:87:0: 'CollatzShadowing.LogFloor.critical_power_weight_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3471/3472] Built CollatzShadowing.LogFloor.CertifiedGap (64s)
+info: CollatzShadowing/LogFloor/CertifiedGap.lean:39:0: 'CollatzShadowing.LogFloor.critical_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/CertifiedGap.lean:40:0: 'CollatzShadowing.LogFloor.critical_log_floor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/CertifiedGap.lean:41:0: 'CollatzShadowing.LogFloor.critical_log_floor_decay_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3472/3472] Built CollatzShadowing.LogFloor.Complements (71s)
+warning: CollatzShadowing/LogFloor/Complements.lean:100:10: `Real.rpow_le_rpow_of_exponent_nonpos` has been deprecated: Use `Real.rpow_le_rpow_of_nonpos` instead
+warning: CollatzShadowing/LogFloor/Complements.lean:155:10: `Real.rpow_le_rpow_of_exponent_nonpos` has been deprecated: Use `Real.rpow_le_rpow_of_nonpos` instead
+warning: CollatzShadowing/LogFloor/Complements.lean:161:6: `Real.rpow_le_rpow_of_exponent_nonpos` has been deprecated: Use `Real.rpow_le_rpow_of_nonpos` instead
+info: CollatzShadowing/LogFloor/Complements.lean:178:0: 'CollatzShadowing.LogFloor.critical_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Complements.lean:179:0: 'CollatzShadowing.LogFloor.critical_power_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CollatzShadowing/LogFloor/Complements.lean:180:0: 'CollatzShadowing.LogFloor.critical_log_floor_bounded_sufficient_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/Complements.lean:181:0: 'CollatzShadowing.LogFloor.critical_log_floor_littleO_sufficient_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CollatzShadowing/LogFloor/Complements.lean:182:0: 'CollatzShadowing.LogFloor.power_floor_lower_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3472 jobs).
+lake build CollatzShadowing CollatzShadowing.LogFloor.Complements  4352.65s user 1745.42s system 193% cpu 52:29.83 total
+EXIT=0
+Wed Dec  2 15:51:35 CET 2026

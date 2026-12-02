@@ -18,9 +18,12 @@ orbit to its first later hit, or to its first descent below the source.
 A return to the parameter $t^*$ contributes the weight $2^{-\delta}$,
 $\delta=\operatorname{bitlen}(t^*)-\operatorname{bitlen}(t)$. Rows are
 normalised by the number of sources in a state; a state is the capped
-valuation $\nu_2(t)$, the odd part of $t$ modulo four, and a hit counter
-modulo four. The counter only cycles one reduced matrix through four
-copies and does not change the spectral radius.
+valuation $\min(\nu_2(t),C)$ for a fixed cap $C$, the odd part of $t$
+modulo four, and a hit counter modulo four. Thus the valuations $v\ge C$
+form one aggregated state for each odd part. The counter only cycles one
+reduced matrix through four copies and does not change the spectral
+radius. The single source $t=0$ has density zero and is ignored in the
+limit.
 
 Two return rules occur. The \emph{pure} rule uses the first later hit.
 The original script used a ``best-shadow'' rule, which can record a
@@ -48,10 +51,13 @@ converge to
 \item On a source class modulo $2^s$ all of whose compatible return words
 have $\beta\ge s$, every arrival residue modulo $2^j$ has the same limiting
 share $2^{-j}$, for counts and for weights.
-\item The reduced limit matrix is the rank-one matrix $a\,\pi^{\mathsf T}$,
-where $\pi(v,o)=2^{-v-2}$ for odd part $o\in\{1,3\}$ and $a$ is the vector
-of conditional mean return weights. Its only nonzero eigenvalue is
-$\pi^{\mathsf T}a=\rho_\infty$.
+\item The reduced limit matrix is the rank-one matrix $a\,\pi^{\mathsf T}$.
+Here, for each odd part $o\in\{1,3\}$, $\pi(v,o)=2^{-v-2}$ for an exact
+valuation $v<C$ and $\pi(C,o)=\sum_{v\ge C}2^{-v-2}=2^{-C-1}$ for the
+aggregated state, so that $\pi$ is the limiting density of the states;
+and $a$ is the vector of conditional mean return weights, the entry of an
+aggregated state being the density-weighted mean over its exact
+valuations. Its only nonzero eigenvalue is $\pi^{\mathsf T}a=\rho_\infty$.
 \end{enumerate}
 \end{theorem}
 
@@ -104,8 +110,12 @@ refined states: directly for the 76 classes with $v<38$, and for
 $v\ge38$ because all such sources share the first 26 exponents of $103$
 (total 42, and $2^{42}>3^{26}$), which excludes a return. Taking the
 arrival class $t^*\equiv2^vo\pmod{2^{v+2}}$ gives the row factorisation
-of part~4, and averaging the row factor against the source density gives
-the eigenvalue.
+for exact valuations. Summing the arrival shares over $v\ge C$ gives the
+column of an aggregated state, and the row of an aggregated source state
+is the density-weighted mean of the rows of its exact valuations, which
+all have the same arrival law. This is part~4; averaging the row factor
+against the source density gives the eigenvalue, which is therefore the
+same with or without aggregation.
 \end{proof}
 
 The independence in part~3 is with respect to a source \emph{class}.
@@ -118,6 +128,11 @@ Truncating the series at $k=394$ gives
 \[
  \rho_\infty\approx0.030795205,\qquad p\approx0.104903753 .
 \]
+The omitted part of either series is at most the density mass of the
+prefixes still alive at the truncation, because the exponent weights
+$2^{-e}$ sum to at most one and every return word has
+$3^{-k}<2^{-\beta}$. That mass is below $10^{-16}$ (computed in
+floating point).
 The spectral radius obtained by direct iteration of the sampled matrix is
 as follows; these are finite executable checks.
 \begin{center}\small
@@ -129,10 +144,13 @@ $T$ & best-shadow rule (stored in v3) & best-shadow rule (replay) & pure rule (r
 14 & 0.030297 & 0.030297 & \\
 16 & 0.030261 & 0.030261 & 0.030438\\
 18 & & & 0.030742\\
+20 & & & 0.030805\\
 \bottomrule
 \end{tabular}
 \end{center}
-The two pure-rule values are below $\rho_\infty$ and increasing. The exact partial
+The pure-rule values are not monotone in $T$ and need not stay below
+the limit: the value at $T=20$ exceeds $\rho_\infty$ by about $10^{-5}$.
+The theorem asserts convergence, not a one-sided approach. The exact partial
 sum of the series over return times at most ten is $1388/59049$.
 
 \subsection{Scope}

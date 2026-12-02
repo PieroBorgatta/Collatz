@@ -1,0 +1,11 @@
+EXTERNAL_ATOM_ROOT_OK|SyracuseReport.main_theorem_A|[propext, Classical.choice, Quot.sound]
+EXTERNAL_ATOM_ROOT_OK|SyracuseReport.atom_floor|[propext, Classical.choice, Quot.sound]
+EXTERNAL_ATOM_ROOT_OK|SyracuseReport.positive_syracuse_cylinder|[propext, Classical.choice, Quot.sound]
+EXTERNAL_ATOM_ROOT_OK|SyracuseReport.paper_thm_construction|[propext, Classical.choice, Quot.sound]
+EXTERNAL_ATOM_ROOT_OK|SyracuseReport.paper_thm_mixing|[propext, Classical.choice, Quot.sound]
+EXTERNAL_ATOM_ROOT_OK|SyracuseReport.syracuseLaw_eq_syracPMF|[propext, Classical.choice, Quot.sound]
+EXTERNAL_ATOM_AUDIT_OK|6 roots; explicit actual-law atom contract; standard axioms only
+real 84.21
+user 1.96
+sys 7.42
+exit=0

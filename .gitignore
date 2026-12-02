@@ -77,3 +77,9 @@ lean/lakefile.olean
 # Version 7 release: retain verification evidence, omit TeX intermediates.
 notes/v7_release_2026-11-16/build/
 !notes/v7_release_2026-11-16/verification/*.log
+
+# v8 release records referenced by paper/zenodo_v8_manifest.json
+!notes/v8_release_2026-12-02/verification/*.log
+!notes/post_v7_verification_2026-12-01/verification/lean/T10CriticalSymbolicComplete.build.log
+!notes/post_v7_verification_2026-12-01/verification/atom_closure_build/C_ExternalAtomAudit.final.log
+!collatz_53_phantom_cycle_summary.csv

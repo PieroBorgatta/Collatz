@@ -16,7 +16,7 @@ manifest identifies the release bytes; a branch name does not.
 
 - All **119 canonical Lean source files**: the umbrella module and
   `lean/CollatzShadowing/**/*.lean`, with the Lake and toolchain pins.
-  The 31 modules in `lean/CollatzShadowing/LogFloor/` are new. They are
+  The 29 modules in `lean/CollatzShadowing/LogFloor/` are new. They are
   not imported by the umbrella module; build them with
   `lake build CollatzShadowing.LogFloor.Complements`.
 - The v8 paper source, its three section files and the publication
@@ -42,9 +42,25 @@ complements in `Complements.lean`, and the finite matrix bounds.
 **External:** the atom floor (replayed, not a result of this project) and
 the results credited to Mahler and Weaver.
 
-Some finite-check scripts read data tables of the full repository
-(<https://github.com/PieroBorgatta/Collatz>) and are included as source
-records; they do not all run from the extracted archive alone. The
+The four data tables read by the return-operator replays are included
+at their repository paths, so these commands run from the extracted
+archive root:
+
+```sh
+V=notes/post_v7_verification_2026-12-01/verification
+python3 -B $V/renewal_series.py 400
+python3 -B $V/renewal_structure_check.py --T 16,18,20 --rule pure
+python3 -B $V/exact_phase_matrices.py --out /tmp/t10_edges_complete.csv
+python3 -B $V/check_markov_A2.py
+```
+
+The standalone certificate for the complete `T = 10` matrix is not part
+of the library build. After building the library, check it from `lean/`:
+
+```sh
+lake env lean --threads=1 ../notes/post_v7_verification_2026-12-01/verification/lean/T10CriticalSymbolicComplete.lean
+```
+ The
 archive contains no dependency cache, no downloaded external paper, no
 Italian historical note and no earlier paper PDF.
 
