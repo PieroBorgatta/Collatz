@@ -341,3 +341,22 @@ aggiunti due, entrambi sistemati:
 - Zenodo, bozza `24752680`: PDF e zip sostituiti (MD5 confrontati), salvata.
   **Non pubblicata**: la pubblicazione resta a Piero, che ha chiesto
   espressamente di non pubblicare.
+
+## 16. Terza revisione indipendente (2 dicembre, notte) — stato corrente
+
+Quattro correzioni di formulazione, tutte applicate:
+
+- Abstract e descrizione Zenodo: rango uno per la matrice **ridotta**; il
+  limite completo con il contatore ha rango quattro, stesso raggio spettrale
+  (aggiunto anche un capoverso dopo il teorema).
+- Teorema di rinnovo, punto 3: enunciato con le masse (`M_r = 2^(−j) M`),
+  valido anche per le classi senza ritorni.
+- Nuova Osservazione dopo la sezione 2: la dimostrazione su carta dà i
+  pavimenti di potenza per `1 ≤ σ < 1+θ`, `θ ≈ 0,06418` (ricalcolato);
+  Lean copre fino a `17/16`. Domanda aperta riformulata.
+- Errata v3: le 48 entrate omesse pesano `67/256`, cioè il 14,65% di
+  `3659/2048`.
+- PDF 159.653 byte; zip 841.499 byte, SHA-256 `a9eadf5a…3c5b`, rigenerato
+  identico da clone pulito. Commit `31ad3a4` + questa nota. Nessun push.
+- Zenodo, bozza `24752680`: file e descrizione sostituiti, MD5 confrontati,
+  salvata. **Non pubblicata.**
