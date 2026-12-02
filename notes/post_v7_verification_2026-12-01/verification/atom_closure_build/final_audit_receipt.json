@@ -1,0 +1,28 @@
+{
+ "written_at_utc": "2026-12-02T01:01:26.774252+00:00",
+ "note": "Addendum written by hand after the driver finished. The driver's receipt.json keeps stale fields from the 17 Nov stop (status, accepted_successful_module_count, target_roots_checked); this file records the actual final state.",
+ "driver_receipt_sha256": "46b8b78c43c3b85bf87906d042261176369a774754e042681372cfd09ad496d5",
+ "modules_total": 323,
+ "modules_returncode_0": 323,
+ "sum_module_seconds": 23764.8,
+ "commit": "17e43a340f22ccc0cbd7063a0862a93f72373979",
+ "mathlib_commit": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+ "lean": "Lean (version 4.30.0-rc2, arm64-apple-darwin24.6.0, commit 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc, Release)",
+ "audit_source": "notes/post_v7_research_2026-11-17/verification/C_ExternalAtomAudit.lean",
+ "audit_source_sha256": "192f750c08e19c53ba1bfa7e2809adf905935b3d95874ebabb2cfb163ddf8558",
+ "audit_log": "C_ExternalAtomAudit.final.log",
+ "audit_log_sha256": "0cf76962fd7177853e19af1927289597e4732ce430f97cd5d5fdbf8d21f8631b",
+ "audit_exit_code": 0,
+ "roots_checked": 6,
+ "axioms_allowed": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "limits": [
+  "Mathlib and dependencies not rebuilt: prebuilt .olean cache from 17 Nov used",
+  "no independent kernel re-check (lean4checker) run",
+  "three resume segments; each resume re-verified source and olean hashes of the accepted prefix",
+  "the match between SyracuseReport.syracuseLaw and the law used in v7 was read, not machine-checked locally"
+ ]
+}
