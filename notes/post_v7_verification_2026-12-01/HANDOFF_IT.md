@@ -289,3 +289,23 @@ consultate (elenco)", mai "nuovo".
 - Piccole differenze note: il testo in `paper/zenodo_v8_description.html`
   è una prima stesura; quello nella bozza Zenodo è la versione usata.
   `lean/.lake/build_before_clean_2026-12-02` si può eliminare.
+
+## 13. Revisione indipendente e correzioni a v8 (2 dicembre, tarda sera) — stato corrente
+
+Una seconda AI ha riletto v8 in sola lettura. Punti confermati e corretti:
+
+- `LogFloor` ha **29** moduli, non 31 (corretto in articolo, README, descrizione
+  Zenodo; il messaggio del commit `322f6e3` resta sbagliato e i §9, §11 sopra
+  dicono ancora 30/31).
+- Teorema di rinnovo: ora enuncia lo stato accorpato `v ≥ C` (massa `2^(−C−1)`).
+- Abstract e descrizione: il teorema vale per la regola "pure first return".
+- Numerica: aggiunta la riga `T = 20` (0,030805, **sopra** ρ∞, ricalcolata) e
+  la stima della coda `< 10⁻¹⁶` (massa di densità dei prefissi vivi, in
+  virgola mobile; `renewal_series.py` la stampa).
+- Riproducibilità: i log e le quattro tabelle di ingresso sono ora tracciati
+  da git e nello zip. Verificato da clone pulito: zip rigenerato identico
+  (SHA-256 `0e571864…0b62`, 838.132 byte, 166 file + manifest) e i quattro
+  replay passano.
+- Commit: `5cc1b8a`, `ea4d802`. Nessun push.
+- Zenodo, bozza `24752680`: file sostituiti (PDF 156.478 byte, zip 838.132
+  byte, MD5 confrontati), descrizione aggiornata, salvata. **Non pubblicata.**
