@@ -270,3 +270,22 @@ consultate (elenco)", mai "nuovo".
   eseguire `lake env lean ../notes/v8_release_2026-12-02/verification/LogFloorAxiomAudit.lean`
   salvando l'uscita in `logfloor_axioms.log`, scrivere `release_receipt.json`,
   poi `python3 scripts/build_zenodo_v8_bundle.py`, commit, caricamento.
+
+## 12. Rilascio v8 — stato finale del 2 dicembre (sostituisce i "da fare" del §11)
+
+- Ricompilazione da zero riuscita: 3.472 job, esito 0, 52 minuti; log e
+  audit degli assiomi in `notes/v8_release_2026-12-02/verification/`.
+- Archivio: `collatz_spectral_reduction_v8_supplementary.zip` (820.764 byte,
+  SHA-256 `cc6dca92…81a4`, 161 membri; è ignorato da git, si rigenera con
+  `python3 scripts/build_zenodo_v8_bundle.py`). Manifest in
+  `paper/zenodo_v8_manifest.json`. PDF: 154.347 byte.
+- Commit locali: `322f6e3`, `e236283`. Nessun push.
+- Zenodo, bozza `24752680` (**non pubblicata**): caricati PDF e zip (MD5
+  confrontati con i file locali), titolo, versione 8.0.0, descrizione, 31
+  riferimenti, 8 parole chiave, licenza CC BY 4.0. Salvata.
+- Resta a Piero: rileggere il PDF per intero, poi premere "Publish".
+  Dopo la pubblicazione: aggiornare README (tabella versioni, badge DOI),
+  eventuale push e snapshot di CollatzShadowing — solo su sua richiesta.
+- Piccole differenze note: il testo in `paper/zenodo_v8_description.html`
+  è una prima stesura; quello nella bozza Zenodo è la versione usata.
+  `lean/.lake/build_before_clean_2026-12-02` si può eliminare.
