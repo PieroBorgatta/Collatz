@@ -113,7 +113,7 @@ def main() -> None:
         print(f"   k = {k:3d}   rho-term = {r:.10f}   density = {p:.10f}")
     print(f"rho_infinity  = sum 3^(-k)        = {rho:.9f}")
     print(f"p_return      = sum 2^(-(E-A))    = {p_ret:.9f}")
-    print(f"last rho-term = {last_term:.3e}; weight still alive (crude tail bound) = {alive:.3e}")
+    print(f"last rho-term = {last_term:.3e}; 3^(-k)-weight of prefixes still alive = {alive:.3e} (not a bound)")
     print(f"tail bound for both series (density mass of prefixes still alive) = {alive_density:.3e}")
     print("direct enumeration at T = 20 (renewal_structure_check.py --rule pure):")
     print("   mean weighted return 0.030825, spectral radius 0.030805, return fraction 0.104938")

@@ -106,9 +106,15 @@ in the given source class or disjoint from it. A congruence on $t^*$
 modulo $2^j$ restricts $u$ to one class modulo $2^j$, because $3^k$ is
 odd. This divides both limits on the cylinder by $2^j$, and the survival
 estimate permits summation. The hypothesis was checked exactly for the
-refined states: directly for the 76 classes with $v<38$, and for
-$v\ge38$ because all such sources share the first 26 exponents of $103$
-(total 42, and $2^{42}>3^{26}$), which excludes a return. Taking the
+refined states: directly for the 76 classes with $v<38$. For $v\ge38$
+there is no return at all. Such a source satisfies
+$n\equiv103\pmod{2^{46}}$, so it shares the first 26 Syracuse exponents of
+$103$, of total 42; the exponent sum through step 25 is 38. For $j\le25$
+its $j$-th iterate differs from that of $103$ by $3^j(n-103)/2^{E_j}$,
+a multiple of $2^{46-38}=256$. The iterates of $103$ at steps
+$1,\dots,25$ are not hits (exact check), hence neither are those of $n$.
+At step 26, $C_{26}\le52\cdot3^{25}<(2^{42}-3^{26})\,n$ gives
+$n_{26}<n$, a descent below the source, which ends the walk. Taking the
 arrival class $t^*\equiv2^vo\pmod{2^{v+2}}$ gives the row factorisation
 for exact valuations. Summing the arrival shares over $v\ge C$ gives the
 column of an aggregated state, and the row of an aggregated source state

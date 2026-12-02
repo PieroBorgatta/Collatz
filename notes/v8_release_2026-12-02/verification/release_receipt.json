@@ -30,7 +30,7 @@
     "exit_code": 0,
     "log": "notes/v8_release_2026-12-02/verification/latex_build.log",
     "pdf": "paper/collatz_spectral_reduction_v8.pdf",
-    "pdf_sha256": "2137c92926a82083c9d7bcebab844563da31b84159f27abd97406419baa356a1"
+    "pdf_sha256": "f230d29cecc58f82703d799066d54ade0992370938ffc91b6bcd9b4fc4bbc7f0"
   },
   "not_done": [
     "no independent kernel or external checker",
@@ -49,7 +49,10 @@
       "T=20 row and a tail bound added to the numerics",
       "replay input tables and the T=20 record added to the archive",
       "release logs un-ignored so the archive can be regenerated from a clean clone",
-      "first commit message corrected (29 modules); proof_source_baseline_commit updated to the rewritten commit, tree unchanged"
+      "first commit message corrected (29 modules); proof_source_baseline_commit updated to the rewritten commit, tree unchanged",
+      "second review: check_critical_log_floor.py added to the archive",
+      "renewal proof spells out the absence of returns before step 26 for v >= 38",
+      "series script no longer calls the 3^(-k)-weight a tail bound"
     ],
     "independent_review": "a second AI assistant re-read all pages, rebuilt the PDF from the archive, re-ran the axiom audit and the two arithmetic checks of the certificate"
   }

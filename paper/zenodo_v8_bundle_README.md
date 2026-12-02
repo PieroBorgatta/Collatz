@@ -54,6 +54,15 @@ python3 -B $V/exact_phase_matrices.py --out /tmp/t10_edges_complete.csv
 python3 -B $V/check_markov_A2.py
 ```
 
+The two arithmetic checks of the certificate at the tilt 103/200 also run
+from the archive root:
+
+```sh
+A=notes/post_v7_log_floor_v8_audit_2026-11-24/verification
+python3 -B $A/check_direct_tilt.py
+python3 -B $A/check_log_floor_independent.py
+```
+
 The standalone certificate for the complete `T = 10` matrix is not part
 of the library build. After building the library, check it from `lean/`:
 

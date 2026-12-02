@@ -42,6 +42,7 @@ STATIC_FILES = {
     "lean/lean-toolchain": "lean-build-pin",
     "notes/post_v7_log_floor_v8_audit_2026-11-24/PROOF_EN.md": "audited-proof-source",
     "notes/post_v7_log_floor_v8_audit_2026-11-24/AUDIT_EN.md": "english-proof-audit",
+    "notes/post_v7_research_2026-11-22/verification/check_critical_log_floor.py": "finite-check",
     "notes/post_v7_log_floor_v8_audit_2026-11-24/verification/check_direct_tilt.py": "finite-check",
     "notes/post_v7_log_floor_v8_audit_2026-11-24/verification/check_log_floor_chains.py": "finite-check",
     "notes/post_v7_log_floor_v8_audit_2026-11-24/verification/check_log_floor_independent.py": "finite-check",
