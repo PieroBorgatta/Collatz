@@ -415,3 +415,22 @@ Quattro correzioni di formulazione, tutte applicate:
 - Per il seguito: ogni correzione a v8 richiede una v9. L'estensione Lean
   dell'intervallo di σ oltre 17/16 e la ricerca del tilt massimo restano
   aperte; il secondo verificatore al tilt 0,515001 non è stato rieseguito qui.
+
+## 21. Dopo la pubblicazione: GitHub aggiornato (2 dicembre 2026) — stato corrente
+
+- **Collatz**: `main` e `codex/post-v7-research-2026-11-24` inviati a GitHub,
+  entrambi a `8915ab9` (più il commit di questa nota). Contengono i 51
+  commit post-v7, il rilascio v8, README, ricevuta di pubblicazione,
+  `scripts/published_pdf_checksums.json` e `check_published_pdfs.py` estesi
+  a v8, `lean/STATUS.md` con la nota v8.
+- **CollatzShadowing**: esportazione a partire da `8915ab9` (130 file, 118
+  moduli di libreria più l'entrypoint), README e PROVENANCE aggiornati,
+  inviato (`5b8ef1b`). Non è stata fatta una build separata dello
+  standalone: i file sono copie byte per byte dei sorgenti canonici.
+- Il verificatore congelato di v7 (`build_zenodo_v7_bundle.py --verify-only`)
+  dalla radice del repository ora fallisce perché si aspetta 90 file Lean:
+  va eseguito dall'archivio v7 estratto. Lo zip e il PDF di v7 sono intatti.
+- Il tag locale `backup-before-msg-fix-2026-12-02` e
+  `lean/.lake/build_before_clean_2026-12-02` (467 MB) sono eliminabili.
+- Da qui in poi vale di nuovo la regola: commit locali, niente push senza
+  richiesta.
