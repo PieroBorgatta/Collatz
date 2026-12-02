@@ -360,3 +360,14 @@ Quattro correzioni di formulazione, tutte applicate:
   identico da clone pulito. Commit `31ad3a4` + questa nota. Nessun push.
 - Zenodo, bozza `24752680`: file e descrizione sostituiti, MD5 confrontati,
   salvata. **Non pubblicata.**
+
+## 17. Ultimo controllo prima della pubblicazione (2 dicembre, notte) — stato corrente
+
+- Rilette a vista tutte le 15 pagine del PDF. Trovato e corretto un refuso
+  (`IsUnitOdd x` senza spazio, §3.1). Nessun altro difetto visibile.
+- PDF 159.657 byte (MD5 `ec588366…7daf`); zip 841.534 byte, SHA-256
+  `40b057ba…6831` (MD5 `93c5ae83…8a52`). Commit `0a993ff` + questa nota.
+- Zenodo, bozza `24752680`: file sostituiti, MD5 coincidenti, salvata.
+  **Non pubblicata.** Pronta per "Publish", che resta a Piero.
+- Dopo la pubblicazione (solo su richiesta): README (tabella versioni, badge
+  DOI), `publication_receipt.json`, push, snapshot CollatzShadowing.
