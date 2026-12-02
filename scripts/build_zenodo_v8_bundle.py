@@ -57,6 +57,7 @@ STATIC_FILES = {
     "scripts/phantom_taxonomy/high_bit_tail_edges_T10_j32.csv": "replay-input-data",
     "notes/post_v7_verification_2026-12-01/verification/gen_grid_gap_B5.py": "lean-certificate-generator",
     "notes/v8_release_2026-12-02/verification/renewal_T20_pure.txt": "recorded-finite-check",
+    "notes/v8_release_2026-12-02/verification/check_perturbed_tilt.py": "finite-check",
     "notes/post_v7_verification_2026-12-01/verification/renewal_series.py": "finite-check",
     "notes/post_v7_verification_2026-12-01/verification/check_markov_A2.py": "finite-check",
     "notes/post_v7_verification_2026-12-01/verification/exact_phase_matrices.py": "finite-check",

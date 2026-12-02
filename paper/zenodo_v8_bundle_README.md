@@ -61,7 +61,11 @@ from the archive root:
 A=notes/post_v7_log_floor_v8_audit_2026-11-24/verification
 python3 -B $A/check_direct_tilt.py
 python3 -B $A/check_log_floor_independent.py
+python3 -B notes/v8_release_2026-12-02/verification/check_perturbed_tilt.py
 ```
+
+The last command reruns the certificate at the slightly larger tilt
+515001/1000000 (Remark 2.1 of the paper).
 
 The standalone certificate for the complete `T = 10` matrix is not part
 of the library build. After building the library, check it from `lean/`:

@@ -23,8 +23,8 @@
   ],
   "paper_pdf": {
     "path": "paper/collatz_spectral_reduction_v8.pdf",
-    "bytes": 159634,
-    "sha256": "9fe8b549c2ab838a62965428467cd3bc48748d97bc7995e95defc40a0f1f7d39"
+    "bytes": 160589,
+    "sha256": "c02ddab3c22bd8b01134fffaacf9bf68a592f68f71ed029e457905fc21103daf"
   },
   "files": [
     {
@@ -940,6 +940,12 @@
       "sha256": "06651b212ef35a3e23d6bd9d6dafd63b4157131100a9a4b1feed8c6e5d7ebeb9"
     },
     {
+      "path": "notes/v8_release_2026-12-02/verification/check_perturbed_tilt.py",
+      "role": "finite-check",
+      "bytes": 1819,
+      "sha256": "02fc24628a0473e8fcd203a0de385422f4dbe080a46d44c15fd6e610ed2a6468"
+    },
+    {
       "path": "notes/v8_release_2026-12-02/verification/clean_build.log",
       "role": "recorded-clean-build",
       "bytes": 33817,
@@ -948,8 +954,8 @@
     {
       "path": "notes/v8_release_2026-12-02/verification/latex_build.log",
       "role": "recorded-paper-build",
-      "bytes": 848,
-      "sha256": "66fd92234b0099e7ed90368937e0aad2d5571f1e018e287129866aa82aac7210"
+      "bytes": 849,
+      "sha256": "79017ee838dab2f68ca227bd07d97b6d45f261a1e2d4a53dab1a64a5b076470a"
     },
     {
       "path": "notes/v8_release_2026-12-02/verification/logfloor_axioms.log",
@@ -960,8 +966,8 @@
     {
       "path": "notes/v8_release_2026-12-02/verification/release_receipt.json",
       "role": "release-verification-receipt",
-      "bytes": 3422,
-      "sha256": "6d51678b9850bb2f0f4e5fb411e4e9208754e0b46476fd4c28d626f8b1e4223e"
+      "bytes": 3549,
+      "sha256": "8b981c4dc9208a750e2495f62ec469d9584f312fe2ae67d7f3aa7d7b8751fb5f"
     },
     {
       "path": "notes/v8_release_2026-12-02/verification/renewal_T20_pure.txt",
@@ -972,8 +978,8 @@
     {
       "path": "paper/collatz_spectral_reduction_v8.tex",
       "role": "paper-source",
-      "bytes": 18663,
-      "sha256": "da5c83bac8b2be70af3b00fe537a999102d2e36773fbde5819c36df4aa65fc05"
+      "bytes": 19382,
+      "sha256": "6872758c2e4ef3a4d3f8c09e5a6aeadc041922ec0f7150ef792a5c591b648e80"
     },
     {
       "path": "paper/v8_sections/bibliography.tex",
@@ -996,8 +1002,8 @@
     {
       "path": "paper/zenodo_v8_bundle_README.md",
       "role": "archive-readme",
-      "bytes": 4306,
-      "sha256": "de8ff79ca3959451c02cfdc4fca9d2114bd33dee9553e623457f0e03c9705925"
+      "bytes": 4493,
+      "sha256": "b92ad8f6233bb2d10be58fa99e67d632026b5e6dccd82bdf8e276ea1335171c4"
     },
     {
       "path": "paper/zenodo_v8_description.html",
@@ -1014,8 +1020,8 @@
     {
       "path": "scripts/build_zenodo_v8_bundle.py",
       "role": "archive-builder-and-verifier",
-      "bytes": 18657,
-      "sha256": "b5c17c92bd3c7c749aa4fcdedd083bff05bf6d9d55936d0a6984a31e1d6bd052"
+      "bytes": 18745,
+      "sha256": "fde765af5ad34e1184b73c37854343c02ebde31b519a4583535cdd22f0293cdb"
     },
     {
       "path": "scripts/md_proof_to_tex.py",

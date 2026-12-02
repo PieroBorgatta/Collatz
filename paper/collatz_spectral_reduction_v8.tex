@@ -160,9 +160,21 @@ proof therefore gives the weight $h_\sigma$ and its upper bound on the
 whole range $1\le\sigma<1+\theta\approx1.06418$. The value
 $17/16=1.0625$ is the part of that range reached through the rational
 bound $\theta>1/16$; it is the range of the Lean declaration, and the
-wider range is a paper proof only. At $\sigma=1+\theta$ the estimate of the
-middle sum loses a logarithm. The matching lower order holds for every
-$\sigma\ge1$.
+wider range is a paper proof only.
+
+At a fixed tilt the estimate of the middle sum loses a logarithm at
+$\sigma=1+\theta$. But the weight $h_\sigma$ does not depend on the tilt:
+$z$ enters only through $\theta=\theta(z)$ and the row certificate
+(3)--(4). An exact rerun of that certificate at the larger tilt
+$z'=515001/10^6$, with the 27 coefficients multiplied by
+$100001/100000$ and all other constants unchanged, passes (finite
+executable check, \ttbr{notes/v8_release_2026-12-02/verification/check_perturbed_tilt.py}).
+Since $\theta(z')\approx0.0641842>\theta$, the same argument gives the
+upper bound for $1\le\sigma<1+\theta(z')$, which includes
+$\sigma=1+\theta(103/200)$. This extension is a paper proof resting on an
+exact finite check; it is not Lean-checked. The largest tilt that admits
+such a certificate was not determined. The matching lower order holds for
+every $\sigma\ge1$.
 \end{remark}
 
 \section{Lean formalization of Section~\ref{sec:log-floor}}
@@ -331,7 +343,7 @@ repository's \texttt{METHODOLOGY.md}.
 
 Open questions: an effective form of the necessity constants; the optimal
 range of $\sigma$ for the power-floor upper bound (Remark~\ref{rem:sigma-range}
-records the range reached at the tilt $103/200$); a
+records the ranges reached so far); a
 pointwise statement for the return operator; and, as before, any argument
 that excludes an exceptional integer orbit.
 
