@@ -1,5 +1,24 @@
 # Current mathematical status
 
+**Version 8 published, 2 December 2026:** the
+[manuscript](../paper/collatz_spectral_reduction_v8.pdf) and
+[release evidence](../notes/v8_release_2026-12-02/) add the 29 modules
+of `CollatzShadowing/LogFloor/`, for 119 canonical Lean files in all.
+They check the critical logarithmic criterion for Syracuse inverse
+weights (`critical_log_floor_iff`, `critical_log_floor_decay_iff` in
+`LogFloor/CertifiedGap.lean`), its numerical certificate `critical_gap`,
+and the complements in `LogFloor/Complements.lean`, with the axioms
+`propext`, `Classical.choice`, `Quot.sound` only. These modules are not
+imported by the umbrella module; build them with
+`lake build CollatzShadowing.LogFloor.Complements`. A build of the whole
+library from an empty project build directory completed 3472 jobs.
+The renewal formula for the critical return operator and the extension
+of the power-floor range beyond `17/16` are paper proofs, not Lean
+declarations. External inputs keep the labels fixed in the paper:
+results of other authors described below as "available" are external
+inputs that were read, not results of this project. Published at
+[doi:10.5281/zenodo.24752680](https://doi.org/10.5281/zenodo.24752680).
+
 **Version 7 published, 16 November 2026:** the English
 [manuscript](../paper/collatz_spectral_reduction_v7.pdf) and
 [release evidence](../notes/v7_release_2026-11-16/) bind the present
