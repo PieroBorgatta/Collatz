@@ -322,3 +322,22 @@ cambiato. Copia della catena precedente: tag locale
 `proof_source_baseline_commit` nel manifest, nel builder e nella ricevuta
 punta ora ad `a5fa29b…`; zip rigenerato (838.183 byte, SHA-256
 `a92187be…6aad`) e sostituito nella bozza Zenodo. PDF invariato.
+
+## 15. Seconda revisione indipendente e ritocchi (2 dicembre, notte) — stato corrente
+
+La seconda AI ha confermato risolti i rilievi della prima revisione e ne ha
+aggiunti due, entrambi sistemati:
+
+- Nello zip mancava `notes/post_v7_research_2026-11-22/verification/check_critical_log_floor.py`,
+  richiesto da `check_direct_tilt.py`: aggiunto. I due controlli del tilt
+  passano dall'archivio estratto.
+- Dimostrazione del rinnovo, `v ≥ 38`: ora spiega perché non ci sono ritorni
+  prima del passo 26 (iterate congrue a quelle di 103 modulo 256 fino al
+  passo 25, nessuna è un hit; al passo 26 discesa sotto la sorgente).
+- `renewal_series.py`: tolta la dicitura "crude tail bound".
+- Zip: 840.702 byte, SHA-256 `9fbb3fe0…7f35`, 167 file + manifest,
+  rigenerato identico da clone pulito. PDF: 157.031 byte.
+- Commit `bd93c98` + commit di questa nota. Nessun push.
+- Zenodo, bozza `24752680`: PDF e zip sostituiti (MD5 confrontati), salvata.
+  **Non pubblicata**: la pubblicazione resta a Piero, che ha chiesto
+  espressamente di non pubblicare.
