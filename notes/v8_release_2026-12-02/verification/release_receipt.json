@@ -30,7 +30,7 @@
     "exit_code": 0,
     "log": "notes/v8_release_2026-12-02/verification/latex_build.log",
     "pdf": "paper/collatz_spectral_reduction_v8.pdf",
-    "pdf_sha256": "f230d29cecc58f82703d799066d54ade0992370938ffc91b6bcd9b4fc4bbc7f0"
+    "pdf_sha256": "45b09979c7404493cd293a19504e60a883753a3546c22f8c3d6da05c315dbe9d"
   },
   "not_done": [
     "no independent kernel or external checker",
@@ -52,7 +52,11 @@
       "first commit message corrected (29 modules); proof_source_baseline_commit updated to the rewritten commit, tree unchanged",
       "second review: check_critical_log_floor.py added to the archive",
       "renewal proof spells out the absence of returns before step 26 for v >= 38",
-      "series script no longer calls the 3^(-k)-weight a tail bound"
+      "series script no longer calls the 3^(-k)-weight a tail bound",
+      "third review: abstract distinguishes the rank-one reduced matrix from the rank-four full limit",
+      "renewal part 3 stated with masses, valid for classes without returns",
+      "remark on the exponent range 1 <= sigma < 1+theta (paper proof; Lean covers up to 17/16)",
+      "v3 erratum states the omitted weight as 67/256 = 14.65% of 3659/2048"
     ],
     "independent_review": "a second AI assistant re-read all pages, rebuilt the PDF from the archive, re-ran the axiom audit and the two arithmetic checks of the certificate"
   }

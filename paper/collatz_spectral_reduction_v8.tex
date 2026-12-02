@@ -48,8 +48,9 @@ criteria, the certificate, and three complements are formalized in
 Lean~4 with Mathlib and depend only on the three standard axioms.
 Second, the averaged ``critical return operator'' of version~3, taken with
 the pure first-return rule (version~3 sampled a best-shadow variant), has
-an exact renewal structure: its limit is a rank-one matrix whose
-nonzero eigenvalue is the series $\rho_\infty=\sum 3^{-k}\approx0.0307952$
+an exact renewal structure: the limit of the reduced matrix (the state
+without the hit counter) has rank one, and its nonzero eigenvalue, which
+is also the spectral radius of the full rank-four limit, is the series $\rho_\infty=\sum 3^{-k}\approx0.0307952$
 over first-return words. This is a paper proof with finite checks; two
 statements of version~3 are corrected. Third, the external
 logarithmic-density input used conditionally in version~7 has had its
@@ -148,6 +149,21 @@ exact-arithmetic replays and are now also Lean-checked
 (Section~\ref{sec:lean}).
 
 \input{v8_sections/log_floor}
+
+\begin{remark}[Range of the power exponent]\label{rem:sigma-range}
+The Statement gives the upper bound for $1\le\sigma\le17/16$. The argument
+of Section~\ref{lf:sufficiency} uses only $\theta-\sigma>-1$ and
+$L^{-\theta}\ln(L+2)=O(L^{1-\sigma})$, and both hold for every
+$1\le\sigma<1+\theta$, where
+$\theta=\ln(2z)/\ln(\log_23)\approx0.06418$ at $z=103/200$. The paper
+proof therefore gives the weight $h_\sigma$ and its upper bound on the
+whole range $1\le\sigma<1+\theta\approx1.06418$. The value
+$17/16=1.0625$ is the part of that range reached through the rational
+bound $\theta>1/16$; it is the range of the Lean declaration, and the
+wider range is a paper proof only. At $\sigma=1+\theta$ the estimate of the
+middle sum loses a logarithm. The matching lower order holds for every
+$\sigma\ge1$.
+\end{remark}
 
 \section{Lean formalization of Section~\ref{sec:log-floor}}
 \label{sec:lean}
@@ -313,8 +329,10 @@ manuscript. Cross-review and successful finite checks do not certify
 mathematical novelty. The wider methodology is described in the
 repository's \texttt{METHODOLOGY.md}.
 
-Open questions: an effective form of the necessity constants; whether the
-power range $1\le\sigma\le17/16$ in the upper bound can be extended; a
+Open questions: an effective form of the necessity constants; the optimal
+threshold for the power floors, beyond the range
+$1\le\sigma<1+\theta$ of Remark~\ref{rem:sigma-range}, and what happens at
+$\sigma=1+\theta$; a
 pointwise statement for the return operator; and, as before, any argument
 that excludes an exceptional integer orbit.
 

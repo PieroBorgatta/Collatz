@@ -48,9 +48,11 @@ converge to
 \[
  p=\sum_{W}2^{-\beta},\qquad \rho_\infty=\sum_{W}3^{-k}.
 \]
-\item On a source class modulo $2^s$ all of whose compatible return words
-have $\beta\ge s$, every arrival residue modulo $2^j$ has the same limiting
-share $2^{-j}$, for counts and for weights.
+\item Consider a source class modulo $2^s$ all of whose compatible return
+words have $\beta\ge s$. Let $M$ be the limiting total mass of its returns,
+counted either by number or by weight, and $M_r$ the part arriving at the
+residue $r$ modulo $2^j$. Then $M_r=2^{-j}M$ for every $r$. This includes
+a class with no return, where both sides vanish.
 \item The reduced limit matrix is the rank-one matrix $a\,\pi^{\mathsf T}$.
 Here, for each odd part $o\in\{1,3\}$, $\pi(v,o)=2^{-v-2}$ for an exact
 valuation $v<C$ and $\pi(C,o)=\sum_{v\ge C}2^{-v-2}=2^{-C-1}$ for the
@@ -124,6 +126,12 @@ against the source density gives the eigenvalue, which is therefore the
 same with or without aggregation.
 \end{proof}
 
+Part~4 concerns the reduced matrix. The full limit matrix, which also
+records the hit counter modulo four, is the reduced one carried
+cyclically through four copies: it has rank four, its nonzero eigenvalues
+are $\rho_\infty$ times the fourth roots of unity, and its spectral radius
+is again $\rho_\infty$.
+
 The independence in part~3 is with respect to a source \emph{class}.
 It is false for an exact source parameter: on the cylinder of return time
 four with $t_e=12$, $t^*=31+81u$, the parity of the arrival and the
@@ -187,8 +195,9 @@ entry by entry.
 \item \emph{Correction.} The separate file
 \ttbr{CollatzShadowing/Generated/T10CriticalSymbolic.lean} was generated
 from a table that stored only the $100$ most frequent of the $148$
-nonzero entries; the omitted entries carry $67/256$ of the total weight
-$1.7866$. Its row-substochasticity statement is true but concerns the
+nonzero entries. The $48$ omitted entries have total weight $67/256$,
+which is $14.65\%$ of the total weight $3659/2048\approx1.7866$ of the
+matrix. Its row-substochasticity statement is true but concerns the
 truncated matrix. The complete matrix is now checked in
 \ttbr{notes/post_v7_verification_2026-12-01/verification/lean/T10CriticalSymbolicComplete.lean}:
 it is row-substochastic and has spectral radius at most $7/250$

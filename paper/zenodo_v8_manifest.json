@@ -23,8 +23,8 @@
   ],
   "paper_pdf": {
     "path": "paper/collatz_spectral_reduction_v8.pdf",
-    "bytes": 157031,
-    "sha256": "f230d29cecc58f82703d799066d54ade0992370938ffc91b6bcd9b4fc4bbc7f0"
+    "bytes": 159653,
+    "sha256": "45b09979c7404493cd293a19504e60a883753a3546c22f8c3d6da05c315dbe9d"
   },
   "files": [
     {
@@ -948,8 +948,8 @@
     {
       "path": "notes/v8_release_2026-12-02/verification/latex_build.log",
       "role": "recorded-paper-build",
-      "bytes": 846,
-      "sha256": "d9db4667cd32a21a8031a10fbf35e9751481fbfe6c48a32300b06a727dcd85f6"
+      "bytes": 849,
+      "sha256": "cae10c59740c6732f74c075a17d532854ba65163a0b0ed305c0049bbf88fac0a"
     },
     {
       "path": "notes/v8_release_2026-12-02/verification/logfloor_axioms.log",
@@ -960,8 +960,8 @@
     {
       "path": "notes/v8_release_2026-12-02/verification/release_receipt.json",
       "role": "release-verification-receipt",
-      "bytes": 2797,
-      "sha256": "c5ac6f8d6cbd150d64d4f6cfc0a92a8ca4fa9f8e25ffdf4f100a98e036f14a14"
+      "bytes": 3155,
+      "sha256": "1493566deb34a1567ef5627e9548254a8b40a7d86b82624933753d4eaf1fff74"
     },
     {
       "path": "notes/v8_release_2026-12-02/verification/renewal_T20_pure.txt",
@@ -972,8 +972,8 @@
     {
       "path": "paper/collatz_spectral_reduction_v8.tex",
       "role": "paper-source",
-      "bytes": 17667,
-      "sha256": "b23f05093be9d79092b8a21a31e04c1448fd961297ea7f3ed18dee9b36361244"
+      "bytes": 18672,
+      "sha256": "0d57861f9858fd9f6a508a06d69f1b057fb4abf9bd0562e1825f4460c295bf2c"
     },
     {
       "path": "paper/v8_sections/bibliography.tex",
@@ -990,8 +990,8 @@
     {
       "path": "paper/v8_sections/return_operator.tex",
       "role": "paper-source",
-      "bytes": 10507,
-      "sha256": "e64b86db6f56201c97fd639533e747acbe29b3a74439c8de751eac95e9154c8d"
+      "bytes": 11035,
+      "sha256": "a3f073320967e2629d288c3655d369b4a20ba636a39b60175bf24969f58e5364"
     },
     {
       "path": "paper/zenodo_v8_bundle_README.md",
@@ -1002,8 +1002,8 @@
     {
       "path": "paper/zenodo_v8_description.html",
       "role": "publication-metadata",
-      "bytes": 2775,
-      "sha256": "2dc880ce0e837065ee299b1279a9eb06a77d2b5e99debfe24d6aab9c42402a4a"
+      "bytes": 2880,
+      "sha256": "65f196a8f28eea3f8ea8c5f5b0dc03993a65a2df52aae0fc535e2309600d8796"
     },
     {
       "path": "paper/zenodo_v8_title.md",
