@@ -371,3 +371,15 @@ Quattro correzioni di formulazione, tutte applicate:
   **Non pubblicata.** Pronta per "Publish", che resta a Piero.
 - Dopo la pubblicazione (solo su richiesta): README (tabella versioni, badge
   DOI), `publication_receipt.json`, push, snapshot CollatzShadowing.
+
+## 18. Quarta revisione: una frase (2 dicembre, notte) — stato corrente
+
+- Il revisore riferisce che, con tilt `z = 0,515001` e potenziale ×1,00001,
+  i due verificatori esatti passano e la stessa dimostrazione copre anche
+  `σ = 1+θ`. **Non l'ho rieseguito**: è annotato come riferito nella ricevuta.
+- Domanda aperta riformulata in "the optimal range of σ for the power-floor
+  upper bound". Teorema, dimostrazione e Osservazione 2.1 invariati.
+- PDF 159.634 byte (MD5 `d2fb3a1d…39ac`); zip 841.630 byte, SHA-256
+  `9c50b4cc…61a9` (MD5 `986ec6dc…08fd`). Commit `8027549` + questa nota.
+- Zenodo, bozza `24752680`: file sostituiti, MD5 coincidenti, salvata.
+  **Non pubblicata.**
