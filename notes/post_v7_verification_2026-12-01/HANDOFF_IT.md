@@ -309,3 +309,16 @@ Una seconda AI ha riletto v8 in sola lettura. Punti confermati e corretti:
 - Commit: `5cc1b8a`, `ea4d802`. Nessun push.
 - Zenodo, bozza `24752680`: file sostituiti (PDF 156.478 byte, zip 838.132
   byte, MD5 confrontati), descrizione aggiornata, salvata. **Non pubblicata.**
+
+## 14. Messaggio del primo commit corretto (2 dicembre, notte)
+
+Il messaggio del commit LogFloor diceva "31 modules": riscritto in "29".
+La riscrittura ha cambiato gli hash dei commit locali di oggi (mai inviati
+a un remoto); gli hash citati nei §11–§13 sono quindi superati. Catena
+attuale: `a5fa29b` (LogFloor) → `d0ba870` → `43fc301` → `4377a02` →
+`4bcd5e3` → `128abb1` → commit di questa nota. Il contenuto dei file non è
+cambiato. Copia della catena precedente: tag locale
+`backup-before-msg-fix-2026-12-02` (eliminabile).
+`proof_source_baseline_commit` nel manifest, nel builder e nella ricevuta
+punta ora ad `a5fa29b…`; zip rigenerato (838.183 byte, SHA-256
+`a92187be…6aad`) e sostituito nella bozza Zenodo. PDF invariato.

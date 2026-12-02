@@ -5,7 +5,7 @@
   "concept_doi": "10.5281/zenodo.20021537",
   "version_doi": "10.5281/zenodo.24752680",
   "previous_version_doi": "10.5281/zenodo.24284425",
-  "proof_source_baseline_commit": "322f6e3f7d667ca69c525ee5cfd2b9c0e94adbb0",
+  "proof_source_baseline_commit": "a5fa29b35ad545e2e66b05f692b3981b56fb5250",
   "canonical_lean_file_count": 119,
   "lean_toolchain": "leanprover/lean4:v4.29.1",
   "paper_pdf_distribution": "separate PDF on the same Zenodo record; not a ZIP payload member",
@@ -954,8 +954,8 @@
     {
       "path": "notes/v8_release_2026-12-02/verification/release_receipt.json",
       "role": "release-verification-receipt",
-      "bytes": 2439,
-      "sha256": "0d9794c3e9db28638d0412d187dcb1dfd25ce53df56290ddfd913671d00126ab"
+      "bytes": 2570,
+      "sha256": "440e319b6ea90afdca1d90560912eb527f241701799d487af2f219e9a9edea53"
     },
     {
       "path": "notes/v8_release_2026-12-02/verification/renewal_T20_pure.txt",
@@ -1009,7 +1009,7 @@
       "path": "scripts/build_zenodo_v8_bundle.py",
       "role": "archive-builder-and-verifier",
       "bytes": 18559,
-      "sha256": "dd0a895cdbc90351a78a9efd7293816738498e8cceb049623a17c46e8f2cd515"
+      "sha256": "b5e45c8e33666938d14954b9004de8ea002a1649fa691c4bdf1d43fbeb7b79e1"
     },
     {
       "path": "scripts/md_proof_to_tex.py",
