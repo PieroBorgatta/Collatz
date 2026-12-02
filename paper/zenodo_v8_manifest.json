@@ -23,8 +23,8 @@
   ],
   "paper_pdf": {
     "path": "paper/collatz_spectral_reduction_v8.pdf",
-    "bytes": 159657,
-    "sha256": "2458550757ef95ab7221eab7625c001481b302ffc10e0a0fa3e94e433e836ee3"
+    "bytes": 159634,
+    "sha256": "9fe8b549c2ab838a62965428467cd3bc48748d97bc7995e95defc40a0f1f7d39"
   },
   "files": [
     {
@@ -948,8 +948,8 @@
     {
       "path": "notes/v8_release_2026-12-02/verification/latex_build.log",
       "role": "recorded-paper-build",
-      "bytes": 849,
-      "sha256": "afb1a1a478a22c9bdd94d3772ed3567a5bc3aa9f4e8f4ef00a3bd49daa278ff2"
+      "bytes": 848,
+      "sha256": "66fd92234b0099e7ed90368937e0aad2d5571f1e018e287129866aa82aac7210"
     },
     {
       "path": "notes/v8_release_2026-12-02/verification/logfloor_axioms.log",
@@ -960,8 +960,8 @@
     {
       "path": "notes/v8_release_2026-12-02/verification/release_receipt.json",
       "role": "release-verification-receipt",
-      "bytes": 3226,
-      "sha256": "84a3e37ad06194eeae197b0e1a86e3fb41ab9ba2ff3f7373ac323fc0e1699dbb"
+      "bytes": 3422,
+      "sha256": "6d51678b9850bb2f0f4e5fb411e4e9208754e0b46476fd4c28d626f8b1e4223e"
     },
     {
       "path": "notes/v8_release_2026-12-02/verification/renewal_T20_pure.txt",
@@ -972,8 +972,8 @@
     {
       "path": "paper/collatz_spectral_reduction_v8.tex",
       "role": "paper-source",
-      "bytes": 18676,
-      "sha256": "5a065bab7d9764969d38d62cce328b8066b554cbee85b6a222bdc4476e12e1e1"
+      "bytes": 18663,
+      "sha256": "da5c83bac8b2be70af3b00fe537a999102d2e36773fbde5819c36df4aa65fc05"
     },
     {
       "path": "paper/v8_sections/bibliography.tex",

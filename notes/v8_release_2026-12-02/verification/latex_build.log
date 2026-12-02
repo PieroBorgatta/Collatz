@@ -7,5 +7,5 @@ note: Rerunning TeX because "collatz_spectral_reduction_v8.out" changed ...
 warning: v8_sections/return_operator:206: Underfull \hbox (badness 10000) in paragraph at lines 195--206
 warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
 note: Running xdvipdfmx ...
-note: Writing `../work/v8_release/build/collatz_spectral_reduction_v8.pdf` (155.9150390625 KiB)
+note: Writing `../work/v8_release/build/collatz_spectral_reduction_v8.pdf` (155.892578125 KiB)
 note: Skipped writing 3 intermediate files (use --keep-intermediates to keep them)

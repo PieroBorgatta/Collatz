@@ -30,7 +30,7 @@
     "exit_code": 0,
     "log": "notes/v8_release_2026-12-02/verification/latex_build.log",
     "pdf": "paper/collatz_spectral_reduction_v8.pdf",
-    "pdf_sha256": "2458550757ef95ab7221eab7625c001481b302ffc10e0a0fa3e94e433e836ee3"
+    "pdf_sha256": "9fe8b549c2ab838a62965428467cd3bc48748d97bc7995e95defc40a0f1f7d39"
   },
   "not_done": [
     "no independent kernel or external checker",
@@ -57,7 +57,8 @@
       "renewal part 3 stated with masses, valid for classes without returns",
       "remark on the exponent range 1 <= sigma < 1+theta (paper proof; Lean covers up to 17/16)",
       "v3 erratum states the omitted weight as 67/256 = 14.65% of 3659/2048",
-      "typographic fix: missing space after IsUnitOdd in Section 3.1"
+      "typographic fix: missing space after IsUnitOdd in Section 3.1",
+      "open question on power floors reworded to 'the optimal range of sigma'; a reviewer reports that a slightly larger certified tilt covers sigma = 1+theta (not re-verified for this release)"
     ],
     "independent_review": "a second AI assistant re-read all pages, rebuilt the PDF from the archive, re-ran the axiom audit and the two arithmetic checks of the certificate"
   }
