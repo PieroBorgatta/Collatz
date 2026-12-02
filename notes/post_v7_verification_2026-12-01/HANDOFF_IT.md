@@ -249,3 +249,24 @@ Freelan Lab 200 (confronto logaritmico, ma su densità di bacini).
 post 16 oltre i primi; non ho consultato il libro di Wirsching né MathSciNet.
 Formula ammessa in v8: "non abbiamo trovato questo enunciato nelle fonti
 consultate (elenco)", mai "nuovo".
+
+## 11. Rilascio v8 in corso (2 dicembre, sera) — stato per chi riprende
+
+- Commit locale `322f6e3` (LogFloor + note). Nessun push.
+- Articolo: `paper/collatz_spectral_reduction_v8.tex` + `paper/v8_sections/`
+  (`log_floor.tex` è generato da `scripts/md_proof_to_tex.py`); PDF in
+  `paper/collatz_spectral_reduction_v8.pdf`. Motore: tectonic in
+  `/Volumes/AFUOCO/MAC/Dati-app/Codex/runtimes/codex-primary-runtime/dependencies/native/tectonic/tectonic`.
+- Correzioni: `CORRECTIONS_EN.md` (le note storiche e v7 non sono state toccate).
+- Zenodo: **bozza creata** come nuova versione di v7, id `24752680`,
+  DOI riservato `10.5281/zenodo.24752680`,
+  <https://zenodo.org/uploads/24752680>. Inseriti e salvati: titolo,
+  versione 8.0.0, descrizione, 31 riferimenti. **Non pubblicata.**
+  Da fare: caricare PDF e zip; rivedere le parole chiave (ereditate da v7).
+- Ricompilazione da zero: in corso, log in `work/v8_release/clean_build.log`
+  (la vecchia build è in `lean/.lake/build_before_clean_2026-12-02`,
+  eliminabile a build riuscita).
+- Dopo la build: copiare il log in `notes/v8_release_2026-12-02/verification/clean_build.log`,
+  eseguire `lake env lean ../notes/v8_release_2026-12-02/verification/LogFloorAxiomAudit.lean`
+  salvando l'uscita in `logfloor_axioms.log`, scrivere `release_receipt.json`,
+  poi `python3 scripts/build_zenodo_v8_bundle.py`, commit, caricamento.

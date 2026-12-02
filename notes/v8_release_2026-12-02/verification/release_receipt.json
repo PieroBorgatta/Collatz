@@ -1,0 +1,42 @@
+{
+  "release": "v8",
+  "date": "2026-12-02",
+  "concept_doi": "10.5281/zenodo.20021537",
+  "version_doi": "10.5281/zenodo.24752680",
+  "zenodo_state": "draft created as a new version of 10.5281/zenodo.24284425; not published at the time of this receipt",
+  "proof_source_baseline_commit": "322f6e3f7d667ca69c525ee5cfd2b9c0e94adbb0",
+  "clean_build": {
+    "command": "lake build CollatzShadowing CollatzShadowing.LogFloor.Complements",
+    "from": "empty project build directory (lean/.lake/build moved aside); Mathlib from compiled cache",
+    "jobs": 3472,
+    "exit_code": 0,
+    "wall_time": "52:29",
+    "log": "notes/v8_release_2026-12-02/verification/clean_build.log",
+    "log_sha256": "51d2e9131b8036dbb93049f2b83f8bde0c18a2466d992c823f585a764fc7b366"
+  },
+  "axiom_audit": {
+    "command": "lake env lean --threads=1 ../notes/v8_release_2026-12-02/verification/LogFloorAxiomAudit.lean",
+    "exit_code": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "notes/v8_release_2026-12-02/verification/logfloor_axioms.log",
+    "log_sha256": "acebd1237a58556332f05bc9466835cded16deac5fdebb6bac334588b3ba2ba0"
+  },
+  "paper_build": {
+    "compiler": "tectonic (XeTeX backend)",
+    "exit_code": 0,
+    "log": "notes/v8_release_2026-12-02/verification/latex_build.log",
+    "pdf": "paper/collatz_spectral_reduction_v8.pdf",
+    "pdf_sha256": "e7f46a384a691b7ed8cdbe515ca54d80a0df51f7187cf34fdaba4a8475e85503"
+  },
+  "not_done": [
+    "no independent kernel or external checker",
+    "Mathlib not rebuilt from source",
+    "statement agreement checked by reading",
+    "only the first pages of the PDF were inspected visually",
+    "frozen v1-v7 files not modified"
+  ]
+}

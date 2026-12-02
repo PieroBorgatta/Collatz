@@ -1,0 +1,178 @@
+\section{The critical return operator of version 3: a renewal formula}
+\label{sec:return-operator}
+
+Version~3 of this series \cite{borgatta_v3} measured a finite transfer
+matrix at one ``critical'' phantom node and stated two conjectures about
+its spectral radius. This section closes that line with an exact formula
+for the averaged operator. It is a paper proof with finite executable
+checks; the two Lean statements concern finite matrices only. Nothing
+here bounds an individual orbit.
+
+\subsection{What version 3 measured}
+At the critical node, a \emph{hit} is an odd integer $n=103+256t$,
+$t\ge0$. By the exact-cylinder theorem of version~6 \cite{borgatta_v6},
+the hits are precisely the odd integers whose first six Syracuse exponents
+are $w=(1,1,2,1,1,1)$. Write $L=6$ for its length and $A=7$ for its
+exponent sum. For each parameter $0\le t<2^T$ the sampling follows the
+orbit to its first later hit, or to its first descent below the source.
+A return to the parameter $t^*$ contributes the weight $2^{-\delta}$,
+$\delta=\operatorname{bitlen}(t^*)-\operatorname{bitlen}(t)$. Rows are
+normalised by the number of sources in a state; a state is the capped
+valuation $\nu_2(t)$, the odd part of $t$ modulo four, and a hit counter
+modulo four. The counter only cycles one reduced matrix through four
+copies and does not change the spectral radius.
+
+Two return rules occur. The \emph{pure} rule uses the first later hit.
+The original script used a ``best-shadow'' rule, which can record a
+return later and so lower its weight. The theorem below is for the pure
+rule; the table in Section~\ref{sec:return-numerics} shows both.
+
+\subsection{Renewal theorem}
+Let $W$ be the set of positive exponent words of length $k+L$, for some
+$k\ge1$, which start and end with $w$, contain no other occurrence of $w$,
+and satisfy $2^{E_j}<3^j$ for $1\le j\le k$, where $E_j$ is the exponent
+sum through step $j$. Put $\beta=E_k$. Write
+$\langle\cdot\rangle_T$ for the mean over $0\le t<2^T$.
+
+\begin{theorem}[Renewal structure; paper proof]\label{thm:renewal}
+\leavevmode
+\begin{enumerate}[leftmargin=*]
+\item Each word in $W$ is realised on exactly one class of sources modulo
+$2^\beta$. If $t_e$ is its least nonnegative representative, the return
+sends $t=t_e+2^\beta u$ to $t^*=t_e^*+3^k u$ for every $u\ge0$.
+\item As $T\to\infty$ the return fraction and the mean return weight
+converge to
+\[
+ p=\sum_{W}2^{-\beta},\qquad \rho_\infty=\sum_{W}3^{-k}.
+\]
+\item On a source class modulo $2^s$ all of whose compatible return words
+have $\beta\ge s$, every arrival residue modulo $2^j$ has the same limiting
+share $2^{-j}$, for counts and for weights.
+\item The reduced limit matrix is the rank-one matrix $a\,\pi^{\mathsf T}$,
+where $\pi(v,o)=2^{-v-2}$ for odd part $o\in\{1,3\}$ and $a$ is the vector
+of conditional mean return weights. Its only nonzero eigenvalue is
+$\pi^{\mathsf T}a=\rho_\infty$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+The exact cylinder of a full word has modulus $2^{\beta+A+1}$ and lies in
+the hit class. At step $j$ one has $n_j=(3^jn_0+C_j)/2^{E_j}$ with
+$C_j>0$, so the slope condition keeps every prefix through step $k$
+above the source. The occurrences of $w$ determine the hits, hence the
+return at step $k$ is the first one. Adding $2^\beta u$ to $t$ changes
+the integer at that return by $256\cdot3^ku$. This is part~1.
+
+\emph{Tails.} Take $J\ge L$ and discard the fewer than $J$ sources with
+$n_0<J$. Survival for $J$ steps gives
+$n_j=(3^j/2^{E_j})\,n_0P_j$ with $1\le P_j\le e^{1/3}<2$ for $j\le J$,
+so $E_J\le J\log_23+1$. The eligible prefixes are at most $3^J$
+compositions beginning with $w$, and each exact cylinder contains at most
+$2^{T-(E_J-A)}+1$ sampled sources. The sum of the density terms is a
+lower-tail probability for $J-L$ independent exponents with law
+$\Pr(e=i)=2^{-i}$. Since $\mathbb E\,2^{-e/2}=1/(2\sqrt2-1)$, Chernoff's
+inequality bounds the surviving fraction by
+\[
+ C\theta^J+(3^J+J)2^{-T},\qquad \theta=\frac{\sqrt3}{2\sqrt2-1}<1 .
+\]
+For fixed $J$, a surviving prefix with $2^{E_j}>3^j$ at some $j\le J$
+has $n_0\le C_j\le 2J\cdot3^{J-1}$, by the survival bound
+$2^{E_i}\le2\cdot3^i$ in the sum for $C_j$. Such exceptions have
+vanishing density. Letting $T\to\infty$ and then $J\to\infty$ justifies
+summing the limits over all words, each return weight being at most one.
+
+\emph{One cylinder.} Fix a word and write
+$\lambda=3^k/2^\beta=2^g\mu$ with $1\le\mu<2$. In the dyadic block
+starting at $2^i$ put $x=t/2^i$. Since $t^*=\lambda t+c$, the limiting
+bit-length increment is $\lfloor\log_2(\lambda x)\rfloor$ away from its
+jump. The cylinder is equally spaced in the block, so the weight average
+converges to
+\[
+ 2^{-g}\Bigl[\Bigl(\frac2\mu-1\Bigr)+\frac12\Bigl(2-\frac2\mu\Bigr)\Bigr]
+ =\frac1\lambda .
+\]
+Multiplying by the cylinder density $2^{-\beta}$ gives $3^{-k}$; summing
+blocks gives the same limit along complete dyadic cutoffs. This is
+part~2.
+
+\emph{Arrival law.} Under the hypothesis of part~3 a cylinder is contained
+in the given source class or disjoint from it. A congruence on $t^*$
+modulo $2^j$ restricts $u$ to one class modulo $2^j$, because $3^k$ is
+odd. This divides both limits on the cylinder by $2^j$, and the survival
+estimate permits summation. The hypothesis was checked exactly for the
+refined states: directly for the 76 classes with $v<38$, and for
+$v\ge38$ because all such sources share the first 26 exponents of $103$
+(total 42, and $2^{42}>3^{26}$), which excludes a return. Taking the
+arrival class $t^*\equiv2^vo\pmod{2^{v+2}}$ gives the row factorisation
+of part~4, and averaging the row factor against the source density gives
+the eigenvalue.
+\end{proof}
+
+The independence in part~3 is with respect to a source \emph{class}.
+It is false for an exact source parameter: on the cylinder of return time
+four with $t_e=12$, $t^*=31+81u$, the parity of the arrival and the
+parity of $u$ determine each other.
+
+\subsection{Closed form and numerics}\label{sec:return-numerics}
+Truncating the series at $k=394$ gives
+\[
+ \rho_\infty\approx0.030795205,\qquad p\approx0.104903753 .
+\]
+The spectral radius obtained by direct iteration of the sampled matrix is
+as follows; these are finite executable checks.
+\begin{center}\small
+\begin{tabular}{rccc}
+\toprule
+$T$ & best-shadow rule (stored in v3) & best-shadow rule (replay) & pure rule (replay)\\
+\midrule
+12 & 0.029411 & 0.029411 & \\
+14 & 0.030297 & 0.030297 & \\
+16 & 0.030261 & 0.030261 & 0.030438\\
+18 & & & 0.030742\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two pure-rule values are below $\rho_\infty$ and increasing. The exact partial
+sum of the series over return times at most ten is $1388/59049$.
+
+\subsection{Scope}
+The fixed-cylinder counts and the survival bound hold for arbitrary
+integer cutoffs, so return frequencies have natural densities. The ratio
+$n_0/n^*$, set to zero on non-returns, converges on each cylinder to the
+reciprocal slope and has mean $\rho_\infty$ in natural density. The
+bit-length weight has the same mean along dyadic cutoffs only.
+
+The limiting averaged statement behind Conjectures~9 and~10 of version~3
+is therefore a renewal identity. The published formulations, a bound
+uniform in the two sampling parameters and a stabilisation of signatures,
+are different statements and remain open. A \emph{sourcewise} factor,
+in which the recorded state would determine the return behaviour of each
+individual source, was already excluded by the project's later numerical
+study; Theorem~\ref{thm:renewal} gives only the averaged factor. In the
+binary cylinders themselves the periodic rational phantom $-73/49$, with
+exponent sequence $(1,1,2,1)^\infty$, keeps producing slope-expansive
+first returns.
+
+\subsection{Finite Lean certificates and two corrections to version 3}
+\label{sec:v3-errata}
+\begin{enumerate}[leftmargin=*]
+\item The Lean bound $\rho\le97/2000$ of the earlier package is for the
+complete $576$-entry matrix with $T=10$ and $32$ source blocks. An
+independent replay in exact rational arithmetic reproduces that matrix
+entry by entry.
+\item \emph{Correction.} The separate file
+\ttbr{CollatzShadowing/Generated/T10CriticalSymbolic.lean} was generated
+from a table that stored only the $100$ most frequent of the $148$
+nonzero entries; the omitted entries carry $67/256$ of the total weight
+$1.7866$. Its row-substochasticity statement is true but concerns the
+truncated matrix. The complete matrix is now checked in
+\ttbr{notes/post_v7_verification_2026-12-01/verification/lean/T10CriticalSymbolicComplete.lean}:
+it is row-substochastic and has spectral radius at most $7/250$
+(the floating-point value is $0.027030$, against $0.025962$ for the
+truncated matrix).
+\item \emph{Correction.} In the version~3 table of core actions for
+$T\ge12$, the entry at $T=16$, $j=16$ should read $0.0209$. The printed
+$0.0169$ is the spectral radius of the core.
+\end{enumerate}
+Versions 1--7 are frozen and are not edited; these corrections are
+recorded here.

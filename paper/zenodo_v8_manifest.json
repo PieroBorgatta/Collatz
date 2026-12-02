@@ -1,0 +1,991 @@
+{
+  "schema": "collatz-zenodo-v8-source-manifest-1",
+  "version": "v8",
+  "release_date": "2026-12-02",
+  "concept_doi": "10.5281/zenodo.20021537",
+  "version_doi": "10.5281/zenodo.24752680",
+  "previous_version_doi": "10.5281/zenodo.24284425",
+  "proof_source_baseline_commit": "322f6e3f7d667ca69c525ee5cfd2b9c0e94adbb0",
+  "canonical_lean_file_count": 119,
+  "lean_toolchain": "leanprover/lean4:v4.29.1",
+  "paper_pdf_distribution": "separate PDF on the same Zenodo record; not a ZIP payload member",
+  "verification_scope": "artifact integrity; recorded proof checks are described by their separate sources, logs and receipt",
+  "trust_limits": [
+    "The manifest and archive verifier check source integrity, not mathematical correctness.",
+    "The logarithmic criterion and its numerical certificate have Lean declarations; the renewal theorem for the return operator is a paper proof with finite checks.",
+    "The recorded clean build rebuilt this project's modules; Mathlib came from its compiled cache. No independent kernel or external checker was run.",
+    "Agreement between the Lean statements and the paper statement was checked by reading the definitions, not by machine.",
+    "Lean and Mathlib are pinned to v4.29.1, predating later documented kernel soundness fixes; no independent current-kernel replay is claimed.",
+    "The earlier package also contains native_decide certificates with their documented native compilation assumptions; the LogFloor modules use none.",
+    "The external atom-floor theorem was replayed from its published Lean artifact; it is not a result of this project.",
+    "No priority is claimed. The literature search is recorded with its limits.",
+    "The release proves neither Collatz nor any bound for an individual orbit."
+  ],
+  "paper_pdf": {
+    "path": "paper/collatz_spectral_reduction_v8.pdf",
+    "bytes": 154347,
+    "sha256": "e7f46a384a691b7ed8cdbe515ca54d80a0df51f7187cf34fdaba4a8475e85503"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "role": "license",
+      "bytes": 877,
+      "sha256": "21e6329851e5514724507a6b4cd93b78164d95b428e019ed35b712425536f94e"
+    },
+    {
+      "path": "METHODOLOGY.md",
+      "role": "research-methodology",
+      "bytes": 22179,
+      "sha256": "bea4cfb8161141c16b1e305d7eee70ccf2fa18121b432905d67b5618b9b01a73"
+    },
+    {
+      "path": "lean/CollatzShadowing.lean",
+      "role": "canonical-lean-source",
+      "bytes": 3046,
+      "sha256": "4d5fb2cdd8dc36848d250a3f7245fdfb9294c31f249f0518f7157d9c22e02379"
+    },
+    {
+      "path": "lean/CollatzShadowing/A0InfiniteSubfamily.lean",
+      "role": "canonical-lean-source",
+      "bytes": 9293,
+      "sha256": "3e448328fb9859cdbf05b81027db3cb0417d2be9592ec98d8c6855294dc86906"
+    },
+    {
+      "path": "lean/CollatzShadowing/AffinePositivity.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5848,
+      "sha256": "378f95a3c266d6eaa0621de49622e4ef69d04a5b9256bfec2b910d246d3fc40e"
+    },
+    {
+      "path": "lean/CollatzShadowing/AffineTraceGraph.lean",
+      "role": "canonical-lean-source",
+      "bytes": 3993,
+      "sha256": "4de4869e774911369fbcd50c8c0371dfcaa038aaa99985bc3222590da4cb41ac"
+    },
+    {
+      "path": "lean/CollatzShadowing/Auxiliary.lean",
+      "role": "canonical-lean-source",
+      "bytes": 49924,
+      "sha256": "a6f9876a862368b8a8c3c35955d3ba9182e363046f858a2e80d3a0a71820d6f0"
+    },
+    {
+      "path": "lean/CollatzShadowing/Basic.lean",
+      "role": "canonical-lean-source",
+      "bytes": 2473,
+      "sha256": "b1fadfd6bdef8659ead56a8fdd1f1ed0d1e4b57f1c56e9377fd450cc18d39220"
+    },
+    {
+      "path": "lean/CollatzShadowing/Bound.lean",
+      "role": "canonical-lean-source",
+      "bytes": 18674,
+      "sha256": "a795aa6d0c20a4945933bfcfa9c4277cadd50875ff0c5332f997d11dd9767227"
+    },
+    {
+      "path": "lean/CollatzShadowing/BoundedSlopeCatalogue.lean",
+      "role": "canonical-lean-source",
+      "bytes": 6017,
+      "sha256": "a3581a63341dadb22967c745825451410534756e2d69f7e1fc81659e72b1eafb"
+    },
+    {
+      "path": "lean/CollatzShadowing/CancellationTower.lean",
+      "role": "canonical-lean-source",
+      "bytes": 18006,
+      "sha256": "25866d82de5a7e971133bcac79e6e3e3fababeefb69ce474455c70bb86844601"
+    },
+    {
+      "path": "lean/CollatzShadowing/CapacityAllocation.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5869,
+      "sha256": "8217c43961c04c127cb01c37010a6d4be470491d834da3b2bb94f8719c553701"
+    },
+    {
+      "path": "lean/CollatzShadowing/CollatzBridge.lean",
+      "role": "canonical-lean-source",
+      "bytes": 119220,
+      "sha256": "e8d6d074b880c531c4f4e2d216a2297f7c7b072cff7474a5a758bb170d8ade95"
+    },
+    {
+      "path": "lean/CollatzShadowing/CycleConstraints.lean",
+      "role": "canonical-lean-source",
+      "bytes": 7802,
+      "sha256": "3101781efdadcfc0444da01c12cdcdd1bc4b5d6e7b6a2375eaa4ac515b34b6ee"
+    },
+    {
+      "path": "lean/CollatzShadowing/CycleMinimumProduct.lean",
+      "role": "canonical-lean-source",
+      "bytes": 4588,
+      "sha256": "12789431a44ca24864e6fbcd9090ceeb8b8e138925c026cc61276672b16348ee"
+    },
+    {
+      "path": "lean/CollatzShadowing/CycleRotation.lean",
+      "role": "canonical-lean-source",
+      "bytes": 3969,
+      "sha256": "18f19967fe87cc42ed43f649741b76e2e78f5046445831966500eccee7123017"
+    },
+    {
+      "path": "lean/CollatzShadowing/DescentCertificate.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5111,
+      "sha256": "9f2f26951a763c3f3217f2060bc7b51eb70ece005b8ed1a730bb56eed967744d"
+    },
+    {
+      "path": "lean/CollatzShadowing/EpisodeGraph.lean",
+      "role": "canonical-lean-source",
+      "bytes": 8375,
+      "sha256": "0bf4f8f54cfe30752df0aeba9c708b327d85e87885be9abf5f066c27d07c5421"
+    },
+    {
+      "path": "lean/CollatzShadowing/EpisodeInventory.lean",
+      "role": "canonical-lean-source",
+      "bytes": 3395,
+      "sha256": "55d48fbabcc969469f90a8b82d6274758c356d49b2a5eb4e625d65147af84ce7"
+    },
+    {
+      "path": "lean/CollatzShadowing/ExactCylinders.lean",
+      "role": "canonical-lean-source",
+      "bytes": 9614,
+      "sha256": "a638c39aad52bfb02cc6c100424d4caf9a190c97d3767ad9c76efefd1e26b2f3"
+    },
+    {
+      "path": "lean/CollatzShadowing/FiniteHorizonBudget.lean",
+      "role": "canonical-lean-source",
+      "bytes": 9696,
+      "sha256": "acddcaf114d5a8dff1d118df3fa88f00ab4956e38f987c45e7f5f347bb2dc9a5"
+    },
+    {
+      "path": "lean/CollatzShadowing/FiniteOrbitTransfer.lean",
+      "role": "canonical-lean-source",
+      "bytes": 4011,
+      "sha256": "c66576be359bd599eb56b46872b8d82adff9fa50c18ed15f777f069713660507"
+    },
+    {
+      "path": "lean/CollatzShadowing/FirstArrivalBudget.lean",
+      "role": "canonical-lean-source",
+      "bytes": 11357,
+      "sha256": "cb9230c960720263a30f910e4acb51101bd3639b7736bbf122a23343db1789c7"
+    },
+    {
+      "path": "lean/CollatzShadowing/FirstBarrier.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5915,
+      "sha256": "66efa095379d7579098eba1778c308de973505799398e0a7c5c7469a37c40090"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/A0ReturnBranches.lean",
+      "role": "canonical-lean-source",
+      "bytes": 148378,
+      "sha256": "63fdb8acc9eb64a645d5e0d0692b2dc92dc1fcb2d9782d01871db593c3c2c695"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/K16S16KBridge.lean",
+      "role": "canonical-lean-source",
+      "bytes": 3287,
+      "sha256": "ee286226d844cdf6cc577b5fb4a41451f9ad4daf2eb1b3865e55959a29b72d29"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/K16S16KCWSmoke.lean",
+      "role": "canonical-lean-source",
+      "bytes": 1462,
+      "sha256": "73b8f4e540d4afedf14e523e75049da5afef365522e0a93de7a1496d79233acd"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/K16S16KDeterministicCW.lean",
+      "role": "canonical-lean-source",
+      "bytes": 133619,
+      "sha256": "e5c64ba7c7cf83bae481055cb475384fff9cdeaec17a3d428d2d3b8ea64d1abb"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/K16S16KExactCWSummary.lean",
+      "role": "canonical-lean-source",
+      "bytes": 115149,
+      "sha256": "792380232736a180dc331c051c6861bbc503cbfc8ec000b2d04497e8573bf214"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/K16S16KLB5DeterministicCW.lean",
+      "role": "canonical-lean-source",
+      "bytes": 140728,
+      "sha256": "5d807820a1b77105f8851d714438359369914b8d2d46c647735dfc71b3cad334"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/K16S16KLB6DeterministicCW.lean",
+      "role": "canonical-lean-source",
+      "bytes": 142005,
+      "sha256": "8b0c5dc181acc14446223b3116b53758e6a137348d38ee671449e8b120f265f3"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/K16S16KSCC.lean",
+      "role": "canonical-lean-source",
+      "bytes": 13174,
+      "sha256": "09fbc1775a35cf6e6f15c6567fa94772a68fb301c3bed960453b9be3c24b9ae7"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10CriticalSymbolic.lean",
+      "role": "canonical-lean-source",
+      "bytes": 30058,
+      "sha256": "dfac44a276f472f30dd8f619a8cf44b69e9eea42bfb127ae91601b3350a34626"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTail.lean",
+      "role": "canonical-lean-source",
+      "bytes": 254109,
+      "sha256": "40dee9dd12665a12dded9261fd1cb51865284898ca586307c1014883491aca25"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCW.lean",
+      "role": "canonical-lean-source",
+      "bytes": 12540,
+      "sha256": "badfbb432866bf44a0d86a61e735d6bc7d8d8775e9b3002118852d08440b802a"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWData.lean",
+      "role": "canonical-lean-source",
+      "bytes": 43623,
+      "sha256": "8bd05023c0dcd3c66ca02bca9ef052d7eb8a411c6ac5bb7cccae8276fcfadbaf"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows00.lean",
+      "role": "canonical-lean-source",
+      "bytes": 131605,
+      "sha256": "7ba4edd11bca9ee5641b6d4b5273907a89b951217461defea1439e0ea950ba16"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows01.lean",
+      "role": "canonical-lean-source",
+      "bytes": 106739,
+      "sha256": "edaa748a4d3bbcb1c5c5f13fcda6751ea40534b7d9a58dfb6e42e8fba0bf5f5b"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows02.lean",
+      "role": "canonical-lean-source",
+      "bytes": 115079,
+      "sha256": "1617806dc5eda716c46b6fc9d226873ac61dcb4124149ee06e34a4d2b29bda20"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows03.lean",
+      "role": "canonical-lean-source",
+      "bytes": 90471,
+      "sha256": "926c061e37fae02ed5da87ce49cc91c58e081c761481a8f150faefb5b3b40c63"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows04.lean",
+      "role": "canonical-lean-source",
+      "bytes": 42483,
+      "sha256": "d1ae038e63715d2bf52470fb6c01aefa21c0fd7dd9aa3ff7a810edbd11ed01a0"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows05.lean",
+      "role": "canonical-lean-source",
+      "bytes": 54295,
+      "sha256": "0c815a862664bc367fc20145316eb0991e12ef660b1192d782a9db8fc615fbce"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows06.lean",
+      "role": "canonical-lean-source",
+      "bytes": 52439,
+      "sha256": "7923e6d47c063be43e2690d1a8bfd2eeaeadea0c233ae816d2d42e903c1f6131"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows07.lean",
+      "role": "canonical-lean-source",
+      "bytes": 68299,
+      "sha256": "74a7abdb8d2eb06881712c401334479581bcc1164147b7e85203741ba774bb71"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows08.lean",
+      "role": "canonical-lean-source",
+      "bytes": 42659,
+      "sha256": "d681bdc0bd51bace2502323371b0d9f1158f5467c3a5c3b8955a9d9096bb220b"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows09.lean",
+      "role": "canonical-lean-source",
+      "bytes": 48443,
+      "sha256": "569658ff394dca0fc2cbe5648405cc143f5b457b59289951f0b4d9725e29a9a5"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows10.lean",
+      "role": "canonical-lean-source",
+      "bytes": 64211,
+      "sha256": "7a311d08d804b99bccb8d9aa5abc306974589462bc3d96cf3b04deeef3d679f3"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows11.lean",
+      "role": "canonical-lean-source",
+      "bytes": 42675,
+      "sha256": "29144ed3a3093679cdfe833c4e335531468a072447625d059fc2ab1017e2e845"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows12.lean",
+      "role": "canonical-lean-source",
+      "bytes": 42675,
+      "sha256": "ba8c11e4d3ec7a0552794949cac828d3cdb628a0eb4434a971eb88208fde34d4"
+    },
+    {
+      "path": "lean/CollatzShadowing/Generated/T10J32HighBitTailCWRows13.lean",
+      "role": "canonical-lean-source",
+      "bytes": 42675,
+      "sha256": "a93671ecc9747bfea92c2900afc115fbd41cc68e9c41aa0a88943eecb88496d5"
+    },
+    {
+      "path": "lean/CollatzShadowing/IntegerAtomTilt.lean",
+      "role": "canonical-lean-source",
+      "bytes": 6220,
+      "sha256": "39320f3fd4f45feafce25c7b0fac7fb4d3c1c9562368c9ccc5072b3151d1b701"
+    },
+    {
+      "path": "lean/CollatzShadowing/Inventory.lean",
+      "role": "canonical-lean-source",
+      "bytes": 4875,
+      "sha256": "af0421d3691a2a3a626cf7f2d62c798fde808ebcbdce2e62ad8c86091a29d547"
+    },
+    {
+      "path": "lean/CollatzShadowing/JointAtomDictionary.lean",
+      "role": "canonical-lean-source",
+      "bytes": 7053,
+      "sha256": "41ed60218c3467983efa7f41aefa862334fd76aa0137ebcf4cc4773a2f27bd71"
+    },
+    {
+      "path": "lean/CollatzShadowing/LastExponentTransport.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5063,
+      "sha256": "fb8d7098b576f653f0989efbdb9264f951ffd7a9eb16a0b406bd3433f9e165f0"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/BoundedSufficiency.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5480,
+      "sha256": "9845579877ddfbec6d51b26b0fa111f22ccaec55d2c46f5c21d541c453ee0130"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/CertifiedGap.lean",
+      "role": "canonical-lean-source",
+      "bytes": 1904,
+      "sha256": "6135f346954637562d37688c6555a287a9f13314c19d5d65546113b155dd31d3"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/Complements.lean",
+      "role": "canonical-lean-source",
+      "bytes": 9051,
+      "sha256": "97fd983138864e09505b4c167f83e4f08be26b6cd089362b60d73043b9f1ed9a"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/CriticalBound.lean",
+      "role": "canonical-lean-source",
+      "bytes": 9144,
+      "sha256": "28e91696f06366695e2bef26523a840458ad072493fffc9b38996cbcf05e06b1"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/CriticalGridInitialization.lean",
+      "role": "canonical-lean-source",
+      "bytes": 4486,
+      "sha256": "e8dd466d2bcd0d5a57f367ecca778fac54760497911ed36d061ffb50a404272e"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/CriticalTreeGridData.lean",
+      "role": "canonical-lean-source",
+      "bytes": 488311,
+      "sha256": "9f363a573fda71033183c10b1f33513ceac011bd4ce2d2b8f45907b02349b38d"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/GapCertificate.lean",
+      "role": "canonical-lean-source",
+      "bytes": 6530,
+      "sha256": "fd4bdeb2c08027af55897d77d47a0fc794eae13825fa3110aed03ff50513ca74"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/GapPotential.lean",
+      "role": "canonical-lean-source",
+      "bytes": 4233,
+      "sha256": "e74a8fbcaba0d12aee16e68291ac02539b74bfaebad066b6fc3d65aa0534849f"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/GapReflectedData.lean",
+      "role": "canonical-lean-source",
+      "bytes": 40723,
+      "sha256": "694bf8985c6587e4f4c9e9d87f033d817fb42603b4638de169548a0dc2ccb155"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/GapTransfer.lean",
+      "role": "canonical-lean-source",
+      "bytes": 4002,
+      "sha256": "3bede228288b6aff3c940e9b930364497510e4947b2b0c37ee09f38542d7be8e"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/Green.lean",
+      "role": "canonical-lean-source",
+      "bytes": 26431,
+      "sha256": "10d09559bce4d7526374d31ed9e1659481cda7ffb944768f274be72076288526"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/GreenBounds.lean",
+      "role": "canonical-lean-source",
+      "bytes": 11620,
+      "sha256": "9cd303f373e23debd057ab2d44842c53957a90bd3187ce5a6d552b830a96347a"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/GreenDecay.lean",
+      "role": "canonical-lean-source",
+      "bytes": 15343,
+      "sha256": "2cb0b3756b01ee7e7c5cf17929ecff234a3abda1213c1a6d52d7b7a0b54fb212"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/GreenPaths.lean",
+      "role": "canonical-lean-source",
+      "bytes": 9447,
+      "sha256": "c3d53049fa871a1d185c336bc64d134ea8b06c18770769d6e607a1f2e328d26e"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/GreenPower.lean",
+      "role": "canonical-lean-source",
+      "bytes": 11136,
+      "sha256": "a9e50b56c71979619b0575e697d3e5ae735ba3f2c18c71a47a54057318ee8b80"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/GridTransfer.lean",
+      "role": "canonical-lean-source",
+      "bytes": 6950,
+      "sha256": "56c313a61d3eeaae6e1b5ae014473a0551896e93e683dcd697c869baea519f9a"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/LogNecessity.lean",
+      "role": "canonical-lean-source",
+      "bytes": 10477,
+      "sha256": "1becb1cae9e068e61641dc131b12e5b548b7b8ddbb409f5763fd59e2af369bbe"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/Main.lean",
+      "role": "canonical-lean-source",
+      "bytes": 4133,
+      "sha256": "03c441f31d2397f7cb0c5e170596eb1262ce57411b69ab804b17c8199545eab6"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/Necessity.lean",
+      "role": "canonical-lean-source",
+      "bytes": 13260,
+      "sha256": "ffda7cc37a63c78b6e709f7dac09baf399c08ba5f214a332a4a54f44678a7126"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/Operator.lean",
+      "role": "canonical-lean-source",
+      "bytes": 2616,
+      "sha256": "f15ed0cc471be53d4a06afad1460a49f62f5edd7c1542c74b5165bcdf69b616a"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/PortalExponents.lean",
+      "role": "canonical-lean-source",
+      "bytes": 4929,
+      "sha256": "b9f174c90c7d1572ba06bc34987b522a206e039a6d178f19bf42dea3550d79b4"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/ReflectedFinite.lean",
+      "role": "canonical-lean-source",
+      "bytes": 14507,
+      "sha256": "b813d885f27acc0a4111db146361b4065d486626d92f150fc185e676f03e3fc2"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/ReflectedRepresentatives.lean",
+      "role": "canonical-lean-source",
+      "bytes": 7185,
+      "sha256": "248250d747d31e20f464b50b0aa1d19ace8e0a766ef3c3e5f39a6e3c2132b17e"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/ReflectedRows.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5286,
+      "sha256": "5987e2a5067f85fb340a09240d947a0eeab17b0fe2b41b52abe799b04dacf497"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/ReflectedTailBound.lean",
+      "role": "canonical-lean-source",
+      "bytes": 9017,
+      "sha256": "504fdbcc86cf0e565a8b737f6c7c1998c2bfcb9c947865dbc73aa0e9d407384f"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/RowMaximum.lean",
+      "role": "canonical-lean-source",
+      "bytes": 18057,
+      "sha256": "b89413f0330d76e1b4048eba5d4964e76d84756a68dfec49191213c25d50ed77"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/Rows.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5903,
+      "sha256": "2815ba6a1f001d40c4ca7108b4b4e873b298d20a97078947fd9993b01fb010ab"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/SparseGrid.lean",
+      "role": "canonical-lean-source",
+      "bytes": 2227,
+      "sha256": "dc84aead3c2eec6b360d6aa25b932e2221a197da63c161cd04b3348aba344eb9"
+    },
+    {
+      "path": "lean/CollatzShadowing/LogFloor/Tail.lean",
+      "role": "canonical-lean-source",
+      "bytes": 13419,
+      "sha256": "a05470d1e922e5277290fe9f62df1cf64e1c92db783c9c71d4beb0a1f6dc34a5"
+    },
+    {
+      "path": "lean/CollatzShadowing/MarkedSection.lean",
+      "role": "canonical-lean-source",
+      "bytes": 7066,
+      "sha256": "a506a8fb2fd989ad404f5d76c953879bb100794ba42d2ba52b165ced48beb224"
+    },
+    {
+      "path": "lean/CollatzShadowing/NoInfinite.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5775,
+      "sha256": "f5892328529bceb33806a3ada9a27ac6ab40f04ac84fe67a5c9a7873931ea1de"
+    },
+    {
+      "path": "lean/CollatzShadowing/NonreturnCounting.lean",
+      "role": "canonical-lean-source",
+      "bytes": 10094,
+      "sha256": "dbaa61d80d30377bb55d410a90308ebaf13fda6719b7f5cdd8edbd0667845c7c"
+    },
+    {
+      "path": "lean/CollatzShadowing/Operator.lean",
+      "role": "canonical-lean-source",
+      "bytes": 7685,
+      "sha256": "60bbc9b51eaba7e48eb98ad764a5c5e7ed03bd9f4d37d1e2febf95f6b04b7020"
+    },
+    {
+      "path": "lean/CollatzShadowing/OrbitReciprocal.lean",
+      "role": "canonical-lean-source",
+      "bytes": 21506,
+      "sha256": "750ee15525eea3dd9f7ea7cb1a90a9d07425680555949e322251a073c24875e0"
+    },
+    {
+      "path": "lean/CollatzShadowing/Phantom.lean",
+      "role": "canonical-lean-source",
+      "bytes": 10715,
+      "sha256": "450cbfee940cd1a459a628a5b3436b6993dacd48bb888323e6272d1e5faf2e80"
+    },
+    {
+      "path": "lean/CollatzShadowing/PrecisionTax.lean",
+      "role": "canonical-lean-source",
+      "bytes": 10853,
+      "sha256": "7039983b46f890b8166016a47a566b91aa43fa9dd14f71c4238be61339f78989"
+    },
+    {
+      "path": "lean/CollatzShadowing/PrecisionTemplates.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5315,
+      "sha256": "f97b07c64e855bae5b4992d1ab47f797c47308c06d18fbea0015a57e63e694b8"
+    },
+    {
+      "path": "lean/CollatzShadowing/PrefixOptimality.lean",
+      "role": "canonical-lean-source",
+      "bytes": 10295,
+      "sha256": "3502bb39d0e384b607c3be72d8b33cbcfe58b0eb33cd0a589267bc2b23b0b61d"
+    },
+    {
+      "path": "lean/CollatzShadowing/QuadraticOccupation.lean",
+      "role": "canonical-lean-source",
+      "bytes": 6537,
+      "sha256": "5af51a6b1a263905d324a2f76b9aea3e11b22843c3e293d664ad1d6fc2f0c935"
+    },
+    {
+      "path": "lean/CollatzShadowing/QuadraticTransfer.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5361,
+      "sha256": "37e97b51e52a2ab172bee9f854f8e26ad128cdd9d5df1ab06517efbeb3256911"
+    },
+    {
+      "path": "lean/CollatzShadowing/RelativeMassFlow.lean",
+      "role": "canonical-lean-source",
+      "bytes": 4940,
+      "sha256": "b0ab4b4a61d1c083aa5b64c687d053d70ad07e845936d49d76a245920ac8a8fc"
+    },
+    {
+      "path": "lean/CollatzShadowing/ReturnBlocks.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5529,
+      "sha256": "5dfefe3d662a33faf118b96316e340724b48578bfdda5ed4f8d11e99d9c98bfd"
+    },
+    {
+      "path": "lean/CollatzShadowing/RootPoolBudget.lean",
+      "role": "canonical-lean-source",
+      "bytes": 12360,
+      "sha256": "708adbde011385e816eb556baf892d2fc1b8173e8be94441f041ffdcd786491d"
+    },
+    {
+      "path": "lean/CollatzShadowing/SectionCoverage.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5740,
+      "sha256": "c872fa38d57a6266ded742e60729008ea32abdbd026a814d1bf55aeae93c4fae"
+    },
+    {
+      "path": "lean/CollatzShadowing/SectionReturn.lean",
+      "role": "canonical-lean-source",
+      "bytes": 6536,
+      "sha256": "783a8a80077e0ff682c5e2811bef8ca3cb298f61627f0ecf7194e2ab48683b5d"
+    },
+    {
+      "path": "lean/CollatzShadowing/Shadowing.lean",
+      "role": "canonical-lean-source",
+      "bytes": 7869,
+      "sha256": "ad879965552ea117138e983dad0ea67778412d795d2a35569ee315479a7f2ab1"
+    },
+    {
+      "path": "lean/CollatzShadowing/ShortcutCoverage.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5571,
+      "sha256": "0361ddac99645ccffe01889c9cb77c53cdbc77cb29583aada34d885a37f933ba"
+    },
+    {
+      "path": "lean/CollatzShadowing/SiblingBasins.lean",
+      "role": "canonical-lean-source",
+      "bytes": 7531,
+      "sha256": "be52e08bc88fa9551e3485042aacb9f2b2c22e9d67dc67df15aac0fca2165ad0"
+    },
+    {
+      "path": "lean/CollatzShadowing/SiblingPool.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5258,
+      "sha256": "851c32eb349dfdb668e2d9b6a2c1bf0891897cd989f022b344d83fa81fa536e9"
+    },
+    {
+      "path": "lean/CollatzShadowing/SignedTransport.lean",
+      "role": "canonical-lean-source",
+      "bytes": 3737,
+      "sha256": "b5dd9912e48acdcf34b84209e50fa0dc6e8389db4baea4976f11ed86a76e3018"
+    },
+    {
+      "path": "lean/CollatzShadowing/SpineDispersion.lean",
+      "role": "canonical-lean-source",
+      "bytes": 7501,
+      "sha256": "79af91e4b456506c4bb5f9a276d70c3989b54a25178c9a79889e348ba0add0b3"
+    },
+    {
+      "path": "lean/CollatzShadowing/SwitchingPrecision.lean",
+      "role": "canonical-lean-source",
+      "bytes": 7313,
+      "sha256": "5c46e18eaa117e49bb1f1d736fd674e34a6e4c4bda609b04a8ae1a62414b63b1"
+    },
+    {
+      "path": "lean/CollatzShadowing/Syracuse2Adic.lean",
+      "role": "canonical-lean-source",
+      "bytes": 7439,
+      "sha256": "fd0f8c6063f6cf3f80817d711923f0a2314e859b01c4b3504d6f9c4563151ea6"
+    },
+    {
+      "path": "lean/CollatzShadowing/SyracuseSingularity.lean",
+      "role": "canonical-lean-source",
+      "bytes": 4623,
+      "sha256": "1304b0f6dded064b0b9689f09468b37bc57c6a4c15a88be00e95292cb143b064"
+    },
+    {
+      "path": "lean/CollatzShadowing/ThreeTraceObstruction.lean",
+      "role": "canonical-lean-source",
+      "bytes": 10231,
+      "sha256": "e5faefc9c36199d499b5f97d8f2f8ce0bb6d59b4708d78b59217849e4270ee71"
+    },
+    {
+      "path": "lean/CollatzShadowing/TowerParameter.lean",
+      "role": "canonical-lean-source",
+      "bytes": 6811,
+      "sha256": "962944127fe3b29978cb36fb4c49ca155d756c56b631d1567c6dbe9aabfac94a"
+    },
+    {
+      "path": "lean/CollatzShadowing/TowerSuffix.lean",
+      "role": "canonical-lean-source",
+      "bytes": 13402,
+      "sha256": "6ff3d74c7f678943eef03a1ba2103ef73e91eb1c0261824ea3e69e2052738064"
+    },
+    {
+      "path": "lean/CollatzShadowing/TraceDensityBridge.lean",
+      "role": "canonical-lean-source",
+      "bytes": 7683,
+      "sha256": "ecc3d5ec9398cfaa7b6c391810cb590c0adfcbd8a41137213d3729a185ce9a83"
+    },
+    {
+      "path": "lean/CollatzShadowing/TwoEditSparsity.lean",
+      "role": "canonical-lean-source",
+      "bytes": 3944,
+      "sha256": "4d271a6d56d52259b25c10f541150a48d3ebe8746212e851cf0e99258aff2d75"
+    },
+    {
+      "path": "lean/CollatzShadowing/TwoSeed.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5530,
+      "sha256": "c2c9f7bb3216a0d9e4762aacb17cc1dae0e9b76e1ac5af04846441039a4864ef"
+    },
+    {
+      "path": "lean/CollatzShadowing/WeakBridge.lean",
+      "role": "canonical-lean-source",
+      "bytes": 44483,
+      "sha256": "b52c5d1aef108f9488104288299bf60331376055aca0b9f6f23932548b2c873e"
+    },
+    {
+      "path": "lean/CollatzShadowing/WeightedCounting.lean",
+      "role": "canonical-lean-source",
+      "bytes": 6068,
+      "sha256": "4eca3aec19993c35592be082ee04f666984c25a2c103d8402ba6065e4ba3b05d"
+    },
+    {
+      "path": "lean/CollatzShadowing/WeightedPredecessors.lean",
+      "role": "canonical-lean-source",
+      "bytes": 9904,
+      "sha256": "fea5787db21be701fbee0587ce173694e78b61c8aa48dd359b0a8bf5cffd1c5e"
+    },
+    {
+      "path": "lean/CollatzShadowing/WeightedVisits.lean",
+      "role": "canonical-lean-source",
+      "bytes": 5202,
+      "sha256": "f9a45d7c4c950b7d1028df8ae1146aab1b4625c1b0056d18402838e05dd47605"
+    },
+    {
+      "path": "lean/CollatzShadowing/WeightedWords.lean",
+      "role": "canonical-lean-source",
+      "bytes": 3683,
+      "sha256": "8867082623502544909da42330cd520220ac177dc56a220c1ee59a7ff84e8571"
+    },
+    {
+      "path": "lean/CollatzShadowing/WordProductEnvelope.lean",
+      "role": "canonical-lean-source",
+      "bytes": 8329,
+      "sha256": "85b5ad253999ac5f6786f203b114511a9418cf6757c02fae69c509d3de4a355b"
+    },
+    {
+      "path": "lean/CollatzShadowing/WordSurgery.lean",
+      "role": "canonical-lean-source",
+      "bytes": 3567,
+      "sha256": "1593c955d5b4b461bba98be1aae8352dd5caeae4b0ca8b19811d98ef6b375478"
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "role": "lean-build-pin",
+      "bytes": 3140,
+      "sha256": "83e5a26c8c107c4615a22196f6e911d51e2632d01d5a4138955b75a70a08fe74"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "role": "lean-build-pin",
+      "bytes": 762,
+      "sha256": "1afedb74a3cf1e2bb139c954ff54bf474efdc204375401799eca58b98a56d80d"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "role": "lean-build-pin",
+      "bytes": 25,
+      "sha256": "7dc000621e0046d1aada809e2b7177e64454645cf4c741e9daaf79c99ec2e7a2"
+    },
+    {
+      "path": "notes/post_v7_log_floor_v8_audit_2026-11-24/AUDIT_EN.md",
+      "role": "english-proof-audit",
+      "bytes": 7790,
+      "sha256": "87001913cf125b57645bbcdfe4cd68bbb5dd9457c2f26590224837f8725e0cf5"
+    },
+    {
+      "path": "notes/post_v7_log_floor_v8_audit_2026-11-24/PROOF_EN.md",
+      "role": "audited-proof-source",
+      "bytes": 15340,
+      "sha256": "8a919b23a43838e66c40647ac9127d993be14ee9b160099c62d9100ebd206c59"
+    },
+    {
+      "path": "notes/post_v7_log_floor_v8_audit_2026-11-24/verification/DIRECT_TILT_EN.md",
+      "role": "finite-check-notes",
+      "bytes": 6559,
+      "sha256": "6dbc80eb1cf4c1b6906cc6c0d4d193f02db349d24bd9fcd8ff78edcdbcaaa3a3"
+    },
+    {
+      "path": "notes/post_v7_log_floor_v8_audit_2026-11-24/verification/check_direct_tilt.py",
+      "role": "finite-check",
+      "bytes": 8232,
+      "sha256": "cefc295eac5dfd470997364e695a417f233fad165c88b42ca7b496fa0b537835"
+    },
+    {
+      "path": "notes/post_v7_log_floor_v8_audit_2026-11-24/verification/check_log_floor_chains.py",
+      "role": "finite-check",
+      "bytes": 2346,
+      "sha256": "010c05a46a238650c0423bb9014b10fcf235da1756683e9dffce82211db16355"
+    },
+    {
+      "path": "notes/post_v7_log_floor_v8_audit_2026-11-24/verification/check_log_floor_independent.py",
+      "role": "finite-check",
+      "bytes": 10118,
+      "sha256": "1ab8dbd57abdfbca67a99f22a83200c641b856606f4edb96b6da8b88e8f64163"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/CORRECTIONS_EN.md",
+      "role": "corrections",
+      "bytes": 2969,
+      "sha256": "34e02dcbfcade1eb93b8bec460279e87ea9c616c99aa82a8c3b3b0b931269e85"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/EXTERNAL_INPUTS_FULL_EN.md",
+      "role": "external-input-inventory",
+      "bytes": 52414,
+      "sha256": "2196bc76df9e09e1fa24b2222ae59c205d24c09e4607117baccf27b2f4f02a59"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/SPECTRAL_CLOSURE_EN.md",
+      "role": "renewal-theorem-draft",
+      "bytes": 7102,
+      "sha256": "7552525a1c8f66309be3addb74aa0994b0961d85a1251f29448335997507876c"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/verification/atom_closure_build/C_ExternalAtomAudit.final.log",
+      "role": "external-artifact-replay-receipt",
+      "bytes": 704,
+      "sha256": "0cf76962fd7177853e19af1927289597e4732ce430f97cd5d5fdbf8d21f8631b"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/verification/atom_closure_build/final_audit_receipt.json",
+      "role": "external-artifact-replay-receipt",
+      "bytes": 1516,
+      "sha256": "b08a9f4e1347f6fc86498b8c598853e6fa44a6715a2336cb20b14e0455e96fe7"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/verification/atom_closure_build/receipt.json",
+      "role": "external-artifact-replay-receipt",
+      "bytes": 374698,
+      "sha256": "46b8b78c43c3b85bf87906d042261176369a774754e042681372cfd09ad496d5"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/verification/check_markov_A2.py",
+      "role": "finite-check",
+      "bytes": 5951,
+      "sha256": "04cd8305fb0571d42318ea8b3ad683d8e7d607c570464e1cef036dd9baef9cae"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/verification/exact_phase_matrices.py",
+      "role": "finite-check",
+      "bytes": 10617,
+      "sha256": "8d374dbb6b4bb5e86f1e36027feff02d92784541567961ffb060cada3a8ed31a"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/verification/gen_reflected_gap_B5.py",
+      "role": "lean-certificate-generator",
+      "bytes": 2020,
+      "sha256": "a7c5691d40a165b14fc8b0cf04d70b9d433148adbfa3a95e49cac5aaf7d2d621"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/verification/gen_t10_complete_lean.py",
+      "role": "lean-certificate-generator",
+      "bytes": 10218,
+      "sha256": "954a7c3d4e8de85b59755be0c6d0e5b801fff8f0ad432be6b5a096bf2186526a"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/verification/gen_tree_grid_B5.py",
+      "role": "lean-certificate-generator",
+      "bytes": 9976,
+      "sha256": "ab9fb95e0df337685b6bb0d9dd36bd612719024e6c3a36d79d695f6a5c7658be"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/verification/lean/T10CriticalSymbolicComplete.build.log",
+      "role": "recorded-lean-check",
+      "bytes": 401,
+      "sha256": "816dd569589808c040672811967a143198511bb688a6b5d6cb74e8dc5ab11b56"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/verification/lean/T10CriticalSymbolicComplete.lean",
+      "role": "standalone-lean-certificate",
+      "bytes": 7374,
+      "sha256": "1dcbae6dda686cc79093bbe47079a61f25add59553816b413366f560bf10ccc1"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/verification/renewal_series.py",
+      "role": "finite-check",
+      "bytes": 4916,
+      "sha256": "60cbcdf142cc097ea9aaecd8d01ce2eec3b5a551bcc7ebbaf4fa66147b4ac253"
+    },
+    {
+      "path": "notes/post_v7_verification_2026-12-01/verification/renewal_structure_check.py",
+      "role": "finite-check",
+      "bytes": 11565,
+      "sha256": "42f92005424d66974743da9f128751708405c52f3fc6e7005fcc8632ca7e9301"
+    },
+    {
+      "path": "notes/v8_release_2026-12-02/LITERATURE_SEARCH_EN.md",
+      "role": "english-literature-search",
+      "bytes": 2399,
+      "sha256": "1193f07c1d05af6ed45e77559b4e5a8062a45fd9c8e64bab269f481ed830749a"
+    },
+    {
+      "path": "notes/v8_release_2026-12-02/verification/LogFloorAxiomAudit.lean",
+      "role": "axiom-audit-source",
+      "bytes": 468,
+      "sha256": "06651b212ef35a3e23d6bd9d6dafd63b4157131100a9a4b1feed8c6e5d7ebeb9"
+    },
+    {
+      "path": "notes/v8_release_2026-12-02/verification/clean_build.log",
+      "role": "recorded-clean-build",
+      "bytes": 33817,
+      "sha256": "51d2e9131b8036dbb93049f2b83f8bde0c18a2466d992c823f585a764fc7b366"
+    },
+    {
+      "path": "notes/v8_release_2026-12-02/verification/latex_build.log",
+      "role": "recorded-paper-build",
+      "bytes": 846,
+      "sha256": "ef8d6b2fe5d5d1b823a9348c4eed4ee9e0c5d880a889c0f84e3e1130ddf5283d"
+    },
+    {
+      "path": "notes/v8_release_2026-12-02/verification/logfloor_axioms.log",
+      "role": "recorded-axiom-audit",
+      "bytes": 1657,
+      "sha256": "acebd1237a58556332f05bc9466835cded16deac5fdebb6bac334588b3ba2ba0"
+    },
+    {
+      "path": "notes/v8_release_2026-12-02/verification/release_receipt.json",
+      "role": "release-verification-receipt",
+      "bytes": 1722,
+      "sha256": "a27406ceb322ebcb415ac02dc5e74b47ab1963a7724c0fdcd62fbff648bb0f38"
+    },
+    {
+      "path": "paper/collatz_spectral_reduction_v8.tex",
+      "role": "paper-source",
+      "bytes": 17594,
+      "sha256": "c85e5f726c6da469e6911a5392d0feba905ebfd97da5e69ee2580263bc03b490"
+    },
+    {
+      "path": "paper/v8_sections/bibliography.tex",
+      "role": "paper-source",
+      "bytes": 9013,
+      "sha256": "fa4cc7c44c531317aad0979600894cc42ee9956b2f32760b574e8560b91e68e3"
+    },
+    {
+      "path": "paper/v8_sections/log_floor.tex",
+      "role": "paper-source",
+      "bytes": 14337,
+      "sha256": "b7d6d42a5bb9e3b446dfa8a3c9f34104e9708b2b0f88eac1c1bf5bd517d81203"
+    },
+    {
+      "path": "paper/v8_sections/return_operator.tex",
+      "role": "paper-source",
+      "bytes": 8944,
+      "sha256": "eeb8ca2b67fc489f20913558011b6a17571cf068f228c042cab61cce0093b9bf"
+    },
+    {
+      "path": "paper/zenodo_v8_bundle_README.md",
+      "role": "archive-readme",
+      "bytes": 3560,
+      "sha256": "36f8dd39105a49d57694818f0b1d3f503a26d4db3e7a3ec439643fa269019aa8"
+    },
+    {
+      "path": "paper/zenodo_v8_description.html",
+      "role": "publication-metadata",
+      "bytes": 2697,
+      "sha256": "87b91d48df25134506b9b782e6a8b0c25768ef26c685ed9abbdf26955e47fda9"
+    },
+    {
+      "path": "paper/zenodo_v8_title.md",
+      "role": "publication-metadata",
+      "bytes": 145,
+      "sha256": "d736a72a11ec686aeef52f426f7f23b55d2b6e4e3470e80730776c690261b100"
+    },
+    {
+      "path": "scripts/build_zenodo_v8_bundle.py",
+      "role": "archive-builder-and-verifier",
+      "bytes": 18075,
+      "sha256": "854f309c7ad601b05f127acb70cdf600aa416164e882c7226a971edb1f68311d"
+    },
+    {
+      "path": "scripts/md_proof_to_tex.py",
+      "role": "paper-section-converter",
+      "bytes": 2016,
+      "sha256": "20e9d1eaeab4a169a7030765752d3b6cfd7edc64cd550bb1140b8f3242600237"
+    }
+  ]
+}

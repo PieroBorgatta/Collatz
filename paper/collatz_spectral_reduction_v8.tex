@@ -1,0 +1,321 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{geometry,booktabs,longtable,array,enumitem,microtype,seqsplit}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\geometry{margin=2.65cm}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ttbr}[1]{\nolinkurl{#1}}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\U}{\mathcal U}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,
+ urlcolor=blue!45!black,pdftitle={A Critical Logarithmic Criterion for Syracuse Inverse Weights, with a Lean Formalization, and a Renewal Formula for the Critical Return Operator},pdfauthor={Piero Borgatta}}
+\title{A Critical Logarithmic Criterion for Syracuse Inverse Weights,\\
+with a Lean Formalization, and a Renewal Formula\\
+for the Critical Return Operator\\[0.4em]
+\large Version 8: a technical continuation of the phantom-shadowing programme}
+\author{Piero Borgatta\thanks{Independent researcher.
+Correspondence: \texttt{info@pieroborgatta.com}.
+ORCID: \href{https://orcid.org/0009-0001-8025-2405}{0009-0001-8025-2405}.}}
+\date{2 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This technical continuation of version~7 contains three results and a
+verification record. First, on the integer inverse graph of the Syracuse
+map we determine exactly how slowly a floor may decay if it is to lie
+below a positive weight $h$ with $Kh\le\frac32h$: for a nonincreasing
+$\psi$, a weight above $c\,\psi(\ln(x+1))$ on one ternary unit class and
+bounded on another exists if and only if $\psi(t)=O(1/t)$, and a weight
+tending to zero there exists if and only if $\psi(t)=o(1/t)$. The
+sufficiency rests on an explicit numerical certificate at the tilt
+$103/200$; the necessity is an elementary two-class chain. Both
+criteria, the certificate, and three complements are formalized in
+Lean~4 with Mathlib and depend only on the three standard axioms.
+Second, the averaged ``critical return operator'' measured in version~3
+has an exact renewal structure: its limit is a rank-one matrix whose
+nonzero eigenvalue is the series $\rho_\infty=\sum 3^{-k}\approx0.0307952$
+over first-return words. This is a paper proof with finite checks; two
+statements of version~3 are corrected. Third, the external
+logarithmic-density input used conditionally in version~7 has had its
+published Lean proof replayed locally, and the labels attached to
+external results in earlier notes are made uniform.
+The inverse-weight criterion builds on a maximum mechanism and a finite
+potential due to Mahler and Weaver, which are credited. We found no
+identical statement in the sources consulted and make no claim of
+priority. The results concern weights on the inverse graph and averaged
+return statistics. They give no bound for an individual orbit, exclude
+no divergent orbit or nontrivial cycle, and do not solve the Collatz
+problem.
+\end{abstract}
+
+\begingroup\small\tableofcontents\endgroup
+
+\section{Purpose, contribution, and status}
+\label{sec:scope}
+Version~7 \cite{borgatta_v7} proved finite reciprocal budgets for
+injective orbits and reduced a conditional mass argument to one external
+logarithmic-density input. This version is a standalone continuation.
+Versions~1--7 are frozen and are not edited; corrections to them are
+recorded in Sections~\ref{sec:v3-errata} and~\ref{sec:labels}.
+
+Each assertion below carries one of five labels.
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Lean-checked.} The statement has a corresponding declaration
+in the pinned Lean~4.29.1 project, accepted with the axioms
+\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound} only.
+This applies to the criteria of Section~\ref{sec:log-floor} as listed in
+Section~\ref{sec:lean}, and to the finite matrix bounds of
+Section~\ref{sec:v3-errata}.
+\item \textbf{Paper proof.} Section~\ref{sec:log-floor} is also a
+complete paper proof, written before the formalization.
+Theorem~\ref{thm:renewal} is a paper proof only.
+\item \textbf{Finite executable check.} Exact-arithmetic scripts in the
+source archive; they support but do not replace the two labels above.
+\item \textbf{External.} A result of another author. Section~\ref{sec:labels}
+states for each one whether it was re-proved here, replayed, read, or
+only cited.
+\item \textbf{Open.} Stated as a question.
+\end{enumerate}
+
+\subsection{What is and is not claimed as a contribution}
+Residue-class row inequalities for the $3x+1$ inverse tree go back to
+Krasikov and to Applegate and Lagarias
+\cite{applegatelagarias1995,krasikovlagarias2003}; there they bound
+predecessor counts by a power of $x$. The use of a positive Green
+resolvent is standard \cite{verejones1967}. For the fair law, the
+two-term recurrence, the shared-prefix induction, the maximiser at
+the residue $-1$, and a nine-coefficient potential are due to Mahler
+\cite{mahlercomment} and Weaver \cite{weavercomment,weaver9v2}; the
+credit is repeated in \cite[Remark~4.5]{freelan200}. Related objects
+appear in \cite{weaver37,weaver135,leentilted,borgatta220}.
+
+The parts developed here are: the direct certificate at the non-fair tilt
+$z=103/200$ with a 27-coefficient potential; the use of the actual shifted
+height $\ln(x+1)$ in the Green sum; the two-class obstruction and its
+combination with the sufficiency into an exact criterion; and the Lean
+formalization. A search of the classical literature and of the titles
+and selected abstracts of the rStation Collatz preprints up to paper~274,
+carried out on 2~December 2026, found no identical statement. That
+search read abstracts only for the nearest items, did not consult
+subscription databases or the monograph literature on predecessor sets,
+and cannot exclude an equivalent result stated in another language, for
+example for harmonic functions on trees. We therefore say only that we
+did not find the statement, and claim no priority.
+
+\subsection{What changed after version~7}
+\begin{center}\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}}
+\toprule
+Topic & Version~7 or earlier & Present continuation\\
+\midrule
+Inverse weights & Conditional mass comparison; no sharp floor & Exact criterion $O(1/t)$, $o(1/t)$; Lean-checked\\
+Critical return operator & Finite matrices and two conjectures (version~3) & Renewal formula for the averaged limit; pointwise questions open\\
+Finite Lean matrices & One certificate on a truncated table & Complete matrix checked; correction recorded\\
+Logarithmic-density input & External, proof not rebuilt & External; published Lean proof replayed locally\\
+Evidence labels & Not uniform across notes & One rule, Section~\ref{sec:labels}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Conventions}
+The Syracuse map is $S(x)=(3x+1)/2^{\nu_2(3x+1)}$ on positive odd
+integers. A \emph{unit} is a positive odd integer not divisible by~3, and
+$\U$ is the set of units. Section~\ref{sec:log-floor} restates its own
+notation. Logarithms are natural unless a base is written.
+
+\section{The critical logarithmic criterion for inverse weights}
+\label{sec:log-floor}
+This section reproduces the audited proof of 24~November 2026. Displayed
+formulas are numbered (1)--(9) within the section. The numerical
+statements (3) and (4) were first established by two independent
+exact-arithmetic replays and are now also Lean-checked
+(Section~\ref{sec:lean}).
+
+\input{v8_sections/log_floor}
+
+\section{Lean formalization of Section~\ref{sec:log-floor}}
+\label{sec:lean}
+The directory \ttbr{lean/CollatzShadowing/LogFloor} contains 31 modules,
+about 6{,}800 lines. They were written by AI assistants following a staged
+plan and then reviewed; the review compared the final statements with the
+Statement of Section~\ref{sec:log-floor} and checked axioms from the
+compiled modules.
+
+\subsection{Statements}
+A weight is a function $h:\N\to[0,\infty]$; only its values on units
+matter. \ttbr{IsUnitOdd x} means $x$ odd and $3\nmid x$. The operator is
+\[
+ (Kh)(y)=\sum_{e\ge1}\mathbf 1[\,2^ey\equiv1\ (3),\ I_e(y)\in\U\,]\,
+ \frac{3}{2^e}\,h(I_e(y)),\qquad I_e(y)=\frac{2^ey-1}{3},
+\]
+a sum in $[0,\infty]$. A \texttt{FloorWeight} for $\psi$, $b$, $k$ is a weight that is
+finite everywhere, positive on units, satisfies $Kh\le\frac32h$ on units,
+and satisfies $c\,\psi(\ln(x+1))\le h(x)$ for some $c>0$ and all units
+$x\equiv b\pmod{3^k}$. The two main theorems are, for
+$\ell,k\ge1$, $3\nmid a$, $3\nmid b$, and $\psi$ positive and nonincreasing
+on $[\ln2,\infty)$:
+\begin{itemize}[leftmargin=*]
+\item \texttt{critical\_log\_floor\_iff}: there is a floor weight bounded on
+the units $y\equiv a\pmod{3^\ell}$ if and only if $\psi(t)=O(1/t)$;
+\item \texttt{critical\_log\_floor\_decay\_iff}: there is a floor weight
+with $h(y)\to0$ along the units $y\equiv a\pmod{3^\ell}$ if and only if
+$\psi(t)=o(1/t)$.
+\end{itemize}
+
+\begin{center}\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}}
+\toprule
+Paper statement & Lean declaration (module)\\
+\midrule
+Row recurrences (1), (2); periodicity & \ttbr{row_step}, \ttbr{row_class_two}, \ttbr{row_neg_one}, \ttbr{row_periodic} (\texttt{Rows})\\
+Maximum at $-1$, bound $5/3$, from the gap & \ttbr{row_le_max}, \ttbr{critical_row_lt_five_thirds} (\texttt{RowMaximum})\\
+Finite checks (3): 88{,}572 grid residues, 19{,}683 representatives, 81 reflected rows & \ttbr{critical_initial_envelope}, \ttbr{critical_head_mass} (\texttt{CriticalGridInitialization}); \ttbr{critical_reflected_rate}, \ttbr{critical_reflected_four} (\texttt{ReflectedFinite})\\
+Gap (4) & \ttbr{critical_gap} (\texttt{CertifiedGap})\\
+Tail $K^k1(y)\le(6k+2)y+1$ & \ttbr{fixed_target_tail} (\texttt{Tail})\\
+Green identity and $h<307$ & \ttbr{K_green}, \ttbr{critical_green_lt_307} (\texttt{Green}, \texttt{CriticalBound}); \ttbr{critical_weight} (\texttt{Complements})\\
+Power floors, $1\le\sigma\le17/16$ & \ttbr{power_green_bound} (\texttt{GreenPower}); \ttbr{critical_power_weight} (\texttt{Complements})\\
+Portal exponents; finite chain (9) & \ttbr{exists_portal_exponents} (\texttt{PortalExponents}); \ttbr{finite_two_ball} (\texttt{Necessity})\\
+Necessity, both orders & \ttbr{critical_log_floor_necessary}, \ttbr{critical_log_floor_littleO_necessary} (\texttt{LogNecessity})\\
+Sufficiency, both orders & \ttbr{critical_log_floor_bounded_sufficient} (\texttt{BoundedSufficiency}); \ttbr{critical_log_floor_littleO_sufficient} (\texttt{GreenDecay})\\
+Sufficiency on a sub-domain $D$ & \ttbr{critical_log_floor_bounded_sufficient_on}, \ttbr{critical_log_floor_littleO_sufficient_on} (\texttt{Complements})\\
+Matching lower order along targets & \ttbr{power_floor_lower_sequence} (\texttt{Complements}), for every $\sigma\ge1$\\
+\bottomrule
+\end{longtable}
+\end{center}
+
+The sub-domain statements use the operator restricted to parents in an
+arbitrary set $D$; the weight is the global one, since the restricted
+operator has fewer nonnegative terms. The finite numerical data are
+discharged by kernel evaluation of closed statements over natural numbers
+(\texttt{decide +kernel}); no \texttt{native\_decide}, no added axiom and
+no \texttt{sorry} occurs in these modules.
+
+\subsection{Build record and limits}
+The source archive contains the log of a build of the whole library from
+an empty project build directory, made for this release, and the output of
+\texttt{\#print axioms} for the declarations above. The following limits
+apply.
+\begin{itemize}[leftmargin=*]
+\item Mathlib was taken from its compiled cache and not rebuilt. No
+independent kernel or external checker was run.
+\item Lean and Mathlib are pinned to~4.29.1, which predates the kernel
+soundness fix documented for~4.32.2 and later defensive checks
+\cite{lean4322,lean4340}. No exploit is known to affect this development;
+the reported fact is acceptance by the pinned toolchain.
+\item Agreement between the Lean statements and the paper statement was
+checked by reading the definitions on which the two final theorems depend.
+It is not itself machine-checked.
+\item The earlier package still contains a documented finite list of
+\texttt{native\_decide} proofs; none is used by the modules of this
+section.
+\end{itemize}
+
+\input{v8_sections/return_operator}
+
+\section{External inputs and evidence labels}
+\label{sec:labels}
+
+\subsection{The logarithmic-density input of version 7}
+Section~4 of version~7 pays finite prefix-free off-path catalogues under
+one lower logarithmic-density premise. Its source is the uniform atom
+floor of El~Jaouhari \cite[Theorem~A]{eljaouhari2026}, combined with the
+passage in \cite[Section~2]{weaver12}.
+
+\begin{itemize}[leftmargin=*]
+\item \emph{Replayed.} The Lean artifact published with
+\cite{eljaouhari2026} was rebuilt locally at its pinned commit and
+toolchain (Lean~4.30.0-rc2): all 323 modules of the target closure
+compiled, and an audit file confirmed the six root declarations and their
+axioms. The receipts are in the source archive. Mathlib came from its
+cache; no independent kernel was used; the match between the artifact's
+Syracuse law and the one used in version~7 was checked by reading.
+\item \emph{Re-proved on paper.} The implication from the atom floor to
+the logarithmic-density statement was re-derived and checked.
+\end{itemize}
+The correct label for this input is therefore: \emph{external theorem
+whose published Lean proof was replayed locally}. It is not a result of
+this project, and version~7's conditional wording stands.
+
+\subsection{One rule for labels}
+Earlier notes of this project describe the same external result with
+different words in different places. From this version on, each external
+result used as a premise carries exactly one of three labels:
+\emph{verified here} (re-proved on paper with a check, or a Lean artifact
+replayed in full, with a receipt); \emph{read} (statement and proof outline
+checked against the text); \emph{cited} (attribution only, no local theorem
+depends on it). A local theorem inherits the weakest label among its
+premises. Applying the rule gives the following corrections of wording.
+None is a mathematical error.
+\begin{enumerate}[leftmargin=*]
+\item Theorem~8 of \cite{weaver48} and the absorbing-word theorem of
+\cite{weaver81}, called ``available'' or ``already solved in the
+literature'' in version~7 and in the Lean status file, are
+\emph{read} external analytic inputs from preprints.
+\item The ancestor-decay and non-atomicity statements described there as
+``already available'' are likewise \emph{read}.
+\item The atom floor, stated without a conditional in four notes of
+24~November, is \emph{verified here} in the sense of the preceding
+subsection, and remains external.
+\item The uniform predecessor floor attributed to Wren is conditional on a
+joint-atom hypothesis in its source; ``already proved'' in one note and in
+\cite{borgatta220} should read ``external, conditional''.
+\item An external Lean artifact of Mazur had been replayed
+in full in September 2026; later notes that describe it as not compiled
+understate the record.
+\item ``Unconditionally'' in one note of 24~November means ``without
+assuming an unbounded orbit''; the argument still imports
+\cite{weaver12,weaver37}.
+\item Two results since re-proved locally (an absorption lemma of Leen and
+a packing lemma of Valbuena \cite{valbuena2026}) were still labelled
+external.
+\item Version numbers of several cited preprints differ between notes;
+this paper's bibliography fixes the versions actually read.
+\item The project's index of sources lacked entries for five cited
+rStation preprints; the bibliography here is complete for this paper.
+\end{enumerate}
+The historical notes keep their original text. The file
+\ttbr{notes/post_v7_verification_2026-12-01/CORRECTIONS_EN.md} in the
+archive lists the affected files and passages.
+
+\section{Limits and open questions}
+\label{sec:limits}
+The criterion of Section~\ref{sec:log-floor} concerns the existence of
+weights on the inverse graph. A weight with $Kh\le\frac32h$ is a
+supersolution for a positive operator; it is not a Lyapunov function
+for forward orbits, and the criterion says how weak such a certificate
+must be on a ternary class, not that one decides any orbit. The
+necessity direction uses the full graph.
+Theorem~\ref{thm:renewal} is an averaged statement over sources; the
+sourcewise analogue is false in the project's data, and the uniform
+conjectures of version~3 remain open.
+
+AI assistants supported literature retrieval, drafting, symbolic
+derivations, Lean development and adversarial review. Several assistants
+reviewed one another's work; they are not independent human referees.
+The named human author directs the programme and is responsible for the
+manuscript. Cross-review and successful finite checks do not certify
+mathematical novelty. The wider methodology is described in the
+repository's \texttt{METHODOLOGY.md}.
+
+Open questions: an effective form of the necessity constants; whether the
+power range $1\le\sigma\le17/16$ in the upper bound can be extended; a
+pointwise statement for the return operator; and, as before, any argument
+that excludes an exceptional integer orbit.
+
+\input{v8_sections/bibliography}
+\end{document}
