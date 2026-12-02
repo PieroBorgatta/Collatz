@@ -400,3 +400,18 @@ Quattro correzioni di formulazione, tutte applicate:
   pulito, lo script passa dall'archivio estratto. Commit `adce909` + nota.
 - Zenodo, bozza `24752680`: file sostituiti, MD5 coincidenti, salvata.
   **Non pubblicata.**
+
+## 20. v8 PUBBLICATA (2 dicembre 2026) — stato corrente
+
+- Piero ha pubblicato la bozza: <https://zenodo.org/records/24752680>,
+  DOI `10.5281/zenodo.24752680`, versione 8.0.0. v8 è ora congelata come v1–v7.
+- Verificato dall'API pubblica: stato "published", 31 riferimenti; PDF e zip
+  scaricati e confrontati byte per byte con i file locali
+  (`notes/v8_release_2026-12-02/publication_receipt.json`).
+- README aggiornato (annuncio, badge, sezione Paper, tabella versioni);
+  `scripts/published_pdf_checksums.json` include v8.
+- Push su GitHub richiesto da Piero: vedi l'esito nel messaggio finale della
+  sessione o in `git log origin/main`.
+- Per il seguito: ogni correzione a v8 richiede una v9. L'estensione Lean
+  dell'intervallo di σ oltre 17/16 e la ricerca del tilt massimo restano
+  aperte; il secondo verificatore al tilt 0,515001 non è stato rieseguito qui.

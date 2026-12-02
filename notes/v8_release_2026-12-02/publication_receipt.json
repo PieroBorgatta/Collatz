@@ -1,0 +1,36 @@
+{
+  "schema": "collatz-v8-publication-receipt-1",
+  "verified_at_utc": "2026-12-02T16:10:36.934422+00:00",
+  "record_id": 24752680,
+  "doi": "10.5281/zenodo.24752680",
+  "concept_doi": "10.5281/zenodo.20021537",
+  "record_url": "https://zenodo.org/records/24752680",
+  "version": "8.0.0",
+  "title": "A Critical Logarithmic Criterion for Syracuse Inverse Weights, with a Lean Formalization, and a Renewal Formula for the Critical Return Operator",
+  "publication_date": "2026-12-02",
+  "status": "published and publicly retrievable without authentication",
+  "published_by": "the author, from a draft prepared and uploaded with AI assistance",
+  "reference_count": 31,
+  "metadata_checks": "Public API reports status published, version 8.0.0, date 2026-12-02 and 31 references; the concept's latest-version endpoint resolves to this record.",
+  "files": [
+    {
+      "name": "collatz_spectral_reduction_v8.pdf",
+      "bytes": 160589,
+      "sha256": "c02ddab3c22bd8b01134fffaacf9bf68a592f68f71ed029e457905fc21103daf",
+      "md5": "d1f8b60bf86c5d8b48b94471817eeaf0",
+      "public_download": "https://zenodo.org/api/records/24752680/files/collatz_spectral_reduction_v8.pdf/content",
+      "byte_identical_to_local": true
+    },
+    {
+      "name": "collatz_spectral_reduction_v8_supplementary.zip",
+      "bytes": 843281,
+      "sha256": "2b55f25d30b81e725e2fbe274f4c878d939e939c78a0f9138c4cfae63cf2748e",
+      "md5": "17c3603faf758948b6ce303322988460",
+      "public_download": "https://zenodo.org/api/records/24752680/files/collatz_spectral_reduction_v8_supplementary.zip/content",
+      "byte_identical_to_local": true
+    }
+  ],
+  "proof_snapshot_baseline": "a5fa29b35ad545e2e66b05f692b3981b56fb5250",
+  "source_archive_manifest": "paper/zenodo_v8_manifest.json",
+  "boundary": "This receipt records publication and byte identity, not independent mathematical refereeing, a current-kernel replay, or an established claim of novelty."
+}

@@ -1,5 +1,27 @@
 # Phantom Orbit Shadowing for the Collatz Conjecture
 
+**Version 8 release, 2 December 2026:** the continuation
+[A Critical Logarithmic Criterion for Syracuse Inverse Weights, with a Lean
+Formalization, and a Renewal Formula for the Critical Return
+Operator](paper/collatz_spectral_reduction_v8.pdf) determines exactly how
+slowly a floor may decay below a superharmonic weight on the integer
+inverse graph of the Syracuse map (`O(1/t)` for a bounded weight,
+`o(1/t)` for a decaying one, between any two ternary unit classes). Both
+criteria and their numerical certificate are checked in Lean 4.29.1
+(`lean/CollatzShadowing/LogFloor/`, 29 modules, standard axioms only).
+It also gives a renewal formula for the averaged critical return operator
+of version 3 (paper proof), two corrections to version 3, and a uniform
+labelling of external inputs. The maximum mechanism and a finite potential
+used in the certificate are due to Mahler and Weaver; a recorded
+[literature search](notes/v8_release_2026-12-02/LITERATURE_SEARCH_EN.md)
+found no identical statement, and no priority is claimed. The results
+concern weights and averaged statistics, not individual orbits. The PDF and
+source archive are published as
+[version 8.0.0](https://doi.org/10.5281/zenodo.24752680); both public
+downloads were verified byte for byte against the local release files
+([receipt](notes/v8_release_2026-12-02/publication_receipt.json),
+[manifest](paper/zenodo_v8_manifest.json)).
+
 **Version 7 release, 16 November 2026:** the English continuation
 [Finite Orbit Budgets, Arithmetic Transport Barriers, and Paired-Path
 Certificates for Collatz](paper/collatz_spectral_reduction_v7.pdf)
@@ -56,6 +78,7 @@ motivated the technical continuation now published as v7.
 **26 September, H.2:** [signed-transport follow-up](notes/post_v6_signed_mass_2026-09-26/RESULTS_IT.md) proves on paper that all final-exponent corrections have only o(X) distinct images within a fixed dilation, even with arbitrary dyadic lifts. Six arithmetic lemmas are formalized; H remains open.
 
 [![DOI (latest)](https://img.shields.io/badge/DOI%20(latest)-10.5281%2Fzenodo.20021537-1682d4?logo=doi&logoColor=white)](https://doi.org/10.5281/zenodo.20021537)
+[![DOI (v8)](https://img.shields.io/badge/DOI%20(v8)-10.5281%2Fzenodo.24752680-1682d4?logo=doi&logoColor=white)](https://doi.org/10.5281/zenodo.24752680)
 [![DOI (v7)](https://img.shields.io/badge/DOI%20(v7)-10.5281%2Fzenodo.24284425-1682d4?logo=doi&logoColor=white)](https://doi.org/10.5281/zenodo.24284425)
 [![DOI (v6)](https://img.shields.io/badge/DOI%20(v6)-10.5281%2Fzenodo.22936057-1682d4?logo=doi&logoColor=white)](https://doi.org/10.5281/zenodo.22936057)
 [![DOI (v5)](https://img.shields.io/badge/DOI%20(v5)-10.5281%2Fzenodo.20554750-1682d4?logo=doi&logoColor=white)](https://doi.org/10.5281/zenodo.20554750)
@@ -83,14 +106,24 @@ Mathlib and `sorry`-free.
 
 ## Paper
 
-The latest published version is **v7**, published on 16 November 2026 at
+The latest published version is **v8**, published on 2 December 2026 at
+[doi:10.5281/zenodo.24752680](https://doi.org/10.5281/zenodo.24752680).
+The [English paper](paper/collatz_spectral_reduction_v8.pdf) has fifteen
+pages and thirty-one references. Its supplementary archive contains 168
+payload files, including all 119 canonical Lean sources, plus the checksum
+manifest. Regenerate it with `python3 scripts/build_zenodo_v8_bundle.py`.
+Each version's archive verifier is meant to be run from that archive's
+extracted root. From the repository root only the v8 verifier applies: the
+frozen v7 verifier expects the 90 Lean sources of its own release.
+
+The previous version is **v7**, published on 16 November 2026 at
 [doi:10.5281/zenodo.24284425](https://doi.org/10.5281/zenodo.24284425).
 The [English paper](paper/collatz_spectral_reduction_v7.pdf) has seventeen
 pages and nineteen references. Its supplementary archive contains 119
 payload files, including all 90 canonical Lean sources, plus the checksum
 manifest. The [publication receipt](notes/v7_release_2026-11-16/publication_receipt.json)
 records the public file checks.
-The v1–v7 PDFs are immutable Zenodo snapshots; their checksums are fixed in
+The v1–v8 PDFs are immutable Zenodo snapshots; their checksums are fixed in
 [`scripts/published_pdf_checksums.json`](scripts/published_pdf_checksums.json)
 and checked by
 [`scripts/check_published_pdfs.py`](scripts/check_published_pdfs.py).
@@ -102,7 +135,8 @@ The later results selected for v7 are not part of the frozen v6 archive.
 
 | Version | Framing | LaTeX | Publication |
 |---|---|---|---|
-| **v7 (latest published)** | Finite budgets, transport barriers, conditional packing and paired-path certificates | [`paper/collatz_spectral_reduction_v7.tex`](paper/collatz_spectral_reduction_v7.tex) | [Zenodo doi:10.5281/zenodo.24284425](https://doi.org/10.5281/zenodo.24284425) |
+| **v8 (latest published)** | Critical logarithmic criterion for inverse weights with Lean formalization; renewal formula for the critical return operator | [`paper/collatz_spectral_reduction_v8.tex`](paper/collatz_spectral_reduction_v8.tex) | [Zenodo doi:10.5281/zenodo.24752680](https://doi.org/10.5281/zenodo.24752680) |
+| v7 | Finite budgets, transport barriers, conditional packing and paired-path certificates | [`paper/collatz_spectral_reduction_v7.tex`](paper/collatz_spectral_reduction_v7.tex) | [Zenodo doi:10.5281/zenodo.24284425](https://doi.org/10.5281/zenodo.24284425) |
 | v6 | Exact cylinders, precision budgets, singularity and v4 erratum | [`paper/collatz_spectral_reduction_v6.tex`](paper/collatz_spectral_reduction_v6.tex) | [Zenodo doi:10.5281/zenodo.22936057](https://doi.org/10.5281/zenodo.22936057) |
 | v5 | Methodology retrospective; verified core + Reservoir library | [`paper/collatz_spectral_reduction_v5.tex`](paper/collatz_spectral_reduction_v5.tex) | [Zenodo doi:10.5281/zenodo.20554750](https://doi.org/10.5281/zenodo.20554750) |
 | v4 | Verified core, two barriers, repositioning | [`paper/collatz_spectral_reduction_v4.tex`](paper/collatz_spectral_reduction_v4.tex) | [Zenodo doi:10.5281/zenodo.20544464](https://doi.org/10.5281/zenodo.20544464) |

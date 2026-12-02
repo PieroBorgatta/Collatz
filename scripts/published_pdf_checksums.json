@@ -56,6 +56,14 @@
       "size_bytes": 162848,
       "zenodo_md5": "f078f9825f0d906e8069640ee7a74393",
       "sha256": "5baf5fe0ca6663e9ce47d1d00ecefc5405e694d40a43d1348e01991dd464ed93"
+    },
+    {
+      "version": "v8",
+      "doi": "10.5281/zenodo.24752680",
+      "path": "paper/collatz_spectral_reduction_v8.pdf",
+      "size_bytes": 160589,
+      "zenodo_md5": "d1f8b60bf86c5d8b48b94471817eeaf0",
+      "sha256": "c02ddab3c22bd8b01134fffaacf9bf68a592f68f71ed029e457905fc21103daf"
     }
   ]
 }
