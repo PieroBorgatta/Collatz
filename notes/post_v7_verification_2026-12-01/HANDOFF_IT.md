@@ -383,3 +383,20 @@ Quattro correzioni di formulazione, tutte applicate:
   `9c50b4cc…61a9` (MD5 `986ec6dc…08fd`). Commit `8027549` + questa nota.
 - Zenodo, bozza `24752680`: file sostituiti, MD5 coincidenti, salvata.
   **Non pubblicata.**
+
+## 19. Estensione a σ = 1+θ verificata e inserita (2 dicembre, notte) — stato corrente
+
+- Verificato: il certificato di riga passa in aritmetica esatta al tilt
+  `z' = 515001/10^6` con i 27 coefficienti moltiplicati per `100001/100000`
+  (script `notes/v8_release_2026-12-02/verification/check_perturbed_tilt.py`,
+  1 secondo, `RESULT: PASS`). Ho rieseguito solo il verificatore diretto, non
+  il secondo indipendente (il revisore riferisce che passa anche quello).
+- Il peso `h_σ` non dipende dal tilt, quindi la stessa dimostrazione dà la
+  stima per `1 ≤ σ < 1+θ(z')`, che include `σ = 1+θ(103/200)`.
+  Osservazione 2.1 aggiornata; etichetta: dimostrazione su carta con
+  controllo finito esatto, **non** Lean.
+- PDF 160.589 byte (MD5 `d1f8b60b…eaf0`); zip 843.281 byte, SHA-256
+  `2b55f25d…748e` (MD5 `17c3603f…8460`), rigenerato identico da clone
+  pulito, lo script passa dall'archivio estratto. Commit `adce909` + nota.
+- Zenodo, bozza `24752680`: file sostituiti, MD5 coincidenti, salvata.
+  **Non pubblicata.**
